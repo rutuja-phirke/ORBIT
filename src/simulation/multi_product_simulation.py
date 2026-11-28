@@ -70,6 +70,14 @@ for _, item in inventory.iterrows():
         "pending_orders": []
     }
 
+    def delivery_process(env, state, order):
+
+        yield env.timeout(order["lead_time"])
+
+        state["stock"] += order["quantity"]
+
+        state["pending_orders"].remove(order)
+
     def inventory_process(
         env,
         state,
@@ -79,18 +87,6 @@ for _, item in inventory.iterrows():
     ):
 
         for demand in daily_demands:
-
-            delivered = 0
-            remaining_orders = []
-
-            for order in state["pending_orders"]:
-                if order["arrival"] <= env.now:
-                    delivered += order["quantity"]
-                else:
-                    remaining_orders.append(order)
-
-            state["pending_orders"] = remaining_orders
-            state["stock"] += delivered
 
             fulfilled = min(state["stock"], int(demand))
             lost = int(demand) - fulfilled
@@ -129,12 +125,17 @@ for _, item in inventory.iterrows():
 
                 if order_quantity > 0:
 
-                    state["pending_orders"].append({
+                    order = {
                         "quantity": order_quantity,
-                        "arrival": env.now + lead_time
-                    })
+                        "lead_time": lead_time
+                    }
 
+                    state["pending_orders"].append(order)
                     state["orders"] += 1
+
+                    env.process(
+                        delivery_process(env, state, order)
+                    )
 
             yield env.timeout(1)
 
@@ -185,7 +186,7 @@ overall_service_level = (
     * 100
 )
 
-print("Forecast-driven multi-product simulation completed!")
+print("Event-driven multi-product simulation completed!")
 print("Products simulated:", len(results))
 print("Warehouses:", results["Warehouse_ID"].nunique())
 print("Total demand:", results["Total_Demand"].sum())
