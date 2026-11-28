@@ -1,0 +1,4 @@
+Strategy,Total_Demand,Sales_Fulfilled,Lost_Sales,Stockout_Days,Average_Inventory,Total_Orders,Service_Level
+Fixed Replenishment,1065,848,217,7,198.73,3,79.62
+Forecast-Based,1065,854,211,6,216.47,3,80.19
+Reorder Point,1065,854,211,6,216.38,3,80.19

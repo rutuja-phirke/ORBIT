@@ -1,0 +1,91 @@
+Strategy,Day,Demand,Sales_Fulfilled,Lost_Sales,Inventory,Deliveries,Order_Quantity,Orders_Pending
+Fixed Replenishment,1,39,39,0,83.0,0.0,497.0,1
+Fixed Replenishment,2,29,29,0,54.0,0.0,0.0,1
+Fixed Replenishment,3,43,43,0,11.0,0.0,0.0,1
+Fixed Replenishment,4,28,11,17,0.0,0.0,0.0,1
+Fixed Replenishment,5,40,0,40,0.0,0.0,0.0,1
+Fixed Replenishment,6,36,0,36,0.0,0.0,0.0,1
+Fixed Replenishment,7,34,0,34,0.0,0.0,0.0,1
+Fixed Replenishment,8,45,0,45,0.0,0.0,0.0,1
+Fixed Replenishment,9,39,0,39,0.0,0.0,0.0,1
+Fixed Replenishment,10,40,40,0,457.0,497.0,0.0,0
+Fixed Replenishment,11,32,32,0,425.0,0.0,0.0,0
+Fixed Replenishment,12,31,31,0,394.0,0.0,0.0,0
+Fixed Replenishment,13,36,36,0,358.0,0.0,0.0,0
+Fixed Replenishment,14,37,37,0,321.0,0.0,0.0,0
+Fixed Replenishment,15,39,39,0,282.0,0.0,497.0,1
+Fixed Replenishment,16,35,35,0,247.0,0.0,0.0,1
+Fixed Replenishment,17,27,27,0,220.0,0.0,0.0,1
+Fixed Replenishment,18,33,33,0,187.0,0.0,0.0,1
+Fixed Replenishment,19,34,34,0,153.0,0.0,0.0,1
+Fixed Replenishment,20,46,46,0,107.0,0.0,0.0,1
+Fixed Replenishment,21,30,30,0,77.0,0.0,0.0,1
+Fixed Replenishment,22,51,51,0,26.0,0.0,0.0,1
+Fixed Replenishment,23,32,26,6,0.0,0.0,0.0,1
+Fixed Replenishment,24,41,41,0,456.0,497.0,0.0,0
+Fixed Replenishment,25,26,26,0,430.0,0.0,0.0,0
+Fixed Replenishment,26,37,37,0,393.0,0.0,0.0,0
+Fixed Replenishment,27,27,27,0,366.0,0.0,0.0,0
+Fixed Replenishment,28,29,29,0,337.0,0.0,0.0,0
+Fixed Replenishment,29,27,27,0,310.0,0.0,497.0,1
+Fixed Replenishment,30,42,42,0,268.0,0.0,0.0,1
+Reorder Point,1,39,39,0,83.0,0.0,591.5,1
+Reorder Point,2,29,29,0,54.0,0.0,0.0,1
+Reorder Point,3,43,43,0,11.0,0.0,0.0,1
+Reorder Point,4,28,11,17,0.0,0.0,0.0,1
+Reorder Point,5,40,0,40,0.0,0.0,0.0,1
+Reorder Point,6,36,0,36,0.0,0.0,0.0,1
+Reorder Point,7,34,0,34,0.0,0.0,0.0,1
+Reorder Point,8,45,0,45,0.0,0.0,0.0,1
+Reorder Point,9,39,0,39,0.0,0.0,0.0,1
+Reorder Point,10,40,40,0,551.5,591.5,0.0,0
+Reorder Point,11,32,32,0,519.5,0.0,0.0,0
+Reorder Point,12,31,31,0,488.5,0.0,0.0,0
+Reorder Point,13,36,36,0,452.5,0.0,0.0,0
+Reorder Point,14,37,37,0,415.5,0.0,259.0,1
+Reorder Point,15,39,39,0,376.5,0.0,0.0,1
+Reorder Point,16,35,35,0,341.5,0.0,0.0,1
+Reorder Point,17,27,27,0,314.5,0.0,0.0,1
+Reorder Point,18,33,33,0,281.5,0.0,0.0,1
+Reorder Point,19,34,34,0,247.5,0.0,0.0,1
+Reorder Point,20,46,46,0,201.5,0.0,0.0,1
+Reorder Point,21,30,30,0,171.5,0.0,0.0,1
+Reorder Point,22,51,51,0,120.5,0.0,0.0,1
+Reorder Point,23,32,32,0,347.5,259.0,327.0,1
+Reorder Point,24,41,41,0,306.5,0.0,0.0,1
+Reorder Point,25,26,26,0,280.5,0.0,0.0,1
+Reorder Point,26,37,37,0,243.5,0.0,0.0,1
+Reorder Point,27,27,27,0,216.5,0.0,0.0,1
+Reorder Point,28,29,29,0,187.5,0.0,0.0,1
+Reorder Point,29,27,27,0,160.5,0.0,0.0,1
+Reorder Point,30,42,42,0,118.5,0.0,0.0,1
+Forecast-Based,1,39,39,0,83.0,0.0,592.0,1
+Forecast-Based,2,29,29,0,54.0,0.0,0.0,1
+Forecast-Based,3,43,43,0,11.0,0.0,0.0,1
+Forecast-Based,4,28,11,17,0.0,0.0,0.0,1
+Forecast-Based,5,40,0,40,0.0,0.0,0.0,1
+Forecast-Based,6,36,0,36,0.0,0.0,0.0,1
+Forecast-Based,7,34,0,34,0.0,0.0,0.0,1
+Forecast-Based,8,45,0,45,0.0,0.0,0.0,1
+Forecast-Based,9,39,0,39,0.0,0.0,0.0,1
+Forecast-Based,10,40,40,0,552.0,592.0,0.0,0
+Forecast-Based,11,32,32,0,520.0,0.0,0.0,0
+Forecast-Based,12,31,31,0,489.0,0.0,0.0,0
+Forecast-Based,13,36,36,0,453.0,0.0,0.0,0
+Forecast-Based,14,37,37,0,416.0,0.0,258.0,1
+Forecast-Based,15,39,39,0,377.0,0.0,0.0,1
+Forecast-Based,16,35,35,0,342.0,0.0,0.0,1
+Forecast-Based,17,27,27,0,315.0,0.0,0.0,1
+Forecast-Based,18,33,33,0,282.0,0.0,0.0,1
+Forecast-Based,19,34,34,0,248.0,0.0,0.0,1
+Forecast-Based,20,46,46,0,202.0,0.0,0.0,1
+Forecast-Based,21,30,30,0,172.0,0.0,0.0,1
+Forecast-Based,22,51,51,0,121.0,0.0,0.0,1
+Forecast-Based,23,32,32,0,347.0,258.0,328.0,1
+Forecast-Based,24,41,41,0,306.0,0.0,0.0,1
+Forecast-Based,25,26,26,0,280.0,0.0,0.0,1
+Forecast-Based,26,37,37,0,243.0,0.0,0.0,1
+Forecast-Based,27,27,27,0,216.0,0.0,0.0,1
+Forecast-Based,28,29,29,0,187.0,0.0,0.0,1
+Forecast-Based,29,27,27,0,160.0,0.0,0.0,1
+Forecast-Based,30,42,42,0,118.0,0.0,0.0,1
