@@ -2,6 +2,20 @@
 import simpy
 import pandas as pd
 import numpy as np
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from config.simulation_config import (
+    SIMULATION_DAYS,
+    SAFETY_STOCK_MULTIPLIER,
+    REVIEW_PERIOD_DAYS,
+    RANDOM_SEED
+)
+
+np.random.seed(RANDOM_SEED)
 
 sales = pd.read_csv("data/processed/processed_sales.csv")
 inventory = pd.read_csv("data/processed/inventory.csv")
@@ -10,7 +24,7 @@ forecasts = pd.read_csv("data/processed/demand_forecasts.csv")
 sales["Date"] = pd.to_datetime(sales["Date"])
 forecasts["Date"] = pd.to_datetime(forecasts["Date"])
 
-simulation_dates = sorted(sales["Date"].unique())[-30:]
+simulation_dates = sorted(sales["Date"].unique())[-SIMULATION_DAYS:]
 sales = sales[sales["Date"].isin(simulation_dates)]
 
 forecast_daily = (
@@ -19,7 +33,12 @@ forecast_daily = (
     .reset_index()
 )
 
-inventory = inventory.merge(forecast_daily, on="Product_ID", how="left")
+inventory = inventory.merge(
+    forecast_daily,
+    on="Product_ID",
+    how="left"
+)
+
 inventory["Predicted_Demand"] = inventory["Predicted_Demand"].fillna(0)
 
 sales_by_product = sales.groupby("Product_ID")
@@ -51,7 +70,13 @@ for _, item in inventory.iterrows():
         "pending_orders": []
     }
 
-    def inventory_process(env, state, daily_demands, lead_time, forecast_demand):
+    def inventory_process(
+        env,
+        state,
+        daily_demands,
+        lead_time,
+        forecast_demand
+    ):
 
         for demand in daily_demands:
 
@@ -80,18 +105,19 @@ for _, item in inventory.iterrows():
             state["inventory_sum"] += state["stock"]
 
             inventory_position = state["stock"] + sum(
-                order["quantity"] for order in state["pending_orders"]
-            )
-
-            reorder_target = (
-                forecast_demand * lead_time
-                + forecast_demand * 3
-                + forecast_demand * 7
+                order["quantity"]
+                for order in state["pending_orders"]
             )
 
             reorder_threshold = (
                 forecast_demand * lead_time
-                + forecast_demand * 3
+                + forecast_demand * SAFETY_STOCK_MULTIPLIER
+            )
+
+            reorder_target = (
+                forecast_demand * lead_time
+                + forecast_demand * SAFETY_STOCK_MULTIPLIER
+                + forecast_demand * REVIEW_PERIOD_DAYS
             )
 
             if inventory_position <= reorder_threshold:
@@ -187,6 +213,12 @@ print("\nTop 10 products with highest lost sales:")
 
 print(
     results.sort_values("Lost_Sales", ascending=False)[
-        ["Product_ID", "Warehouse_ID", "Total_Demand", "Lost_Sales", "Service_Level"]
+        [
+            "Product_ID",
+            "Warehouse_ID",
+            "Total_Demand",
+            "Lost_Sales",
+            "Service_Level"
+        ]
     ].head(10)
 )
