@@ -1,3 +1,4 @@
+
 import pandas as pd
 
 
@@ -57,3 +58,37 @@ def test_inventory_results_have_no_missing_values():
     )
 
     assert results.isnull().sum().sum() == 0
+
+
+def test_pending_order_columns_exist():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert "Pending_Order_Count" in results.columns
+    assert "Pending_Order_Units" in results.columns
+
+
+def test_pending_order_counts_are_non_negative():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert (results["Pending_Order_Count"] >= 0).all()
+
+
+def test_pending_order_units_are_non_negative():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert (results["Pending_Order_Units"] >= 0).all()
+
+
+def test_pending_order_metrics_have_no_missing_values():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert results["Pending_Order_Count"].notna().all()
+    assert results["Pending_Order_Units"].notna().all()
