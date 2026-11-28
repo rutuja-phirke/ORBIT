@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 
@@ -92,3 +91,57 @@ def test_pending_order_metrics_have_no_missing_values():
 
     assert results["Pending_Order_Count"].notna().all()
     assert results["Pending_Order_Units"].notna().all()
+
+
+def test_pending_remaining_days_column_exists():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert "Total_Pending_Remaining_Days" in results.columns
+
+
+def test_pending_remaining_days_are_non_negative():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert (results["Total_Pending_Remaining_Days"] >= 0).all()
+
+
+def test_average_pending_lead_time_column_exists():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert "Average_Pending_Lead_Time" in results.columns
+
+
+def test_average_pending_lead_time_is_non_negative():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert (results["Average_Pending_Lead_Time"] >= 0).all()
+
+
+def test_earliest_pending_arrival_day_column_exists():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    assert "Earliest_Pending_Arrival_Day" in results.columns
+
+
+def test_pending_arrival_metrics_have_no_missing_values():
+    results = pd.read_csv(
+        "data/processed/multi_product_simulation_results.csv"
+    )
+
+    columns = [
+        "Total_Pending_Remaining_Days",
+        "Average_Pending_Lead_Time",
+        "Earliest_Pending_Arrival_Day"
+    ]
+
+    assert results[columns].notna().all().all()
