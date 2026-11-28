@@ -1,0 +1,91 @@
+Run,Strategy,Total_Demand,Sales_Fulfilled,Lost_Sales,Average_Inventory,Total_Orders,Service_Level
+1,Fixed Replenishment,1043,819,224,210.23,3,78.52
+1,Forecast-Based,1043,819,224,228.83,3,78.52
+1,Reorder Point,1043,819,224,228.83,3,78.52
+2,Fixed Replenishment,1078,854,224,202.57,3,79.22
+2,Forecast-Based,1078,854,224,220.3,3,79.22
+2,Reorder Point,1078,854,224,220.3,3,79.22
+3,Fixed Replenishment,1045,838,207,203.27,3,80.19
+3,Forecast-Based,1045,838,207,219.8,3,80.19
+3,Reorder Point,1045,838,207,219.8,3,80.19
+4,Fixed Replenishment,1024,830,194,222.9,3,81.05
+4,Forecast-Based,1024,830,194,226.73,3,81.05
+4,Reorder Point,1024,830,194,226.73,3,81.05
+5,Fixed Replenishment,1062,845,217,213.63,3,79.57
+5,Forecast-Based,1062,845,217,218.33,3,79.57
+5,Reorder Point,1062,845,217,218.33,3,79.57
+6,Fixed Replenishment,1060,840,220,202.03,3,79.25
+6,Forecast-Based,1060,840,220,217.5,3,79.25
+6,Reorder Point,1060,840,220,217.5,3,79.25
+7,Fixed Replenishment,1060,841,219,201.2,3,79.34
+7,Forecast-Based,1060,850,210,214.8,3,80.19
+7,Reorder Point,1060,850,210,214.8,3,80.19
+8,Fixed Replenishment,1067,857,210,211.23,3,80.32
+8,Forecast-Based,1067,857,210,214.93,3,80.32
+8,Reorder Point,1067,857,210,214.93,3,80.32
+9,Fixed Replenishment,1076,855,221,196.5,3,79.46
+9,Forecast-Based,1076,877,199,207.37,3,81.51
+9,Reorder Point,1076,877,199,207.37,3,81.51
+10,Fixed Replenishment,1069,865,204,209.63,3,80.92
+10,Forecast-Based,1069,865,204,212.6,3,80.92
+10,Reorder Point,1069,865,204,212.6,3,80.92
+11,Fixed Replenishment,1088,874,214,205.27,3,80.33
+11,Forecast-Based,1088,874,214,212.63,3,80.33
+11,Reorder Point,1088,874,214,212.63,3,80.33
+12,Fixed Replenishment,1065,833,232,199.37,3,78.22
+12,Forecast-Based,1065,855,210,211.23,3,80.28
+12,Reorder Point,1065,855,210,211.23,3,80.28
+13,Fixed Replenishment,1034,842,192,203.9,3,81.43
+13,Forecast-Based,1034,842,192,218.17,3,81.43
+13,Reorder Point,1034,842,192,218.17,3,81.43
+14,Fixed Replenishment,1066,855,211,197.5,3,80.21
+14,Forecast-Based,1066,862,204,212.37,3,80.86
+14,Reorder Point,1066,862,204,212.37,3,80.86
+15,Fixed Replenishment,1062,855,207,206.93,3,80.51
+15,Forecast-Based,1062,855,207,210.1,3,80.51
+15,Reorder Point,1062,855,207,210.1,3,80.51
+16,Fixed Replenishment,1060,845,215,206.77,3,79.72
+16,Forecast-Based,1060,845,215,221.7,3,79.72
+16,Reorder Point,1060,845,215,221.7,3,79.72
+17,Fixed Replenishment,1040,858,182,212.3,3,82.5
+17,Forecast-Based,1040,858,182,214.4,3,82.5
+17,Reorder Point,1040,858,182,214.4,3,82.5
+18,Fixed Replenishment,1043,840,203,208.47,3,80.54
+18,Forecast-Based,1043,840,203,220.07,3,80.54
+18,Reorder Point,1043,840,203,220.07,3,80.54
+19,Fixed Replenishment,1063,854,209,199.2,3,80.34
+19,Forecast-Based,1063,854,209,216.8,3,80.34
+19,Reorder Point,1063,854,209,216.8,3,80.34
+20,Fixed Replenishment,1045,839,206,217.03,3,80.29
+20,Forecast-Based,1045,839,206,219.47,3,80.29
+20,Reorder Point,1045,839,206,219.47,3,80.29
+21,Fixed Replenishment,1035,834,201,216.87,3,80.58
+21,Forecast-Based,1035,834,201,221.77,3,80.58
+21,Reorder Point,1035,834,201,221.77,3,80.58
+22,Fixed Replenishment,1059,871,188,205.47,3,82.25
+22,Forecast-Based,1059,871,188,206.37,3,82.25
+22,Reorder Point,1059,871,188,206.37,3,82.25
+23,Fixed Replenishment,1026,844,182,216.4,3,82.26
+23,Forecast-Based,1026,844,182,222.5,3,82.26
+23,Reorder Point,1026,844,182,222.5,3,82.26
+24,Fixed Replenishment,1049,846,203,201.93,3,80.65
+24,Forecast-Based,1049,846,203,219.0,3,80.65
+24,Reorder Point,1049,846,203,219.0,3,80.65
+25,Fixed Replenishment,1079,864,215,203.87,3,80.07
+25,Forecast-Based,1079,864,215,215.1,3,80.07
+25,Reorder Point,1079,864,215,215.1,3,80.07
+26,Fixed Replenishment,1038,825,213,212.77,3,79.48
+26,Forecast-Based,1038,825,213,230.5,3,79.48
+26,Reorder Point,1038,825,213,230.5,3,79.48
+27,Fixed Replenishment,1091,882,209,205.43,3,80.84
+27,Forecast-Based,1091,882,209,209.67,3,80.84
+27,Reorder Point,1091,882,209,209.67,3,80.84
+28,Fixed Replenishment,1041,818,223,207.5,3,78.58
+28,Forecast-Based,1041,818,223,229.1,3,78.58
+28,Reorder Point,1041,818,223,229.1,3,78.58
+29,Fixed Replenishment,1037,839,198,203.97,3,80.91
+29,Forecast-Based,1037,841,196,221.63,3,81.1
+29,Reorder Point,1037,841,196,221.63,3,81.1
+30,Fixed Replenishment,1044,838,206,206.67,3,80.27
+30,Forecast-Based,1044,838,206,223.0,3,80.27
+30,Reorder Point,1044,838,206,223.0,3,80.27

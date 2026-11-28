@@ -1,0 +1,4 @@
+Strategy,Mean_Lost_Sales,Mean_Service_Level,Mean_Average_Inventory,Mean_Orders,Std_Service_Level
+Fixed Replenishment,208.3,80.26,207.03,3.0,1.04
+Forecast-Based,206.23,80.45,217.89,3.0,0.97
+Reorder Point,206.23,80.45,217.89,3.0,0.97

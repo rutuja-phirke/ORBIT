@@ -1,0 +1,2701 @@
+Run,Strategy,Day,Demand,Sales_Fulfilled,Lost_Sales,Inventory,Deliveries,Order_Quantity
+1,Fixed Replenishment,1,41,41,0,81,0,497
+1,Fixed Replenishment,2,29,29,0,52,0,0
+1,Fixed Replenishment,3,46,46,0,6,0,0
+1,Fixed Replenishment,4,32,6,26,0,0,0
+1,Fixed Replenishment,5,39,0,39,0,0,0
+1,Fixed Replenishment,6,35,0,35,0,0,0
+1,Fixed Replenishment,7,39,0,39,0,0,0
+1,Fixed Replenishment,8,48,0,48,0,0,0
+1,Fixed Replenishment,9,37,0,37,0,0,0
+1,Fixed Replenishment,10,42,42,0,455,497,0
+1,Fixed Replenishment,11,31,31,0,424,0,0
+1,Fixed Replenishment,12,30,30,0,394,0,0
+1,Fixed Replenishment,13,37,37,0,357,0,0
+1,Fixed Replenishment,14,30,30,0,327,0,0
+1,Fixed Replenishment,15,32,32,0,295,0,497
+1,Fixed Replenishment,16,33,33,0,262,0,0
+1,Fixed Replenishment,17,24,24,0,238,0,0
+1,Fixed Replenishment,18,34,34,0,204,0,0
+1,Fixed Replenishment,19,31,31,0,173,0,0
+1,Fixed Replenishment,20,40,40,0,133,0,0
+1,Fixed Replenishment,21,34,34,0,99,0,0
+1,Fixed Replenishment,22,50,50,0,49,0,0
+1,Fixed Replenishment,23,32,32,0,17,0,0
+1,Fixed Replenishment,24,35,35,0,479,497,0
+1,Fixed Replenishment,25,25,25,0,454,0,0
+1,Fixed Replenishment,26,37,37,0,417,0,0
+1,Fixed Replenishment,27,24,24,0,393,0,0
+1,Fixed Replenishment,28,30,30,0,363,0,0
+1,Fixed Replenishment,29,25,25,0,338,0,0
+1,Fixed Replenishment,30,41,41,0,297,0,497
+1,Reorder Point,1,41,41,0,81,0,594
+1,Reorder Point,2,29,29,0,52,0,0
+1,Reorder Point,3,46,46,0,6,0,0
+1,Reorder Point,4,32,6,26,0,0,0
+1,Reorder Point,5,39,0,39,0,0,0
+1,Reorder Point,6,35,0,35,0,0,0
+1,Reorder Point,7,39,0,39,0,0,0
+1,Reorder Point,8,48,0,48,0,0,0
+1,Reorder Point,9,37,0,37,0,0,0
+1,Reorder Point,10,42,42,0,552,594,0
+1,Reorder Point,11,31,31,0,521,0,0
+1,Reorder Point,12,30,30,0,491,0,0
+1,Reorder Point,13,37,37,0,454,0,0
+1,Reorder Point,14,30,30,0,424,0,250
+1,Reorder Point,15,32,32,0,392,0,0
+1,Reorder Point,16,33,33,0,359,0,0
+1,Reorder Point,17,24,24,0,335,0,0
+1,Reorder Point,18,34,34,0,301,0,0
+1,Reorder Point,19,31,31,0,270,0,0
+1,Reorder Point,20,40,40,0,230,0,0
+1,Reorder Point,21,34,34,0,196,0,0
+1,Reorder Point,22,50,50,0,146,0,0
+1,Reorder Point,23,32,32,0,364,250,310
+1,Reorder Point,24,35,35,0,329,0,0
+1,Reorder Point,25,25,25,0,304,0,0
+1,Reorder Point,26,37,37,0,267,0,0
+1,Reorder Point,27,24,24,0,243,0,0
+1,Reorder Point,28,30,30,0,213,0,0
+1,Reorder Point,29,25,25,0,188,0,0
+1,Reorder Point,30,41,41,0,147,0,0
+1,Forecast-Based,1,41,41,0,81,0,594
+1,Forecast-Based,2,29,29,0,52,0,0
+1,Forecast-Based,3,46,46,0,6,0,0
+1,Forecast-Based,4,32,6,26,0,0,0
+1,Forecast-Based,5,39,0,39,0,0,0
+1,Forecast-Based,6,35,0,35,0,0,0
+1,Forecast-Based,7,39,0,39,0,0,0
+1,Forecast-Based,8,48,0,48,0,0,0
+1,Forecast-Based,9,37,0,37,0,0,0
+1,Forecast-Based,10,42,42,0,552,594,0
+1,Forecast-Based,11,31,31,0,521,0,0
+1,Forecast-Based,12,30,30,0,491,0,0
+1,Forecast-Based,13,37,37,0,454,0,0
+1,Forecast-Based,14,30,30,0,424,0,250
+1,Forecast-Based,15,32,32,0,392,0,0
+1,Forecast-Based,16,33,33,0,359,0,0
+1,Forecast-Based,17,24,24,0,335,0,0
+1,Forecast-Based,18,34,34,0,301,0,0
+1,Forecast-Based,19,31,31,0,270,0,0
+1,Forecast-Based,20,40,40,0,230,0,0
+1,Forecast-Based,21,34,34,0,196,0,0
+1,Forecast-Based,22,50,50,0,146,0,0
+1,Forecast-Based,23,32,32,0,364,250,310
+1,Forecast-Based,24,35,35,0,329,0,0
+1,Forecast-Based,25,25,25,0,304,0,0
+1,Forecast-Based,26,37,37,0,267,0,0
+1,Forecast-Based,27,24,24,0,243,0,0
+1,Forecast-Based,28,30,30,0,213,0,0
+1,Forecast-Based,29,25,25,0,188,0,0
+1,Forecast-Based,30,41,41,0,147,0,0
+2,Fixed Replenishment,1,40,40,0,82,0,497
+2,Fixed Replenishment,2,26,26,0,56,0,0
+2,Fixed Replenishment,3,41,41,0,15,0,0
+2,Fixed Replenishment,4,27,15,12,0,0,0
+2,Fixed Replenishment,5,43,0,43,0,0,0
+2,Fixed Replenishment,6,35,0,35,0,0,0
+2,Fixed Replenishment,7,36,0,36,0,0,0
+2,Fixed Replenishment,8,54,0,54,0,0,0
+2,Fixed Replenishment,9,44,0,44,0,0,0
+2,Fixed Replenishment,10,38,38,0,459,497,0
+2,Fixed Replenishment,11,31,31,0,428,0,0
+2,Fixed Replenishment,12,32,32,0,396,0,0
+2,Fixed Replenishment,13,30,30,0,366,0,0
+2,Fixed Replenishment,14,34,34,0,332,0,0
+2,Fixed Replenishment,15,41,41,0,291,0,497
+2,Fixed Replenishment,16,35,35,0,256,0,0
+2,Fixed Replenishment,17,32,32,0,224,0,0
+2,Fixed Replenishment,18,31,31,0,193,0,0
+2,Fixed Replenishment,19,30,30,0,163,0,0
+2,Fixed Replenishment,20,42,42,0,121,0,0
+2,Fixed Replenishment,21,30,30,0,91,0,0
+2,Fixed Replenishment,22,50,50,0,41,0,0
+2,Fixed Replenishment,23,39,39,0,2,0,0
+2,Fixed Replenishment,24,39,39,0,460,497,0
+2,Fixed Replenishment,25,26,26,0,434,0,0
+2,Fixed Replenishment,26,40,40,0,394,0,0
+2,Fixed Replenishment,27,27,27,0,367,0,0
+2,Fixed Replenishment,28,31,31,0,336,0,0
+2,Fixed Replenishment,29,28,28,0,308,0,497
+2,Fixed Replenishment,30,46,46,0,262,0,0
+2,Reorder Point,1,40,40,0,82,0,592
+2,Reorder Point,2,26,26,0,56,0,0
+2,Reorder Point,3,41,41,0,15,0,0
+2,Reorder Point,4,27,15,12,0,0,0
+2,Reorder Point,5,43,0,43,0,0,0
+2,Reorder Point,6,35,0,35,0,0,0
+2,Reorder Point,7,36,0,36,0,0,0
+2,Reorder Point,8,54,0,54,0,0,0
+2,Reorder Point,9,44,0,44,0,0,0
+2,Reorder Point,10,38,38,0,554,592,0
+2,Reorder Point,11,31,31,0,523,0,0
+2,Reorder Point,12,32,32,0,491,0,0
+2,Reorder Point,13,30,30,0,461,0,0
+2,Reorder Point,14,34,34,0,427,0,0
+2,Reorder Point,15,41,41,0,386,0,288
+2,Reorder Point,16,35,35,0,351,0,0
+2,Reorder Point,17,32,32,0,319,0,0
+2,Reorder Point,18,31,31,0,288,0,0
+2,Reorder Point,19,30,30,0,258,0,0
+2,Reorder Point,20,42,42,0,216,0,0
+2,Reorder Point,21,30,30,0,186,0,0
+2,Reorder Point,22,50,50,0,136,0,0
+2,Reorder Point,23,39,39,0,97,0,0
+2,Reorder Point,24,39,39,0,346,288,328
+2,Reorder Point,25,26,26,0,320,0,0
+2,Reorder Point,26,40,40,0,280,0,0
+2,Reorder Point,27,27,27,0,253,0,0
+2,Reorder Point,28,31,31,0,222,0,0
+2,Reorder Point,29,28,28,0,194,0,0
+2,Reorder Point,30,46,46,0,148,0,0
+2,Forecast-Based,1,40,40,0,82,0,592
+2,Forecast-Based,2,26,26,0,56,0,0
+2,Forecast-Based,3,41,41,0,15,0,0
+2,Forecast-Based,4,27,15,12,0,0,0
+2,Forecast-Based,5,43,0,43,0,0,0
+2,Forecast-Based,6,35,0,35,0,0,0
+2,Forecast-Based,7,36,0,36,0,0,0
+2,Forecast-Based,8,54,0,54,0,0,0
+2,Forecast-Based,9,44,0,44,0,0,0
+2,Forecast-Based,10,38,38,0,554,592,0
+2,Forecast-Based,11,31,31,0,523,0,0
+2,Forecast-Based,12,32,32,0,491,0,0
+2,Forecast-Based,13,30,30,0,461,0,0
+2,Forecast-Based,14,34,34,0,427,0,0
+2,Forecast-Based,15,41,41,0,386,0,288
+2,Forecast-Based,16,35,35,0,351,0,0
+2,Forecast-Based,17,32,32,0,319,0,0
+2,Forecast-Based,18,31,31,0,288,0,0
+2,Forecast-Based,19,30,30,0,258,0,0
+2,Forecast-Based,20,42,42,0,216,0,0
+2,Forecast-Based,21,30,30,0,186,0,0
+2,Forecast-Based,22,50,50,0,136,0,0
+2,Forecast-Based,23,39,39,0,97,0,0
+2,Forecast-Based,24,39,39,0,346,288,328
+2,Forecast-Based,25,26,26,0,320,0,0
+2,Forecast-Based,26,40,40,0,280,0,0
+2,Forecast-Based,27,27,27,0,253,0,0
+2,Forecast-Based,28,31,31,0,222,0,0
+2,Forecast-Based,29,28,28,0,194,0,0
+2,Forecast-Based,30,46,46,0,148,0,0
+3,Fixed Replenishment,1,36,36,0,86,0,497
+3,Fixed Replenishment,2,33,33,0,53,0,0
+3,Fixed Replenishment,3,48,48,0,5,0,0
+3,Fixed Replenishment,4,24,5,19,0,0,0
+3,Fixed Replenishment,5,34,0,34,0,0,0
+3,Fixed Replenishment,6,30,0,30,0,0,0
+3,Fixed Replenishment,7,40,0,40,0,0,0
+3,Fixed Replenishment,8,45,0,45,0,0,0
+3,Fixed Replenishment,9,39,0,39,0,0,0
+3,Fixed Replenishment,10,42,42,0,455,497,0
+3,Fixed Replenishment,11,29,29,0,426,0,0
+3,Fixed Replenishment,12,30,30,0,396,0,0
+3,Fixed Replenishment,13,32,32,0,364,0,0
+3,Fixed Replenishment,14,39,39,0,325,0,0
+3,Fixed Replenishment,15,35,35,0,290,0,497
+3,Fixed Replenishment,16,36,36,0,254,0,0
+3,Fixed Replenishment,17,30,30,0,224,0,0
+3,Fixed Replenishment,18,33,33,0,191,0,0
+3,Fixed Replenishment,19,37,37,0,154,0,0
+3,Fixed Replenishment,20,40,40,0,114,0,0
+3,Fixed Replenishment,21,26,26,0,88,0,0
+3,Fixed Replenishment,22,52,52,0,36,0,0
+3,Fixed Replenishment,23,31,31,0,5,0,0
+3,Fixed Replenishment,24,35,35,0,467,497,0
+3,Fixed Replenishment,25,25,25,0,442,0,0
+3,Fixed Replenishment,26,41,41,0,401,0,0
+3,Fixed Replenishment,27,25,25,0,376,0,0
+3,Fixed Replenishment,28,29,29,0,347,0,0
+3,Fixed Replenishment,29,26,26,0,321,0,0
+3,Fixed Replenishment,30,43,43,0,278,0,497
+3,Reorder Point,1,36,36,0,86,0,588
+3,Reorder Point,2,33,33,0,53,0,0
+3,Reorder Point,3,48,48,0,5,0,0
+3,Reorder Point,4,24,5,19,0,0,0
+3,Reorder Point,5,34,0,34,0,0,0
+3,Reorder Point,6,30,0,30,0,0,0
+3,Reorder Point,7,40,0,40,0,0,0
+3,Reorder Point,8,45,0,45,0,0,0
+3,Reorder Point,9,39,0,39,0,0,0
+3,Reorder Point,10,42,42,0,546,588,0
+3,Reorder Point,11,29,29,0,517,0,0
+3,Reorder Point,12,30,30,0,487,0,0
+3,Reorder Point,13,32,32,0,455,0,0
+3,Reorder Point,14,39,39,0,416,0,258
+3,Reorder Point,15,35,35,0,381,0,0
+3,Reorder Point,16,36,36,0,345,0,0
+3,Reorder Point,17,30,30,0,315,0,0
+3,Reorder Point,18,33,33,0,282,0,0
+3,Reorder Point,19,37,37,0,245,0,0
+3,Reorder Point,20,40,40,0,205,0,0
+3,Reorder Point,21,26,26,0,179,0,0
+3,Reorder Point,22,52,52,0,127,0,0
+3,Reorder Point,23,31,31,0,354,258,320
+3,Reorder Point,24,35,35,0,319,0,0
+3,Reorder Point,25,25,25,0,294,0,0
+3,Reorder Point,26,41,41,0,253,0,0
+3,Reorder Point,27,25,25,0,228,0,0
+3,Reorder Point,28,29,29,0,199,0,0
+3,Reorder Point,29,26,26,0,173,0,0
+3,Reorder Point,30,43,43,0,130,0,0
+3,Forecast-Based,1,36,36,0,86,0,588
+3,Forecast-Based,2,33,33,0,53,0,0
+3,Forecast-Based,3,48,48,0,5,0,0
+3,Forecast-Based,4,24,5,19,0,0,0
+3,Forecast-Based,5,34,0,34,0,0,0
+3,Forecast-Based,6,30,0,30,0,0,0
+3,Forecast-Based,7,40,0,40,0,0,0
+3,Forecast-Based,8,45,0,45,0,0,0
+3,Forecast-Based,9,39,0,39,0,0,0
+3,Forecast-Based,10,42,42,0,546,588,0
+3,Forecast-Based,11,29,29,0,517,0,0
+3,Forecast-Based,12,30,30,0,487,0,0
+3,Forecast-Based,13,32,32,0,455,0,0
+3,Forecast-Based,14,39,39,0,416,0,258
+3,Forecast-Based,15,35,35,0,381,0,0
+3,Forecast-Based,16,36,36,0,345,0,0
+3,Forecast-Based,17,30,30,0,315,0,0
+3,Forecast-Based,18,33,33,0,282,0,0
+3,Forecast-Based,19,37,37,0,245,0,0
+3,Forecast-Based,20,40,40,0,205,0,0
+3,Forecast-Based,21,26,26,0,179,0,0
+3,Forecast-Based,22,52,52,0,127,0,0
+3,Forecast-Based,23,31,31,0,354,258,320
+3,Forecast-Based,24,35,35,0,319,0,0
+3,Forecast-Based,25,25,25,0,294,0,0
+3,Forecast-Based,26,41,41,0,253,0,0
+3,Forecast-Based,27,25,25,0,228,0,0
+3,Forecast-Based,28,29,29,0,199,0,0
+3,Forecast-Based,29,26,26,0,173,0,0
+3,Forecast-Based,30,43,43,0,130,0,0
+4,Fixed Replenishment,1,39,39,0,83,0,497
+4,Fixed Replenishment,2,30,30,0,53,0,0
+4,Fixed Replenishment,3,41,41,0,12,0,0
+4,Fixed Replenishment,4,27,12,15,0,0,0
+4,Fixed Replenishment,5,35,0,35,0,0,0
+4,Fixed Replenishment,6,27,0,27,0,0,0
+4,Fixed Replenishment,7,35,0,35,0,0,0
+4,Fixed Replenishment,8,41,0,41,0,0,0
+4,Fixed Replenishment,9,41,0,41,0,0,0
+4,Fixed Replenishment,10,44,44,0,453,497,0
+4,Fixed Replenishment,11,32,32,0,421,0,0
+4,Fixed Replenishment,12,32,32,0,389,0,0
+4,Fixed Replenishment,13,31,31,0,358,0,0
+4,Fixed Replenishment,14,40,40,0,318,0,497
+4,Fixed Replenishment,15,32,32,0,286,0,0
+4,Fixed Replenishment,16,33,33,0,253,0,0
+4,Fixed Replenishment,17,24,24,0,229,0,0
+4,Fixed Replenishment,18,33,33,0,196,0,0
+4,Fixed Replenishment,19,34,34,0,162,0,0
+4,Fixed Replenishment,20,39,39,0,123,0,0
+4,Fixed Replenishment,21,28,28,0,95,0,0
+4,Fixed Replenishment,22,44,44,0,51,0,0
+4,Fixed Replenishment,23,30,30,0,518,497,0
+4,Fixed Replenishment,24,42,42,0,476,0,0
+4,Fixed Replenishment,25,22,22,0,454,0,0
+4,Fixed Replenishment,26,43,43,0,411,0,0
+4,Fixed Replenishment,27,26,26,0,385,0,0
+4,Fixed Replenishment,28,31,31,0,354,0,0
+4,Fixed Replenishment,29,33,33,0,321,0,0
+4,Fixed Replenishment,30,35,35,0,286,0,497
+4,Reorder Point,1,39,39,0,83,0,592
+4,Reorder Point,2,30,30,0,53,0,0
+4,Reorder Point,3,41,41,0,12,0,0
+4,Reorder Point,4,27,12,15,0,0,0
+4,Reorder Point,5,35,0,35,0,0,0
+4,Reorder Point,6,27,0,27,0,0,0
+4,Reorder Point,7,35,0,35,0,0,0
+4,Reorder Point,8,41,0,41,0,0,0
+4,Reorder Point,9,41,0,41,0,0,0
+4,Reorder Point,10,44,44,0,548,592,0
+4,Reorder Point,11,32,32,0,516,0,0
+4,Reorder Point,12,32,32,0,484,0,0
+4,Reorder Point,13,31,31,0,453,0,0
+4,Reorder Point,14,40,40,0,413,0,262
+4,Reorder Point,15,32,32,0,381,0,0
+4,Reorder Point,16,33,33,0,348,0,0
+4,Reorder Point,17,24,24,0,324,0,0
+4,Reorder Point,18,33,33,0,291,0,0
+4,Reorder Point,19,34,34,0,257,0,0
+4,Reorder Point,20,39,39,0,218,0,0
+4,Reorder Point,21,28,28,0,190,0,0
+4,Reorder Point,22,44,44,0,146,0,0
+4,Reorder Point,23,30,30,0,378,262,296
+4,Reorder Point,24,42,42,0,336,0,0
+4,Reorder Point,25,22,22,0,314,0,0
+4,Reorder Point,26,43,43,0,271,0,0
+4,Reorder Point,27,26,26,0,245,0,0
+4,Reorder Point,28,31,31,0,214,0,0
+4,Reorder Point,29,33,33,0,181,0,0
+4,Reorder Point,30,35,35,0,146,0,0
+4,Forecast-Based,1,39,39,0,83,0,592
+4,Forecast-Based,2,30,30,0,53,0,0
+4,Forecast-Based,3,41,41,0,12,0,0
+4,Forecast-Based,4,27,12,15,0,0,0
+4,Forecast-Based,5,35,0,35,0,0,0
+4,Forecast-Based,6,27,0,27,0,0,0
+4,Forecast-Based,7,35,0,35,0,0,0
+4,Forecast-Based,8,41,0,41,0,0,0
+4,Forecast-Based,9,41,0,41,0,0,0
+4,Forecast-Based,10,44,44,0,548,592,0
+4,Forecast-Based,11,32,32,0,516,0,0
+4,Forecast-Based,12,32,32,0,484,0,0
+4,Forecast-Based,13,31,31,0,453,0,0
+4,Forecast-Based,14,40,40,0,413,0,262
+4,Forecast-Based,15,32,32,0,381,0,0
+4,Forecast-Based,16,33,33,0,348,0,0
+4,Forecast-Based,17,24,24,0,324,0,0
+4,Forecast-Based,18,33,33,0,291,0,0
+4,Forecast-Based,19,34,34,0,257,0,0
+4,Forecast-Based,20,39,39,0,218,0,0
+4,Forecast-Based,21,28,28,0,190,0,0
+4,Forecast-Based,22,44,44,0,146,0,0
+4,Forecast-Based,23,30,30,0,378,262,296
+4,Forecast-Based,24,42,42,0,336,0,0
+4,Forecast-Based,25,22,22,0,314,0,0
+4,Forecast-Based,26,43,43,0,271,0,0
+4,Forecast-Based,27,26,26,0,245,0,0
+4,Forecast-Based,28,31,31,0,214,0,0
+4,Forecast-Based,29,33,33,0,181,0,0
+4,Forecast-Based,30,35,35,0,146,0,0
+5,Fixed Replenishment,1,41,41,0,81,0,497
+5,Fixed Replenishment,2,33,33,0,48,0,0
+5,Fixed Replenishment,3,47,47,0,1,0,0
+5,Fixed Replenishment,4,26,1,25,0,0,0
+5,Fixed Replenishment,5,42,0,42,0,0,0
+5,Fixed Replenishment,6,35,0,35,0,0,0
+5,Fixed Replenishment,7,34,0,34,0,0,0
+5,Fixed Replenishment,8,42,0,42,0,0,0
+5,Fixed Replenishment,9,39,0,39,0,0,0
+5,Fixed Replenishment,10,43,43,0,454,497,0
+5,Fixed Replenishment,11,29,29,0,425,0,0
+5,Fixed Replenishment,12,31,31,0,394,0,0
+5,Fixed Replenishment,13,42,42,0,352,0,0
+5,Fixed Replenishment,14,35,35,0,317,0,497
+5,Fixed Replenishment,15,37,37,0,280,0,0
+5,Fixed Replenishment,16,38,38,0,242,0,0
+5,Fixed Replenishment,17,27,27,0,215,0,0
+5,Fixed Replenishment,18,33,33,0,182,0,0
+5,Fixed Replenishment,19,40,40,0,142,0,0
+5,Fixed Replenishment,20,40,40,0,102,0,0
+5,Fixed Replenishment,21,30,30,0,72,0,0
+5,Fixed Replenishment,22,49,49,0,23,0,0
+5,Fixed Replenishment,23,27,27,0,493,497,0
+5,Fixed Replenishment,24,37,37,0,456,0,0
+5,Fixed Replenishment,25,26,26,0,430,0,0
+5,Fixed Replenishment,26,31,31,0,399,0,0
+5,Fixed Replenishment,27,27,27,0,372,0,0
+5,Fixed Replenishment,28,28,28,0,344,0,0
+5,Fixed Replenishment,29,30,30,0,314,0,497
+5,Fixed Replenishment,30,43,43,0,271,0,0
+5,Reorder Point,1,41,41,0,81,0,594
+5,Reorder Point,2,33,33,0,48,0,0
+5,Reorder Point,3,47,47,0,1,0,0
+5,Reorder Point,4,26,1,25,0,0,0
+5,Reorder Point,5,42,0,42,0,0,0
+5,Reorder Point,6,35,0,35,0,0,0
+5,Reorder Point,7,34,0,34,0,0,0
+5,Reorder Point,8,42,0,42,0,0,0
+5,Reorder Point,9,39,0,39,0,0,0
+5,Reorder Point,10,43,43,0,551,594,0
+5,Reorder Point,11,29,29,0,522,0,0
+5,Reorder Point,12,31,31,0,491,0,0
+5,Reorder Point,13,42,42,0,449,0,0
+5,Reorder Point,14,35,35,0,414,0,260
+5,Reorder Point,15,37,37,0,377,0,0
+5,Reorder Point,16,38,38,0,339,0,0
+5,Reorder Point,17,27,27,0,312,0,0
+5,Reorder Point,18,33,33,0,279,0,0
+5,Reorder Point,19,40,40,0,239,0,0
+5,Reorder Point,20,40,40,0,199,0,0
+5,Reorder Point,21,30,30,0,169,0,0
+5,Reorder Point,22,49,49,0,120,0,0
+5,Reorder Point,23,27,27,0,353,260,322
+5,Reorder Point,24,37,37,0,316,0,0
+5,Reorder Point,25,26,26,0,290,0,0
+5,Reorder Point,26,31,31,0,259,0,0
+5,Reorder Point,27,27,27,0,232,0,0
+5,Reorder Point,28,28,28,0,204,0,0
+5,Reorder Point,29,30,30,0,174,0,0
+5,Reorder Point,30,43,43,0,131,0,0
+5,Forecast-Based,1,41,41,0,81,0,594
+5,Forecast-Based,2,33,33,0,48,0,0
+5,Forecast-Based,3,47,47,0,1,0,0
+5,Forecast-Based,4,26,1,25,0,0,0
+5,Forecast-Based,5,42,0,42,0,0,0
+5,Forecast-Based,6,35,0,35,0,0,0
+5,Forecast-Based,7,34,0,34,0,0,0
+5,Forecast-Based,8,42,0,42,0,0,0
+5,Forecast-Based,9,39,0,39,0,0,0
+5,Forecast-Based,10,43,43,0,551,594,0
+5,Forecast-Based,11,29,29,0,522,0,0
+5,Forecast-Based,12,31,31,0,491,0,0
+5,Forecast-Based,13,42,42,0,449,0,0
+5,Forecast-Based,14,35,35,0,414,0,260
+5,Forecast-Based,15,37,37,0,377,0,0
+5,Forecast-Based,16,38,38,0,339,0,0
+5,Forecast-Based,17,27,27,0,312,0,0
+5,Forecast-Based,18,33,33,0,279,0,0
+5,Forecast-Based,19,40,40,0,239,0,0
+5,Forecast-Based,20,40,40,0,199,0,0
+5,Forecast-Based,21,30,30,0,169,0,0
+5,Forecast-Based,22,49,49,0,120,0,0
+5,Forecast-Based,23,27,27,0,353,260,322
+5,Forecast-Based,24,37,37,0,316,0,0
+5,Forecast-Based,25,26,26,0,290,0,0
+5,Forecast-Based,26,31,31,0,259,0,0
+5,Forecast-Based,27,27,27,0,232,0,0
+5,Forecast-Based,28,28,28,0,204,0,0
+5,Forecast-Based,29,30,30,0,174,0,0
+5,Forecast-Based,30,43,43,0,131,0,0
+6,Fixed Replenishment,1,36,36,0,86,0,497
+6,Fixed Replenishment,2,33,33,0,53,0,0
+6,Fixed Replenishment,3,47,47,0,6,0,0
+6,Fixed Replenishment,4,30,6,24,0,0,0
+6,Fixed Replenishment,5,36,0,36,0,0,0
+6,Fixed Replenishment,6,42,0,42,0,0,0
+6,Fixed Replenishment,7,31,0,31,0,0,0
+6,Fixed Replenishment,8,49,0,49,0,0,0
+6,Fixed Replenishment,9,38,0,38,0,0,0
+6,Fixed Replenishment,10,38,38,0,459,497,0
+6,Fixed Replenishment,11,28,28,0,431,0,0
+6,Fixed Replenishment,12,34,34,0,397,0,0
+6,Fixed Replenishment,13,33,33,0,364,0,0
+6,Fixed Replenishment,14,34,34,0,330,0,0
+6,Fixed Replenishment,15,41,41,0,289,0,497
+6,Fixed Replenishment,16,38,38,0,251,0,0
+6,Fixed Replenishment,17,29,29,0,222,0,0
+6,Fixed Replenishment,18,33,33,0,189,0,0
+6,Fixed Replenishment,19,30,30,0,159,0,0
+6,Fixed Replenishment,20,46,46,0,113,0,0
+6,Fixed Replenishment,21,24,24,0,89,0,0
+6,Fixed Replenishment,22,53,53,0,36,0,0
+6,Fixed Replenishment,23,34,34,0,2,0,0
+6,Fixed Replenishment,24,42,42,0,457,497,0
+6,Fixed Replenishment,25,24,24,0,433,0,0
+6,Fixed Replenishment,26,40,40,0,393,0,0
+6,Fixed Replenishment,27,28,28,0,365,0,0
+6,Fixed Replenishment,28,23,23,0,342,0,0
+6,Fixed Replenishment,29,23,23,0,319,0,497
+6,Fixed Replenishment,30,43,43,0,276,0,0
+6,Reorder Point,1,36,36,0,86,0,588
+6,Reorder Point,2,33,33,0,53,0,0
+6,Reorder Point,3,47,47,0,6,0,0
+6,Reorder Point,4,30,6,24,0,0,0
+6,Reorder Point,5,36,0,36,0,0,0
+6,Reorder Point,6,42,0,42,0,0,0
+6,Reorder Point,7,31,0,31,0,0,0
+6,Reorder Point,8,49,0,49,0,0,0
+6,Reorder Point,9,38,0,38,0,0,0
+6,Reorder Point,10,38,38,0,550,588,0
+6,Reorder Point,11,28,28,0,522,0,0
+6,Reorder Point,12,34,34,0,488,0,0
+6,Reorder Point,13,33,33,0,455,0,0
+6,Reorder Point,14,34,34,0,421,0,254
+6,Reorder Point,15,41,41,0,380,0,0
+6,Reorder Point,16,38,38,0,342,0,0
+6,Reorder Point,17,29,29,0,313,0,0
+6,Reorder Point,18,33,33,0,280,0,0
+6,Reorder Point,19,30,30,0,250,0,0
+6,Reorder Point,20,46,46,0,204,0,0
+6,Reorder Point,21,24,24,0,180,0,0
+6,Reorder Point,22,53,53,0,127,0,0
+6,Reorder Point,23,34,34,0,347,254,328
+6,Reorder Point,24,42,42,0,305,0,0
+6,Reorder Point,25,24,24,0,281,0,0
+6,Reorder Point,26,40,40,0,241,0,0
+6,Reorder Point,27,28,28,0,213,0,0
+6,Reorder Point,28,23,23,0,190,0,0
+6,Reorder Point,29,23,23,0,167,0,0
+6,Reorder Point,30,43,43,0,124,0,0
+6,Forecast-Based,1,36,36,0,86,0,588
+6,Forecast-Based,2,33,33,0,53,0,0
+6,Forecast-Based,3,47,47,0,6,0,0
+6,Forecast-Based,4,30,6,24,0,0,0
+6,Forecast-Based,5,36,0,36,0,0,0
+6,Forecast-Based,6,42,0,42,0,0,0
+6,Forecast-Based,7,31,0,31,0,0,0
+6,Forecast-Based,8,49,0,49,0,0,0
+6,Forecast-Based,9,38,0,38,0,0,0
+6,Forecast-Based,10,38,38,0,550,588,0
+6,Forecast-Based,11,28,28,0,522,0,0
+6,Forecast-Based,12,34,34,0,488,0,0
+6,Forecast-Based,13,33,33,0,455,0,0
+6,Forecast-Based,14,34,34,0,421,0,254
+6,Forecast-Based,15,41,41,0,380,0,0
+6,Forecast-Based,16,38,38,0,342,0,0
+6,Forecast-Based,17,29,29,0,313,0,0
+6,Forecast-Based,18,33,33,0,280,0,0
+6,Forecast-Based,19,30,30,0,250,0,0
+6,Forecast-Based,20,46,46,0,204,0,0
+6,Forecast-Based,21,24,24,0,180,0,0
+6,Forecast-Based,22,53,53,0,127,0,0
+6,Forecast-Based,23,34,34,0,347,254,328
+6,Forecast-Based,24,42,42,0,305,0,0
+6,Forecast-Based,25,24,24,0,281,0,0
+6,Forecast-Based,26,40,40,0,241,0,0
+6,Forecast-Based,27,28,28,0,213,0,0
+6,Forecast-Based,28,23,23,0,190,0,0
+6,Forecast-Based,29,23,23,0,167,0,0
+6,Forecast-Based,30,43,43,0,124,0,0
+7,Fixed Replenishment,1,35,35,0,87,0,497
+7,Fixed Replenishment,2,26,26,0,61,0,0
+7,Fixed Replenishment,3,40,40,0,21,0,0
+7,Fixed Replenishment,4,31,21,10,0,0,0
+7,Fixed Replenishment,5,39,0,39,0,0,0
+7,Fixed Replenishment,6,40,0,40,0,0,0
+7,Fixed Replenishment,7,27,0,27,0,0,0
+7,Fixed Replenishment,8,48,0,48,0,0,0
+7,Fixed Replenishment,9,46,0,46,0,0,0
+7,Fixed Replenishment,10,38,38,0,459,497,0
+7,Fixed Replenishment,11,39,39,0,420,0,0
+7,Fixed Replenishment,12,28,28,0,392,0,0
+7,Fixed Replenishment,13,34,34,0,358,0,0
+7,Fixed Replenishment,14,30,30,0,328,0,0
+7,Fixed Replenishment,15,38,38,0,290,0,497
+7,Fixed Replenishment,16,31,31,0,259,0,0
+7,Fixed Replenishment,17,33,33,0,226,0,0
+7,Fixed Replenishment,18,35,35,0,191,0,0
+7,Fixed Replenishment,19,39,39,0,152,0,0
+7,Fixed Replenishment,20,54,54,0,98,0,0
+7,Fixed Replenishment,21,27,27,0,71,0,0
+7,Fixed Replenishment,22,43,43,0,28,0,0
+7,Fixed Replenishment,23,37,28,9,0,0,0
+7,Fixed Replenishment,24,37,37,0,460,497,0
+7,Fixed Replenishment,25,27,27,0,433,0,0
+7,Fixed Replenishment,26,35,35,0,398,0,0
+7,Fixed Replenishment,27,27,27,0,371,0,0
+7,Fixed Replenishment,28,28,28,0,343,0,0
+7,Fixed Replenishment,29,28,28,0,315,0,497
+7,Fixed Replenishment,30,40,40,0,275,0,0
+7,Reorder Point,1,35,35,0,87,0,588
+7,Reorder Point,2,26,26,0,61,0,0
+7,Reorder Point,3,40,40,0,21,0,0
+7,Reorder Point,4,31,21,10,0,0,0
+7,Reorder Point,5,39,0,39,0,0,0
+7,Reorder Point,6,40,0,40,0,0,0
+7,Reorder Point,7,27,0,27,0,0,0
+7,Reorder Point,8,48,0,48,0,0,0
+7,Reorder Point,9,46,0,46,0,0,0
+7,Reorder Point,10,38,38,0,550,588,0
+7,Reorder Point,11,39,39,0,511,0,0
+7,Reorder Point,12,28,28,0,483,0,0
+7,Reorder Point,13,34,34,0,449,0,0
+7,Reorder Point,14,30,30,0,419,0,256
+7,Reorder Point,15,38,38,0,381,0,0
+7,Reorder Point,16,31,31,0,350,0,0
+7,Reorder Point,17,33,33,0,317,0,0
+7,Reorder Point,18,35,35,0,282,0,0
+7,Reorder Point,19,39,39,0,243,0,0
+7,Reorder Point,20,54,54,0,189,0,0
+7,Reorder Point,21,27,27,0,162,0,0
+7,Reorder Point,22,43,43,0,119,0,0
+7,Reorder Point,23,37,37,0,338,256,336
+7,Reorder Point,24,37,37,0,301,0,0
+7,Reorder Point,25,27,27,0,274,0,0
+7,Reorder Point,26,35,35,0,239,0,0
+7,Reorder Point,27,27,27,0,212,0,0
+7,Reorder Point,28,28,28,0,184,0,0
+7,Reorder Point,29,28,28,0,156,0,0
+7,Reorder Point,30,40,40,0,116,0,0
+7,Forecast-Based,1,35,35,0,87,0,588
+7,Forecast-Based,2,26,26,0,61,0,0
+7,Forecast-Based,3,40,40,0,21,0,0
+7,Forecast-Based,4,31,21,10,0,0,0
+7,Forecast-Based,5,39,0,39,0,0,0
+7,Forecast-Based,6,40,0,40,0,0,0
+7,Forecast-Based,7,27,0,27,0,0,0
+7,Forecast-Based,8,48,0,48,0,0,0
+7,Forecast-Based,9,46,0,46,0,0,0
+7,Forecast-Based,10,38,38,0,550,588,0
+7,Forecast-Based,11,39,39,0,511,0,0
+7,Forecast-Based,12,28,28,0,483,0,0
+7,Forecast-Based,13,34,34,0,449,0,0
+7,Forecast-Based,14,30,30,0,419,0,256
+7,Forecast-Based,15,38,38,0,381,0,0
+7,Forecast-Based,16,31,31,0,350,0,0
+7,Forecast-Based,17,33,33,0,317,0,0
+7,Forecast-Based,18,35,35,0,282,0,0
+7,Forecast-Based,19,39,39,0,243,0,0
+7,Forecast-Based,20,54,54,0,189,0,0
+7,Forecast-Based,21,27,27,0,162,0,0
+7,Forecast-Based,22,43,43,0,119,0,0
+7,Forecast-Based,23,37,37,0,338,256,336
+7,Forecast-Based,24,37,37,0,301,0,0
+7,Forecast-Based,25,27,27,0,274,0,0
+7,Forecast-Based,26,35,35,0,239,0,0
+7,Forecast-Based,27,27,27,0,212,0,0
+7,Forecast-Based,28,28,28,0,184,0,0
+7,Forecast-Based,29,28,28,0,156,0,0
+7,Forecast-Based,30,40,40,0,116,0,0
+8,Fixed Replenishment,1,35,35,0,87,0,497
+8,Fixed Replenishment,2,27,27,0,60,0,0
+8,Fixed Replenishment,3,46,46,0,14,0,0
+8,Fixed Replenishment,4,33,14,19,0,0,0
+8,Fixed Replenishment,5,34,0,34,0,0,0
+8,Fixed Replenishment,6,37,0,37,0,0,0
+8,Fixed Replenishment,7,35,0,35,0,0,0
+8,Fixed Replenishment,8,46,0,46,0,0,0
+8,Fixed Replenishment,9,39,0,39,0,0,0
+8,Fixed Replenishment,10,47,47,0,450,497,0
+8,Fixed Replenishment,11,36,36,0,414,0,0
+8,Fixed Replenishment,12,30,30,0,384,0,0
+8,Fixed Replenishment,13,34,34,0,350,0,0
+8,Fixed Replenishment,14,39,39,0,311,0,497
+8,Fixed Replenishment,15,35,35,0,276,0,0
+8,Fixed Replenishment,16,31,31,0,245,0,0
+8,Fixed Replenishment,17,30,30,0,215,0,0
+8,Fixed Replenishment,18,36,36,0,179,0,0
+8,Fixed Replenishment,19,34,34,0,145,0,0
+8,Fixed Replenishment,20,49,49,0,96,0,0
+8,Fixed Replenishment,21,27,27,0,69,0,0
+8,Fixed Replenishment,22,42,42,0,27,0,0
+8,Fixed Replenishment,23,31,31,0,493,497,0
+8,Fixed Replenishment,24,43,43,0,450,0,0
+8,Fixed Replenishment,25,25,25,0,425,0,0
+8,Fixed Replenishment,26,36,36,0,389,0,0
+8,Fixed Replenishment,27,28,28,0,361,0,0
+8,Fixed Replenishment,28,28,28,0,333,0,0
+8,Fixed Replenishment,29,28,28,0,305,0,497
+8,Fixed Replenishment,30,46,46,0,259,0,0
+8,Reorder Point,1,35,35,0,87,0,588
+8,Reorder Point,2,27,27,0,60,0,0
+8,Reorder Point,3,46,46,0,14,0,0
+8,Reorder Point,4,33,14,19,0,0,0
+8,Reorder Point,5,34,0,34,0,0,0
+8,Reorder Point,6,37,0,37,0,0,0
+8,Reorder Point,7,35,0,35,0,0,0
+8,Reorder Point,8,46,0,46,0,0,0
+8,Reorder Point,9,39,0,39,0,0,0
+8,Reorder Point,10,47,47,0,541,588,0
+8,Reorder Point,11,36,36,0,505,0,0
+8,Reorder Point,12,30,30,0,475,0,0
+8,Reorder Point,13,34,34,0,441,0,0
+8,Reorder Point,14,39,39,0,402,0,272
+8,Reorder Point,15,35,35,0,367,0,0
+8,Reorder Point,16,31,31,0,336,0,0
+8,Reorder Point,17,30,30,0,306,0,0
+8,Reorder Point,18,36,36,0,270,0,0
+8,Reorder Point,19,34,34,0,236,0,0
+8,Reorder Point,20,49,49,0,187,0,0
+8,Reorder Point,21,27,27,0,160,0,0
+8,Reorder Point,22,42,42,0,118,0,0
+8,Reorder Point,23,31,31,0,359,272,316
+8,Reorder Point,24,43,43,0,316,0,0
+8,Reorder Point,25,25,25,0,291,0,0
+8,Reorder Point,26,36,36,0,255,0,0
+8,Reorder Point,27,28,28,0,227,0,0
+8,Reorder Point,28,28,28,0,199,0,0
+8,Reorder Point,29,28,28,0,171,0,0
+8,Reorder Point,30,46,46,0,125,0,0
+8,Forecast-Based,1,35,35,0,87,0,588
+8,Forecast-Based,2,27,27,0,60,0,0
+8,Forecast-Based,3,46,46,0,14,0,0
+8,Forecast-Based,4,33,14,19,0,0,0
+8,Forecast-Based,5,34,0,34,0,0,0
+8,Forecast-Based,6,37,0,37,0,0,0
+8,Forecast-Based,7,35,0,35,0,0,0
+8,Forecast-Based,8,46,0,46,0,0,0
+8,Forecast-Based,9,39,0,39,0,0,0
+8,Forecast-Based,10,47,47,0,541,588,0
+8,Forecast-Based,11,36,36,0,505,0,0
+8,Forecast-Based,12,30,30,0,475,0,0
+8,Forecast-Based,13,34,34,0,441,0,0
+8,Forecast-Based,14,39,39,0,402,0,272
+8,Forecast-Based,15,35,35,0,367,0,0
+8,Forecast-Based,16,31,31,0,336,0,0
+8,Forecast-Based,17,30,30,0,306,0,0
+8,Forecast-Based,18,36,36,0,270,0,0
+8,Forecast-Based,19,34,34,0,236,0,0
+8,Forecast-Based,20,49,49,0,187,0,0
+8,Forecast-Based,21,27,27,0,160,0,0
+8,Forecast-Based,22,42,42,0,118,0,0
+8,Forecast-Based,23,31,31,0,359,272,316
+8,Forecast-Based,24,43,43,0,316,0,0
+8,Forecast-Based,25,25,25,0,291,0,0
+8,Forecast-Based,26,36,36,0,255,0,0
+8,Forecast-Based,27,28,28,0,227,0,0
+8,Forecast-Based,28,28,28,0,199,0,0
+8,Forecast-Based,29,28,28,0,171,0,0
+8,Forecast-Based,30,46,46,0,125,0,0
+9,Fixed Replenishment,1,33,33,0,89,0,497
+9,Fixed Replenishment,2,29,29,0,60,0,0
+9,Fixed Replenishment,3,40,40,0,20,0,0
+9,Fixed Replenishment,4,24,20,4,0,0,0
+9,Fixed Replenishment,5,46,0,46,0,0,0
+9,Fixed Replenishment,6,34,0,34,0,0,0
+9,Fixed Replenishment,7,31,0,31,0,0,0
+9,Fixed Replenishment,8,50,0,50,0,0,0
+9,Fixed Replenishment,9,34,0,34,0,0,0
+9,Fixed Replenishment,10,35,35,0,462,497,0
+9,Fixed Replenishment,11,32,32,0,430,0,0
+9,Fixed Replenishment,12,34,34,0,396,0,0
+9,Fixed Replenishment,13,39,39,0,357,0,0
+9,Fixed Replenishment,14,36,36,0,321,0,0
+9,Fixed Replenishment,15,35,35,0,286,0,497
+9,Fixed Replenishment,16,41,41,0,245,0,0
+9,Fixed Replenishment,17,36,36,0,209,0,0
+9,Fixed Replenishment,18,36,36,0,173,0,0
+9,Fixed Replenishment,19,34,34,0,139,0,0
+9,Fixed Replenishment,20,49,49,0,90,0,0
+9,Fixed Replenishment,21,29,29,0,61,0,0
+9,Fixed Replenishment,22,52,52,0,9,0,0
+9,Fixed Replenishment,23,31,9,22,0,0,0
+9,Fixed Replenishment,24,40,40,0,457,497,0
+9,Fixed Replenishment,25,26,26,0,431,0,0
+9,Fixed Replenishment,26,38,38,0,393,0,0
+9,Fixed Replenishment,27,26,26,0,367,0,0
+9,Fixed Replenishment,28,34,34,0,333,0,0
+9,Fixed Replenishment,29,27,27,0,306,0,497
+9,Fixed Replenishment,30,45,45,0,261,0,0
+9,Reorder Point,1,33,33,0,89,0,586
+9,Reorder Point,2,29,29,0,60,0,0
+9,Reorder Point,3,40,40,0,20,0,0
+9,Reorder Point,4,24,20,4,0,0,0
+9,Reorder Point,5,46,0,46,0,0,0
+9,Reorder Point,6,34,0,34,0,0,0
+9,Reorder Point,7,31,0,31,0,0,0
+9,Reorder Point,8,50,0,50,0,0,0
+9,Reorder Point,9,34,0,34,0,0,0
+9,Reorder Point,10,35,35,0,551,586,0
+9,Reorder Point,11,32,32,0,519,0,0
+9,Reorder Point,12,34,34,0,485,0,0
+9,Reorder Point,13,39,39,0,446,0,0
+9,Reorder Point,14,36,36,0,410,0,264
+9,Reorder Point,15,35,35,0,375,0,0
+9,Reorder Point,16,41,41,0,334,0,0
+9,Reorder Point,17,36,36,0,298,0,0
+9,Reorder Point,18,36,36,0,262,0,0
+9,Reorder Point,19,34,34,0,228,0,0
+9,Reorder Point,20,49,49,0,179,0,0
+9,Reorder Point,21,29,29,0,150,0,0
+9,Reorder Point,22,52,52,0,98,0,0
+9,Reorder Point,23,31,31,0,331,264,344
+9,Reorder Point,24,40,40,0,291,0,0
+9,Reorder Point,25,26,26,0,265,0,0
+9,Reorder Point,26,38,38,0,227,0,0
+9,Reorder Point,27,26,26,0,201,0,0
+9,Reorder Point,28,34,34,0,167,0,0
+9,Reorder Point,29,27,27,0,140,0,0
+9,Reorder Point,30,45,45,0,95,0,0
+9,Forecast-Based,1,33,33,0,89,0,586
+9,Forecast-Based,2,29,29,0,60,0,0
+9,Forecast-Based,3,40,40,0,20,0,0
+9,Forecast-Based,4,24,20,4,0,0,0
+9,Forecast-Based,5,46,0,46,0,0,0
+9,Forecast-Based,6,34,0,34,0,0,0
+9,Forecast-Based,7,31,0,31,0,0,0
+9,Forecast-Based,8,50,0,50,0,0,0
+9,Forecast-Based,9,34,0,34,0,0,0
+9,Forecast-Based,10,35,35,0,551,586,0
+9,Forecast-Based,11,32,32,0,519,0,0
+9,Forecast-Based,12,34,34,0,485,0,0
+9,Forecast-Based,13,39,39,0,446,0,0
+9,Forecast-Based,14,36,36,0,410,0,264
+9,Forecast-Based,15,35,35,0,375,0,0
+9,Forecast-Based,16,41,41,0,334,0,0
+9,Forecast-Based,17,36,36,0,298,0,0
+9,Forecast-Based,18,36,36,0,262,0,0
+9,Forecast-Based,19,34,34,0,228,0,0
+9,Forecast-Based,20,49,49,0,179,0,0
+9,Forecast-Based,21,29,29,0,150,0,0
+9,Forecast-Based,22,52,52,0,98,0,0
+9,Forecast-Based,23,31,31,0,331,264,344
+9,Forecast-Based,24,40,40,0,291,0,0
+9,Forecast-Based,25,26,26,0,265,0,0
+9,Forecast-Based,26,38,38,0,227,0,0
+9,Forecast-Based,27,26,26,0,201,0,0
+9,Forecast-Based,28,34,34,0,167,0,0
+9,Forecast-Based,29,27,27,0,140,0,0
+9,Forecast-Based,30,45,45,0,95,0,0
+10,Fixed Replenishment,1,38,38,0,84,0,497
+10,Fixed Replenishment,2,29,29,0,55,0,0
+10,Fixed Replenishment,3,48,48,0,7,0,0
+10,Fixed Replenishment,4,24,7,17,0,0,0
+10,Fixed Replenishment,5,40,0,40,0,0,0
+10,Fixed Replenishment,6,36,0,36,0,0,0
+10,Fixed Replenishment,7,33,0,33,0,0,0
+10,Fixed Replenishment,8,40,0,40,0,0,0
+10,Fixed Replenishment,9,38,0,38,0,0,0
+10,Fixed Replenishment,10,50,50,0,447,497,0
+10,Fixed Replenishment,11,30,30,0,417,0,0
+10,Fixed Replenishment,12,29,29,0,388,0,0
+10,Fixed Replenishment,13,31,31,0,357,0,0
+10,Fixed Replenishment,14,40,40,0,317,0,497
+10,Fixed Replenishment,15,37,37,0,280,0,0
+10,Fixed Replenishment,16,35,35,0,245,0,0
+10,Fixed Replenishment,17,24,24,0,221,0,0
+10,Fixed Replenishment,18,30,30,0,191,0,0
+10,Fixed Replenishment,19,32,32,0,159,0,0
+10,Fixed Replenishment,20,46,46,0,113,0,0
+10,Fixed Replenishment,21,32,32,0,81,0,0
+10,Fixed Replenishment,22,56,56,0,25,0,0
+10,Fixed Replenishment,23,37,37,0,485,497,0
+10,Fixed Replenishment,24,43,43,0,442,0,0
+10,Fixed Replenishment,25,31,31,0,411,0,0
+10,Fixed Replenishment,26,41,41,0,370,0,0
+10,Fixed Replenishment,27,28,28,0,342,0,0
+10,Fixed Replenishment,28,30,30,0,312,0,497
+10,Fixed Replenishment,29,23,23,0,289,0,0
+10,Fixed Replenishment,30,38,38,0,251,0,0
+10,Reorder Point,1,38,38,0,84,0,590
+10,Reorder Point,2,29,29,0,55,0,0
+10,Reorder Point,3,48,48,0,7,0,0
+10,Reorder Point,4,24,7,17,0,0,0
+10,Reorder Point,5,40,0,40,0,0,0
+10,Reorder Point,6,36,0,36,0,0,0
+10,Reorder Point,7,33,0,33,0,0,0
+10,Reorder Point,8,40,0,40,0,0,0
+10,Reorder Point,9,38,0,38,0,0,0
+10,Reorder Point,10,50,50,0,540,590,0
+10,Reorder Point,11,30,30,0,510,0,0
+10,Reorder Point,12,29,29,0,481,0,0
+10,Reorder Point,13,31,31,0,450,0,0
+10,Reorder Point,14,40,40,0,410,0,264
+10,Reorder Point,15,37,37,0,373,0,0
+10,Reorder Point,16,35,35,0,338,0,0
+10,Reorder Point,17,24,24,0,314,0,0
+10,Reorder Point,18,30,30,0,284,0,0
+10,Reorder Point,19,32,32,0,252,0,0
+10,Reorder Point,20,46,46,0,206,0,0
+10,Reorder Point,21,32,32,0,174,0,0
+10,Reorder Point,22,56,56,0,118,0,0
+10,Reorder Point,23,37,37,0,345,264,330
+10,Reorder Point,24,43,43,0,302,0,0
+10,Reorder Point,25,31,31,0,271,0,0
+10,Reorder Point,26,41,41,0,230,0,0
+10,Reorder Point,27,28,28,0,202,0,0
+10,Reorder Point,28,30,30,0,172,0,0
+10,Reorder Point,29,23,23,0,149,0,0
+10,Reorder Point,30,38,38,0,111,0,0
+10,Forecast-Based,1,38,38,0,84,0,590
+10,Forecast-Based,2,29,29,0,55,0,0
+10,Forecast-Based,3,48,48,0,7,0,0
+10,Forecast-Based,4,24,7,17,0,0,0
+10,Forecast-Based,5,40,0,40,0,0,0
+10,Forecast-Based,6,36,0,36,0,0,0
+10,Forecast-Based,7,33,0,33,0,0,0
+10,Forecast-Based,8,40,0,40,0,0,0
+10,Forecast-Based,9,38,0,38,0,0,0
+10,Forecast-Based,10,50,50,0,540,590,0
+10,Forecast-Based,11,30,30,0,510,0,0
+10,Forecast-Based,12,29,29,0,481,0,0
+10,Forecast-Based,13,31,31,0,450,0,0
+10,Forecast-Based,14,40,40,0,410,0,264
+10,Forecast-Based,15,37,37,0,373,0,0
+10,Forecast-Based,16,35,35,0,338,0,0
+10,Forecast-Based,17,24,24,0,314,0,0
+10,Forecast-Based,18,30,30,0,284,0,0
+10,Forecast-Based,19,32,32,0,252,0,0
+10,Forecast-Based,20,46,46,0,206,0,0
+10,Forecast-Based,21,32,32,0,174,0,0
+10,Forecast-Based,22,56,56,0,118,0,0
+10,Forecast-Based,23,37,37,0,345,264,330
+10,Forecast-Based,24,43,43,0,302,0,0
+10,Forecast-Based,25,31,31,0,271,0,0
+10,Forecast-Based,26,41,41,0,230,0,0
+10,Forecast-Based,27,28,28,0,202,0,0
+10,Forecast-Based,28,30,30,0,172,0,0
+10,Forecast-Based,29,23,23,0,149,0,0
+10,Forecast-Based,30,38,38,0,111,0,0
+11,Fixed Replenishment,1,41,41,0,81,0,497
+11,Fixed Replenishment,2,25,25,0,56,0,0
+11,Fixed Replenishment,3,44,44,0,12,0,0
+11,Fixed Replenishment,4,26,12,14,0,0,0
+11,Fixed Replenishment,5,40,0,40,0,0,0
+11,Fixed Replenishment,6,37,0,37,0,0,0
+11,Fixed Replenishment,7,38,0,38,0,0,0
+11,Fixed Replenishment,8,48,0,48,0,0,0
+11,Fixed Replenishment,9,37,0,37,0,0,0
+11,Fixed Replenishment,10,46,46,0,451,497,0
+11,Fixed Replenishment,11,31,31,0,420,0,0
+11,Fixed Replenishment,12,36,36,0,384,0,0
+11,Fixed Replenishment,13,37,37,0,347,0,0
+11,Fixed Replenishment,14,39,39,0,308,0,497
+11,Fixed Replenishment,15,43,43,0,265,0,0
+11,Fixed Replenishment,16,34,34,0,231,0,0
+11,Fixed Replenishment,17,25,25,0,206,0,0
+11,Fixed Replenishment,18,32,32,0,174,0,0
+11,Fixed Replenishment,19,31,31,0,143,0,0
+11,Fixed Replenishment,20,38,38,0,105,0,0
+11,Fixed Replenishment,21,32,32,0,73,0,0
+11,Fixed Replenishment,22,57,57,0,16,0,0
+11,Fixed Replenishment,23,34,34,0,479,497,0
+11,Fixed Replenishment,24,39,39,0,440,0,0
+11,Fixed Replenishment,25,25,25,0,415,0,0
+11,Fixed Replenishment,26,42,42,0,373,0,0
+11,Fixed Replenishment,27,31,31,0,342,0,0
+11,Fixed Replenishment,28,29,29,0,313,0,497
+11,Fixed Replenishment,29,31,31,0,282,0,0
+11,Fixed Replenishment,30,40,40,0,242,0,0
+11,Reorder Point,1,41,41,0,81,0,594
+11,Reorder Point,2,25,25,0,56,0,0
+11,Reorder Point,3,44,44,0,12,0,0
+11,Reorder Point,4,26,12,14,0,0,0
+11,Reorder Point,5,40,0,40,0,0,0
+11,Reorder Point,6,37,0,37,0,0,0
+11,Reorder Point,7,38,0,38,0,0,0
+11,Reorder Point,8,48,0,48,0,0,0
+11,Reorder Point,9,37,0,37,0,0,0
+11,Reorder Point,10,46,46,0,548,594,0
+11,Reorder Point,11,31,31,0,517,0,0
+11,Reorder Point,12,36,36,0,481,0,0
+11,Reorder Point,13,37,37,0,444,0,0
+11,Reorder Point,14,39,39,0,405,0,270
+11,Reorder Point,15,43,43,0,362,0,0
+11,Reorder Point,16,34,34,0,328,0,0
+11,Reorder Point,17,25,25,0,303,0,0
+11,Reorder Point,18,32,32,0,271,0,0
+11,Reorder Point,19,31,31,0,240,0,0
+11,Reorder Point,20,38,38,0,202,0,0
+11,Reorder Point,21,32,32,0,170,0,0
+11,Reorder Point,22,57,57,0,113,0,0
+11,Reorder Point,23,34,34,0,349,270,326
+11,Reorder Point,24,39,39,0,310,0,0
+11,Reorder Point,25,25,25,0,285,0,0
+11,Reorder Point,26,42,42,0,243,0,0
+11,Reorder Point,27,31,31,0,212,0,0
+11,Reorder Point,28,29,29,0,183,0,0
+11,Reorder Point,29,31,31,0,152,0,0
+11,Reorder Point,30,40,40,0,112,0,0
+11,Forecast-Based,1,41,41,0,81,0,594
+11,Forecast-Based,2,25,25,0,56,0,0
+11,Forecast-Based,3,44,44,0,12,0,0
+11,Forecast-Based,4,26,12,14,0,0,0
+11,Forecast-Based,5,40,0,40,0,0,0
+11,Forecast-Based,6,37,0,37,0,0,0
+11,Forecast-Based,7,38,0,38,0,0,0
+11,Forecast-Based,8,48,0,48,0,0,0
+11,Forecast-Based,9,37,0,37,0,0,0
+11,Forecast-Based,10,46,46,0,548,594,0
+11,Forecast-Based,11,31,31,0,517,0,0
+11,Forecast-Based,12,36,36,0,481,0,0
+11,Forecast-Based,13,37,37,0,444,0,0
+11,Forecast-Based,14,39,39,0,405,0,270
+11,Forecast-Based,15,43,43,0,362,0,0
+11,Forecast-Based,16,34,34,0,328,0,0
+11,Forecast-Based,17,25,25,0,303,0,0
+11,Forecast-Based,18,32,32,0,271,0,0
+11,Forecast-Based,19,31,31,0,240,0,0
+11,Forecast-Based,20,38,38,0,202,0,0
+11,Forecast-Based,21,32,32,0,170,0,0
+11,Forecast-Based,22,57,57,0,113,0,0
+11,Forecast-Based,23,34,34,0,349,270,326
+11,Forecast-Based,24,39,39,0,310,0,0
+11,Forecast-Based,25,25,25,0,285,0,0
+11,Forecast-Based,26,42,42,0,243,0,0
+11,Forecast-Based,27,31,31,0,212,0,0
+11,Forecast-Based,28,29,29,0,183,0,0
+11,Forecast-Based,29,31,31,0,152,0,0
+11,Forecast-Based,30,40,40,0,112,0,0
+12,Fixed Replenishment,1,40,40,0,82,0,497
+12,Fixed Replenishment,2,32,32,0,50,0,0
+12,Fixed Replenishment,3,34,34,0,16,0,0
+12,Fixed Replenishment,4,26,16,10,0,0,0
+12,Fixed Replenishment,5,44,0,44,0,0,0
+12,Fixed Replenishment,6,45,0,45,0,0,0
+12,Fixed Replenishment,7,32,0,32,0,0,0
+12,Fixed Replenishment,8,48,0,48,0,0,0
+12,Fixed Replenishment,9,31,0,31,0,0,0
+12,Fixed Replenishment,10,39,39,0,458,497,0
+12,Fixed Replenishment,11,31,31,0,427,0,0
+12,Fixed Replenishment,12,29,29,0,398,0,0
+12,Fixed Replenishment,13,36,36,0,362,0,0
+12,Fixed Replenishment,14,35,35,0,327,0,0
+12,Fixed Replenishment,15,43,43,0,284,0,497
+12,Fixed Replenishment,16,28,28,0,256,0,0
+12,Fixed Replenishment,17,32,32,0,224,0,0
+12,Fixed Replenishment,18,30,30,0,194,0,0
+12,Fixed Replenishment,19,40,40,0,154,0,0
+12,Fixed Replenishment,20,54,54,0,100,0,0
+12,Fixed Replenishment,21,37,37,0,63,0,0
+12,Fixed Replenishment,22,54,54,0,9,0,0
+12,Fixed Replenishment,23,31,9,22,0,0,0
+12,Fixed Replenishment,24,40,40,0,457,497,0
+12,Fixed Replenishment,25,29,29,0,428,0,0
+12,Fixed Replenishment,26,36,36,0,392,0,0
+12,Fixed Replenishment,27,26,26,0,366,0,0
+12,Fixed Replenishment,28,30,30,0,336,0,0
+12,Fixed Replenishment,29,21,21,0,315,0,497
+12,Fixed Replenishment,30,32,32,0,283,0,0
+12,Reorder Point,1,40,40,0,82,0,592
+12,Reorder Point,2,32,32,0,50,0,0
+12,Reorder Point,3,34,34,0,16,0,0
+12,Reorder Point,4,26,16,10,0,0,0
+12,Reorder Point,5,44,0,44,0,0,0
+12,Reorder Point,6,45,0,45,0,0,0
+12,Reorder Point,7,32,0,32,0,0,0
+12,Reorder Point,8,48,0,48,0,0,0
+12,Reorder Point,9,31,0,31,0,0,0
+12,Reorder Point,10,39,39,0,553,592,0
+12,Reorder Point,11,31,31,0,522,0,0
+12,Reorder Point,12,29,29,0,493,0,0
+12,Reorder Point,13,36,36,0,457,0,0
+12,Reorder Point,14,35,35,0,422,0,252
+12,Reorder Point,15,43,43,0,379,0,0
+12,Reorder Point,16,28,28,0,351,0,0
+12,Reorder Point,17,32,32,0,319,0,0
+12,Reorder Point,18,30,30,0,289,0,0
+12,Reorder Point,19,40,40,0,249,0,0
+12,Reorder Point,20,54,54,0,195,0,0
+12,Reorder Point,21,37,37,0,158,0,0
+12,Reorder Point,22,54,54,0,104,0,0
+12,Reorder Point,23,31,31,0,325,252,350
+12,Reorder Point,24,40,40,0,285,0,0
+12,Reorder Point,25,29,29,0,256,0,0
+12,Reorder Point,26,36,36,0,220,0,0
+12,Reorder Point,27,26,26,0,194,0,0
+12,Reorder Point,28,30,30,0,164,0,0
+12,Reorder Point,29,21,21,0,143,0,0
+12,Reorder Point,30,32,32,0,111,0,0
+12,Forecast-Based,1,40,40,0,82,0,592
+12,Forecast-Based,2,32,32,0,50,0,0
+12,Forecast-Based,3,34,34,0,16,0,0
+12,Forecast-Based,4,26,16,10,0,0,0
+12,Forecast-Based,5,44,0,44,0,0,0
+12,Forecast-Based,6,45,0,45,0,0,0
+12,Forecast-Based,7,32,0,32,0,0,0
+12,Forecast-Based,8,48,0,48,0,0,0
+12,Forecast-Based,9,31,0,31,0,0,0
+12,Forecast-Based,10,39,39,0,553,592,0
+12,Forecast-Based,11,31,31,0,522,0,0
+12,Forecast-Based,12,29,29,0,493,0,0
+12,Forecast-Based,13,36,36,0,457,0,0
+12,Forecast-Based,14,35,35,0,422,0,252
+12,Forecast-Based,15,43,43,0,379,0,0
+12,Forecast-Based,16,28,28,0,351,0,0
+12,Forecast-Based,17,32,32,0,319,0,0
+12,Forecast-Based,18,30,30,0,289,0,0
+12,Forecast-Based,19,40,40,0,249,0,0
+12,Forecast-Based,20,54,54,0,195,0,0
+12,Forecast-Based,21,37,37,0,158,0,0
+12,Forecast-Based,22,54,54,0,104,0,0
+12,Forecast-Based,23,31,31,0,325,252,350
+12,Forecast-Based,24,40,40,0,285,0,0
+12,Forecast-Based,25,29,29,0,256,0,0
+12,Forecast-Based,26,36,36,0,220,0,0
+12,Forecast-Based,27,26,26,0,194,0,0
+12,Forecast-Based,28,30,30,0,164,0,0
+12,Forecast-Based,29,21,21,0,143,0,0
+12,Forecast-Based,30,32,32,0,111,0,0
+13,Fixed Replenishment,1,32,32,0,90,0,497
+13,Fixed Replenishment,2,26,26,0,64,0,0
+13,Fixed Replenishment,3,43,43,0,21,0,0
+13,Fixed Replenishment,4,24,21,3,0,0,0
+13,Fixed Replenishment,5,43,0,43,0,0,0
+13,Fixed Replenishment,6,39,0,39,0,0,0
+13,Fixed Replenishment,7,29,0,29,0,0,0
+13,Fixed Replenishment,8,37,0,37,0,0,0
+13,Fixed Replenishment,9,41,0,41,0,0,0
+13,Fixed Replenishment,10,37,37,0,460,497,0
+13,Fixed Replenishment,11,34,34,0,426,0,0
+13,Fixed Replenishment,12,32,32,0,394,0,0
+13,Fixed Replenishment,13,32,32,0,362,0,0
+13,Fixed Replenishment,14,34,34,0,328,0,0
+13,Fixed Replenishment,15,35,35,0,293,0,497
+13,Fixed Replenishment,16,33,33,0,260,0,0
+13,Fixed Replenishment,17,26,26,0,234,0,0
+13,Fixed Replenishment,18,32,32,0,202,0,0
+13,Fixed Replenishment,19,31,31,0,171,0,0
+13,Fixed Replenishment,20,58,58,0,113,0,0
+13,Fixed Replenishment,21,25,25,0,88,0,0
+13,Fixed Replenishment,22,50,50,0,38,0,0
+13,Fixed Replenishment,23,32,32,0,6,0,0
+13,Fixed Replenishment,24,46,46,0,457,497,0
+13,Fixed Replenishment,25,28,28,0,429,0,0
+13,Fixed Replenishment,26,34,34,0,395,0,0
+13,Fixed Replenishment,27,27,27,0,368,0,0
+13,Fixed Replenishment,28,33,33,0,335,0,0
+13,Fixed Replenishment,29,26,26,0,309,0,497
+13,Fixed Replenishment,30,35,35,0,274,0,0
+13,Reorder Point,1,32,32,0,90,0,584
+13,Reorder Point,2,26,26,0,64,0,0
+13,Reorder Point,3,43,43,0,21,0,0
+13,Reorder Point,4,24,21,3,0,0,0
+13,Reorder Point,5,43,0,43,0,0,0
+13,Reorder Point,6,39,0,39,0,0,0
+13,Reorder Point,7,29,0,29,0,0,0
+13,Reorder Point,8,37,0,37,0,0,0
+13,Reorder Point,9,41,0,41,0,0,0
+13,Reorder Point,10,37,37,0,547,584,0
+13,Reorder Point,11,34,34,0,513,0,0
+13,Reorder Point,12,32,32,0,481,0,0
+13,Reorder Point,13,32,32,0,449,0,0
+13,Reorder Point,14,34,34,0,415,0,260
+13,Reorder Point,15,35,35,0,380,0,0
+13,Reorder Point,16,33,33,0,347,0,0
+13,Reorder Point,17,26,26,0,321,0,0
+13,Reorder Point,18,32,32,0,289,0,0
+13,Reorder Point,19,31,31,0,258,0,0
+13,Reorder Point,20,58,58,0,200,0,0
+13,Reorder Point,21,25,25,0,175,0,0
+13,Reorder Point,22,50,50,0,125,0,0
+13,Reorder Point,23,32,32,0,353,260,322
+13,Reorder Point,24,46,46,0,307,0,0
+13,Reorder Point,25,28,28,0,279,0,0
+13,Reorder Point,26,34,34,0,245,0,0
+13,Reorder Point,27,27,27,0,218,0,0
+13,Reorder Point,28,33,33,0,185,0,0
+13,Reorder Point,29,26,26,0,159,0,0
+13,Reorder Point,30,35,35,0,124,0,0
+13,Forecast-Based,1,32,32,0,90,0,584
+13,Forecast-Based,2,26,26,0,64,0,0
+13,Forecast-Based,3,43,43,0,21,0,0
+13,Forecast-Based,4,24,21,3,0,0,0
+13,Forecast-Based,5,43,0,43,0,0,0
+13,Forecast-Based,6,39,0,39,0,0,0
+13,Forecast-Based,7,29,0,29,0,0,0
+13,Forecast-Based,8,37,0,37,0,0,0
+13,Forecast-Based,9,41,0,41,0,0,0
+13,Forecast-Based,10,37,37,0,547,584,0
+13,Forecast-Based,11,34,34,0,513,0,0
+13,Forecast-Based,12,32,32,0,481,0,0
+13,Forecast-Based,13,32,32,0,449,0,0
+13,Forecast-Based,14,34,34,0,415,0,260
+13,Forecast-Based,15,35,35,0,380,0,0
+13,Forecast-Based,16,33,33,0,347,0,0
+13,Forecast-Based,17,26,26,0,321,0,0
+13,Forecast-Based,18,32,32,0,289,0,0
+13,Forecast-Based,19,31,31,0,258,0,0
+13,Forecast-Based,20,58,58,0,200,0,0
+13,Forecast-Based,21,25,25,0,175,0,0
+13,Forecast-Based,22,50,50,0,125,0,0
+13,Forecast-Based,23,32,32,0,353,260,322
+13,Forecast-Based,24,46,46,0,307,0,0
+13,Forecast-Based,25,28,28,0,279,0,0
+13,Forecast-Based,26,34,34,0,245,0,0
+13,Forecast-Based,27,27,27,0,218,0,0
+13,Forecast-Based,28,33,33,0,185,0,0
+13,Forecast-Based,29,26,26,0,159,0,0
+13,Forecast-Based,30,35,35,0,124,0,0
+14,Fixed Replenishment,1,33,33,0,89,0,497
+14,Fixed Replenishment,2,29,29,0,60,0,0
+14,Fixed Replenishment,3,35,35,0,25,0,0
+14,Fixed Replenishment,4,29,25,4,0,0,0
+14,Fixed Replenishment,5,41,0,41,0,0,0
+14,Fixed Replenishment,6,35,0,35,0,0,0
+14,Fixed Replenishment,7,34,0,34,0,0,0
+14,Fixed Replenishment,8,47,0,47,0,0,0
+14,Fixed Replenishment,9,43,0,43,0,0,0
+14,Fixed Replenishment,10,39,39,0,458,497,0
+14,Fixed Replenishment,11,37,37,0,421,0,0
+14,Fixed Replenishment,12,27,27,0,394,0,0
+14,Fixed Replenishment,13,42,42,0,352,0,0
+14,Fixed Replenishment,14,30,30,0,322,0,0
+14,Fixed Replenishment,15,37,37,0,285,0,497
+14,Fixed Replenishment,16,40,40,0,245,0,0
+14,Fixed Replenishment,17,28,28,0,217,0,0
+14,Fixed Replenishment,18,35,35,0,182,0,0
+14,Fixed Replenishment,19,37,37,0,145,0,0
+14,Fixed Replenishment,20,49,49,0,96,0,0
+14,Fixed Replenishment,21,26,26,0,70,0,0
+14,Fixed Replenishment,22,46,46,0,24,0,0
+14,Fixed Replenishment,23,31,24,7,0,0,0
+14,Fixed Replenishment,24,42,42,0,455,497,0
+14,Fixed Replenishment,25,27,27,0,428,0,0
+14,Fixed Replenishment,26,36,36,0,392,0,0
+14,Fixed Replenishment,27,26,26,0,366,0,0
+14,Fixed Replenishment,28,33,33,0,333,0,0
+14,Fixed Replenishment,29,28,28,0,305,0,497
+14,Fixed Replenishment,30,44,44,0,261,0,0
+14,Reorder Point,1,33,33,0,89,0,586
+14,Reorder Point,2,29,29,0,60,0,0
+14,Reorder Point,3,35,35,0,25,0,0
+14,Reorder Point,4,29,25,4,0,0,0
+14,Reorder Point,5,41,0,41,0,0,0
+14,Reorder Point,6,35,0,35,0,0,0
+14,Reorder Point,7,34,0,34,0,0,0
+14,Reorder Point,8,47,0,47,0,0,0
+14,Reorder Point,9,43,0,43,0,0,0
+14,Reorder Point,10,39,39,0,547,586,0
+14,Reorder Point,11,37,37,0,510,0,0
+14,Reorder Point,12,27,27,0,483,0,0
+14,Reorder Point,13,42,42,0,441,0,0
+14,Reorder Point,14,30,30,0,411,0,264
+14,Reorder Point,15,37,37,0,374,0,0
+14,Reorder Point,16,40,40,0,334,0,0
+14,Reorder Point,17,28,28,0,306,0,0
+14,Reorder Point,18,35,35,0,271,0,0
+14,Reorder Point,19,37,37,0,234,0,0
+14,Reorder Point,20,49,49,0,185,0,0
+14,Reorder Point,21,26,26,0,159,0,0
+14,Reorder Point,22,46,46,0,113,0,0
+14,Reorder Point,23,31,31,0,346,264,328
+14,Reorder Point,24,42,42,0,304,0,0
+14,Reorder Point,25,27,27,0,277,0,0
+14,Reorder Point,26,36,36,0,241,0,0
+14,Reorder Point,27,26,26,0,215,0,0
+14,Reorder Point,28,33,33,0,182,0,0
+14,Reorder Point,29,28,28,0,154,0,0
+14,Reorder Point,30,44,44,0,110,0,0
+14,Forecast-Based,1,33,33,0,89,0,586
+14,Forecast-Based,2,29,29,0,60,0,0
+14,Forecast-Based,3,35,35,0,25,0,0
+14,Forecast-Based,4,29,25,4,0,0,0
+14,Forecast-Based,5,41,0,41,0,0,0
+14,Forecast-Based,6,35,0,35,0,0,0
+14,Forecast-Based,7,34,0,34,0,0,0
+14,Forecast-Based,8,47,0,47,0,0,0
+14,Forecast-Based,9,43,0,43,0,0,0
+14,Forecast-Based,10,39,39,0,547,586,0
+14,Forecast-Based,11,37,37,0,510,0,0
+14,Forecast-Based,12,27,27,0,483,0,0
+14,Forecast-Based,13,42,42,0,441,0,0
+14,Forecast-Based,14,30,30,0,411,0,264
+14,Forecast-Based,15,37,37,0,374,0,0
+14,Forecast-Based,16,40,40,0,334,0,0
+14,Forecast-Based,17,28,28,0,306,0,0
+14,Forecast-Based,18,35,35,0,271,0,0
+14,Forecast-Based,19,37,37,0,234,0,0
+14,Forecast-Based,20,49,49,0,185,0,0
+14,Forecast-Based,21,26,26,0,159,0,0
+14,Forecast-Based,22,46,46,0,113,0,0
+14,Forecast-Based,23,31,31,0,346,264,328
+14,Forecast-Based,24,42,42,0,304,0,0
+14,Forecast-Based,25,27,27,0,277,0,0
+14,Forecast-Based,26,36,36,0,241,0,0
+14,Forecast-Based,27,26,26,0,215,0,0
+14,Forecast-Based,28,33,33,0,182,0,0
+14,Forecast-Based,29,28,28,0,154,0,0
+14,Forecast-Based,30,44,44,0,110,0,0
+15,Fixed Replenishment,1,35,35,0,87,0,497
+15,Fixed Replenishment,2,31,31,0,56,0,0
+15,Fixed Replenishment,3,48,48,0,8,0,0
+15,Fixed Replenishment,4,27,8,19,0,0,0
+15,Fixed Replenishment,5,39,0,39,0,0,0
+15,Fixed Replenishment,6,30,0,30,0,0,0
+15,Fixed Replenishment,7,33,0,33,0,0,0
+15,Fixed Replenishment,8,49,0,49,0,0,0
+15,Fixed Replenishment,9,37,0,37,0,0,0
+15,Fixed Replenishment,10,39,39,0,458,497,0
+15,Fixed Replenishment,11,34,34,0,424,0,0
+15,Fixed Replenishment,12,37,37,0,387,0,0
+15,Fixed Replenishment,13,34,34,0,353,0,0
+15,Fixed Replenishment,14,40,40,0,313,0,497
+15,Fixed Replenishment,15,43,43,0,270,0,0
+15,Fixed Replenishment,16,34,34,0,236,0,0
+15,Fixed Replenishment,17,29,29,0,207,0,0
+15,Fixed Replenishment,18,36,36,0,171,0,0
+15,Fixed Replenishment,19,36,36,0,135,0,0
+15,Fixed Replenishment,20,37,37,0,98,0,0
+15,Fixed Replenishment,21,33,33,0,65,0,0
+15,Fixed Replenishment,22,56,56,0,9,0,0
+15,Fixed Replenishment,23,33,33,0,473,497,0
+15,Fixed Replenishment,24,41,41,0,432,0,0
+15,Fixed Replenishment,25,20,20,0,412,0,0
+15,Fixed Replenishment,26,37,37,0,375,0,0
+15,Fixed Replenishment,27,25,25,0,350,0,0
+15,Fixed Replenishment,28,22,22,0,328,0,0
+15,Fixed Replenishment,29,28,28,0,300,0,497
+15,Fixed Replenishment,30,39,39,0,261,0,0
+15,Reorder Point,1,35,35,0,87,0,588
+15,Reorder Point,2,31,31,0,56,0,0
+15,Reorder Point,3,48,48,0,8,0,0
+15,Reorder Point,4,27,8,19,0,0,0
+15,Reorder Point,5,39,0,39,0,0,0
+15,Reorder Point,6,30,0,30,0,0,0
+15,Reorder Point,7,33,0,33,0,0,0
+15,Reorder Point,8,49,0,49,0,0,0
+15,Reorder Point,9,37,0,37,0,0,0
+15,Reorder Point,10,39,39,0,549,588,0
+15,Reorder Point,11,34,34,0,515,0,0
+15,Reorder Point,12,37,37,0,478,0,0
+15,Reorder Point,13,34,34,0,444,0,0
+15,Reorder Point,14,40,40,0,404,0,270
+15,Reorder Point,15,43,43,0,361,0,0
+15,Reorder Point,16,34,34,0,327,0,0
+15,Reorder Point,17,29,29,0,298,0,0
+15,Reorder Point,18,36,36,0,262,0,0
+15,Reorder Point,19,36,36,0,226,0,0
+15,Reorder Point,20,37,37,0,189,0,0
+15,Reorder Point,21,33,33,0,156,0,0
+15,Reorder Point,22,56,56,0,100,0,0
+15,Reorder Point,23,33,33,0,337,270,338
+15,Reorder Point,24,41,41,0,296,0,0
+15,Reorder Point,25,20,20,0,276,0,0
+15,Reorder Point,26,37,37,0,239,0,0
+15,Reorder Point,27,25,25,0,214,0,0
+15,Reorder Point,28,22,22,0,192,0,0
+15,Reorder Point,29,28,28,0,164,0,0
+15,Reorder Point,30,39,39,0,125,0,0
+15,Forecast-Based,1,35,35,0,87,0,588
+15,Forecast-Based,2,31,31,0,56,0,0
+15,Forecast-Based,3,48,48,0,8,0,0
+15,Forecast-Based,4,27,8,19,0,0,0
+15,Forecast-Based,5,39,0,39,0,0,0
+15,Forecast-Based,6,30,0,30,0,0,0
+15,Forecast-Based,7,33,0,33,0,0,0
+15,Forecast-Based,8,49,0,49,0,0,0
+15,Forecast-Based,9,37,0,37,0,0,0
+15,Forecast-Based,10,39,39,0,549,588,0
+15,Forecast-Based,11,34,34,0,515,0,0
+15,Forecast-Based,12,37,37,0,478,0,0
+15,Forecast-Based,13,34,34,0,444,0,0
+15,Forecast-Based,14,40,40,0,404,0,270
+15,Forecast-Based,15,43,43,0,361,0,0
+15,Forecast-Based,16,34,34,0,327,0,0
+15,Forecast-Based,17,29,29,0,298,0,0
+15,Forecast-Based,18,36,36,0,262,0,0
+15,Forecast-Based,19,36,36,0,226,0,0
+15,Forecast-Based,20,37,37,0,189,0,0
+15,Forecast-Based,21,33,33,0,156,0,0
+15,Forecast-Based,22,56,56,0,100,0,0
+15,Forecast-Based,23,33,33,0,337,270,338
+15,Forecast-Based,24,41,41,0,296,0,0
+15,Forecast-Based,25,20,20,0,276,0,0
+15,Forecast-Based,26,37,37,0,239,0,0
+15,Forecast-Based,27,25,25,0,214,0,0
+15,Forecast-Based,28,22,22,0,192,0,0
+15,Forecast-Based,29,28,28,0,164,0,0
+15,Forecast-Based,30,39,39,0,125,0,0
+16,Fixed Replenishment,1,38,38,0,84,0,497
+16,Fixed Replenishment,2,28,28,0,56,0,0
+16,Fixed Replenishment,3,36,36,0,20,0,0
+16,Fixed Replenishment,4,26,20,6,0,0,0
+16,Fixed Replenishment,5,46,0,46,0,0,0
+16,Fixed Replenishment,6,44,0,44,0,0,0
+16,Fixed Replenishment,7,25,0,25,0,0,0
+16,Fixed Replenishment,8,48,0,48,0,0,0
+16,Fixed Replenishment,9,46,0,46,0,0,0
+16,Fixed Replenishment,10,33,33,0,464,497,0
+16,Fixed Replenishment,11,31,31,0,433,0,0
+16,Fixed Replenishment,12,27,27,0,406,0,0
+16,Fixed Replenishment,13,33,33,0,373,0,0
+16,Fixed Replenishment,14,37,37,0,336,0,0
+16,Fixed Replenishment,15,36,36,0,300,0,497
+16,Fixed Replenishment,16,34,34,0,266,0,0
+16,Fixed Replenishment,17,26,26,0,240,0,0
+16,Fixed Replenishment,18,32,32,0,208,0,0
+16,Fixed Replenishment,19,33,33,0,175,0,0
+16,Fixed Replenishment,20,46,46,0,129,0,0
+16,Fixed Replenishment,21,36,36,0,93,0,0
+16,Fixed Replenishment,22,49,49,0,44,0,0
+16,Fixed Replenishment,23,35,35,0,9,0,0
+16,Fixed Replenishment,24,44,44,0,462,497,0
+16,Fixed Replenishment,25,28,28,0,434,0,0
+16,Fixed Replenishment,26,41,41,0,393,0,0
+16,Fixed Replenishment,27,27,27,0,366,0,0
+16,Fixed Replenishment,28,32,32,0,334,0,0
+16,Fixed Replenishment,29,27,27,0,307,0,497
+16,Fixed Replenishment,30,36,36,0,271,0,0
+16,Reorder Point,1,38,38,0,84,0,590
+16,Reorder Point,2,28,28,0,56,0,0
+16,Reorder Point,3,36,36,0,20,0,0
+16,Reorder Point,4,26,20,6,0,0,0
+16,Reorder Point,5,46,0,46,0,0,0
+16,Reorder Point,6,44,0,44,0,0,0
+16,Reorder Point,7,25,0,25,0,0,0
+16,Reorder Point,8,48,0,48,0,0,0
+16,Reorder Point,9,46,0,46,0,0,0
+16,Reorder Point,10,33,33,0,557,590,0
+16,Reorder Point,11,31,31,0,526,0,0
+16,Reorder Point,12,27,27,0,499,0,0
+16,Reorder Point,13,33,33,0,466,0,0
+16,Reorder Point,14,37,37,0,429,0,0
+16,Reorder Point,15,36,36,0,393,0,282
+16,Reorder Point,16,34,34,0,359,0,0
+16,Reorder Point,17,26,26,0,333,0,0
+16,Reorder Point,18,32,32,0,301,0,0
+16,Reorder Point,19,33,33,0,268,0,0
+16,Reorder Point,20,46,46,0,222,0,0
+16,Reorder Point,21,36,36,0,186,0,0
+16,Reorder Point,22,49,49,0,137,0,0
+16,Reorder Point,23,35,35,0,102,0,0
+16,Reorder Point,24,44,44,0,340,282,334
+16,Reorder Point,25,28,28,0,312,0,0
+16,Reorder Point,26,41,41,0,271,0,0
+16,Reorder Point,27,27,27,0,244,0,0
+16,Reorder Point,28,32,32,0,212,0,0
+16,Reorder Point,29,27,27,0,185,0,0
+16,Reorder Point,30,36,36,0,149,0,0
+16,Forecast-Based,1,38,38,0,84,0,590
+16,Forecast-Based,2,28,28,0,56,0,0
+16,Forecast-Based,3,36,36,0,20,0,0
+16,Forecast-Based,4,26,20,6,0,0,0
+16,Forecast-Based,5,46,0,46,0,0,0
+16,Forecast-Based,6,44,0,44,0,0,0
+16,Forecast-Based,7,25,0,25,0,0,0
+16,Forecast-Based,8,48,0,48,0,0,0
+16,Forecast-Based,9,46,0,46,0,0,0
+16,Forecast-Based,10,33,33,0,557,590,0
+16,Forecast-Based,11,31,31,0,526,0,0
+16,Forecast-Based,12,27,27,0,499,0,0
+16,Forecast-Based,13,33,33,0,466,0,0
+16,Forecast-Based,14,37,37,0,429,0,0
+16,Forecast-Based,15,36,36,0,393,0,282
+16,Forecast-Based,16,34,34,0,359,0,0
+16,Forecast-Based,17,26,26,0,333,0,0
+16,Forecast-Based,18,32,32,0,301,0,0
+16,Forecast-Based,19,33,33,0,268,0,0
+16,Forecast-Based,20,46,46,0,222,0,0
+16,Forecast-Based,21,36,36,0,186,0,0
+16,Forecast-Based,22,49,49,0,137,0,0
+16,Forecast-Based,23,35,35,0,102,0,0
+16,Forecast-Based,24,44,44,0,340,282,334
+16,Forecast-Based,25,28,28,0,312,0,0
+16,Forecast-Based,26,41,41,0,271,0,0
+16,Forecast-Based,27,27,27,0,244,0,0
+16,Forecast-Based,28,32,32,0,212,0,0
+16,Forecast-Based,29,27,27,0,185,0,0
+16,Forecast-Based,30,36,36,0,149,0,0
+17,Fixed Replenishment,1,36,36,0,86,0,497
+17,Fixed Replenishment,2,23,23,0,63,0,0
+17,Fixed Replenishment,3,40,40,0,23,0,0
+17,Fixed Replenishment,4,28,23,5,0,0,0
+17,Fixed Replenishment,5,33,0,33,0,0,0
+17,Fixed Replenishment,6,38,0,38,0,0,0
+17,Fixed Replenishment,7,31,0,31,0,0,0
+17,Fixed Replenishment,8,38,0,38,0,0,0
+17,Fixed Replenishment,9,37,0,37,0,0,0
+17,Fixed Replenishment,10,45,45,0,452,497,0
+17,Fixed Replenishment,11,33,33,0,419,0,0
+17,Fixed Replenishment,12,27,27,0,392,0,0
+17,Fixed Replenishment,13,33,33,0,359,0,0
+17,Fixed Replenishment,14,41,41,0,318,0,497
+17,Fixed Replenishment,15,34,34,0,284,0,0
+17,Fixed Replenishment,16,38,38,0,246,0,0
+17,Fixed Replenishment,17,26,26,0,220,0,0
+17,Fixed Replenishment,18,31,31,0,189,0,0
+17,Fixed Replenishment,19,39,39,0,150,0,0
+17,Fixed Replenishment,20,56,56,0,94,0,0
+17,Fixed Replenishment,21,28,28,0,66,0,0
+17,Fixed Replenishment,22,53,53,0,13,0,0
+17,Fixed Replenishment,23,27,27,0,483,497,0
+17,Fixed Replenishment,24,41,41,0,442,0,0
+17,Fixed Replenishment,25,20,20,0,422,0,0
+17,Fixed Replenishment,26,37,37,0,385,0,0
+17,Fixed Replenishment,27,24,24,0,361,0,0
+17,Fixed Replenishment,28,23,23,0,338,0,0
+17,Fixed Replenishment,29,32,32,0,306,0,497
+17,Fixed Replenishment,30,48,48,0,258,0,0
+17,Reorder Point,1,36,36,0,86,0,588
+17,Reorder Point,2,23,23,0,63,0,0
+17,Reorder Point,3,40,40,0,23,0,0
+17,Reorder Point,4,28,23,5,0,0,0
+17,Reorder Point,5,33,0,33,0,0,0
+17,Reorder Point,6,38,0,38,0,0,0
+17,Reorder Point,7,31,0,31,0,0,0
+17,Reorder Point,8,38,0,38,0,0,0
+17,Reorder Point,9,37,0,37,0,0,0
+17,Reorder Point,10,45,45,0,543,588,0
+17,Reorder Point,11,33,33,0,510,0,0
+17,Reorder Point,12,27,27,0,483,0,0
+17,Reorder Point,13,33,33,0,450,0,0
+17,Reorder Point,14,41,41,0,409,0,266
+17,Reorder Point,15,34,34,0,375,0,0
+17,Reorder Point,16,38,38,0,337,0,0
+17,Reorder Point,17,26,26,0,311,0,0
+17,Reorder Point,18,31,31,0,280,0,0
+17,Reorder Point,19,39,39,0,241,0,0
+17,Reorder Point,20,56,56,0,185,0,0
+17,Reorder Point,21,28,28,0,157,0,0
+17,Reorder Point,22,53,53,0,104,0,0
+17,Reorder Point,23,27,27,0,343,266,332
+17,Reorder Point,24,41,41,0,302,0,0
+17,Reorder Point,25,20,20,0,282,0,0
+17,Reorder Point,26,37,37,0,245,0,0
+17,Reorder Point,27,24,24,0,221,0,0
+17,Reorder Point,28,23,23,0,198,0,0
+17,Reorder Point,29,32,32,0,166,0,0
+17,Reorder Point,30,48,48,0,118,0,0
+17,Forecast-Based,1,36,36,0,86,0,588
+17,Forecast-Based,2,23,23,0,63,0,0
+17,Forecast-Based,3,40,40,0,23,0,0
+17,Forecast-Based,4,28,23,5,0,0,0
+17,Forecast-Based,5,33,0,33,0,0,0
+17,Forecast-Based,6,38,0,38,0,0,0
+17,Forecast-Based,7,31,0,31,0,0,0
+17,Forecast-Based,8,38,0,38,0,0,0
+17,Forecast-Based,9,37,0,37,0,0,0
+17,Forecast-Based,10,45,45,0,543,588,0
+17,Forecast-Based,11,33,33,0,510,0,0
+17,Forecast-Based,12,27,27,0,483,0,0
+17,Forecast-Based,13,33,33,0,450,0,0
+17,Forecast-Based,14,41,41,0,409,0,266
+17,Forecast-Based,15,34,34,0,375,0,0
+17,Forecast-Based,16,38,38,0,337,0,0
+17,Forecast-Based,17,26,26,0,311,0,0
+17,Forecast-Based,18,31,31,0,280,0,0
+17,Forecast-Based,19,39,39,0,241,0,0
+17,Forecast-Based,20,56,56,0,185,0,0
+17,Forecast-Based,21,28,28,0,157,0,0
+17,Forecast-Based,22,53,53,0,104,0,0
+17,Forecast-Based,23,27,27,0,343,266,332
+17,Forecast-Based,24,41,41,0,302,0,0
+17,Forecast-Based,25,20,20,0,282,0,0
+17,Forecast-Based,26,37,37,0,245,0,0
+17,Forecast-Based,27,24,24,0,221,0,0
+17,Forecast-Based,28,23,23,0,198,0,0
+17,Forecast-Based,29,32,32,0,166,0,0
+17,Forecast-Based,30,48,48,0,118,0,0
+18,Fixed Replenishment,1,32,32,0,90,0,497
+18,Fixed Replenishment,2,31,31,0,59,0,0
+18,Fixed Replenishment,3,45,45,0,14,0,0
+18,Fixed Replenishment,4,24,14,10,0,0,0
+18,Fixed Replenishment,5,43,0,43,0,0,0
+18,Fixed Replenishment,6,32,0,32,0,0,0
+18,Fixed Replenishment,7,30,0,30,0,0,0
+18,Fixed Replenishment,8,53,0,53,0,0,0
+18,Fixed Replenishment,9,35,0,35,0,0,0
+18,Fixed Replenishment,10,31,31,0,466,497,0
+18,Fixed Replenishment,11,30,30,0,436,0,0
+18,Fixed Replenishment,12,30,30,0,406,0,0
+18,Fixed Replenishment,13,36,36,0,370,0,0
+18,Fixed Replenishment,14,33,33,0,337,0,0
+18,Fixed Replenishment,15,38,38,0,299,0,497
+18,Fixed Replenishment,16,33,33,0,266,0,0
+18,Fixed Replenishment,17,26,26,0,240,0,0
+18,Fixed Replenishment,18,36,36,0,204,0,0
+18,Fixed Replenishment,19,34,34,0,170,0,0
+18,Fixed Replenishment,20,46,46,0,124,0,0
+18,Fixed Replenishment,21,28,28,0,96,0,0
+18,Fixed Replenishment,22,56,56,0,40,0,0
+18,Fixed Replenishment,23,27,27,0,13,0,0
+18,Fixed Replenishment,24,41,41,0,469,497,0
+18,Fixed Replenishment,25,31,31,0,438,0,0
+18,Fixed Replenishment,26,34,34,0,404,0,0
+18,Fixed Replenishment,27,27,27,0,377,0,0
+18,Fixed Replenishment,28,31,31,0,346,0,0
+18,Fixed Replenishment,29,32,32,0,314,0,497
+18,Fixed Replenishment,30,38,38,0,276,0,0
+18,Reorder Point,1,32,32,0,90,0,584
+18,Reorder Point,2,31,31,0,59,0,0
+18,Reorder Point,3,45,45,0,14,0,0
+18,Reorder Point,4,24,14,10,0,0,0
+18,Reorder Point,5,43,0,43,0,0,0
+18,Reorder Point,6,32,0,32,0,0,0
+18,Reorder Point,7,30,0,30,0,0,0
+18,Reorder Point,8,53,0,53,0,0,0
+18,Reorder Point,9,35,0,35,0,0,0
+18,Reorder Point,10,31,31,0,553,584,0
+18,Reorder Point,11,30,30,0,523,0,0
+18,Reorder Point,12,30,30,0,493,0,0
+18,Reorder Point,13,36,36,0,457,0,0
+18,Reorder Point,14,33,33,0,424,0,250
+18,Reorder Point,15,38,38,0,386,0,0
+18,Reorder Point,16,33,33,0,353,0,0
+18,Reorder Point,17,26,26,0,327,0,0
+18,Reorder Point,18,36,36,0,291,0,0
+18,Reorder Point,19,34,34,0,257,0,0
+18,Reorder Point,20,46,46,0,211,0,0
+18,Reorder Point,21,28,28,0,183,0,0
+18,Reorder Point,22,56,56,0,127,0,0
+18,Reorder Point,23,27,27,0,350,250,324
+18,Reorder Point,24,41,41,0,309,0,0
+18,Reorder Point,25,31,31,0,278,0,0
+18,Reorder Point,26,34,34,0,244,0,0
+18,Reorder Point,27,27,27,0,217,0,0
+18,Reorder Point,28,31,31,0,186,0,0
+18,Reorder Point,29,32,32,0,154,0,0
+18,Reorder Point,30,38,38,0,116,0,0
+18,Forecast-Based,1,32,32,0,90,0,584
+18,Forecast-Based,2,31,31,0,59,0,0
+18,Forecast-Based,3,45,45,0,14,0,0
+18,Forecast-Based,4,24,14,10,0,0,0
+18,Forecast-Based,5,43,0,43,0,0,0
+18,Forecast-Based,6,32,0,32,0,0,0
+18,Forecast-Based,7,30,0,30,0,0,0
+18,Forecast-Based,8,53,0,53,0,0,0
+18,Forecast-Based,9,35,0,35,0,0,0
+18,Forecast-Based,10,31,31,0,553,584,0
+18,Forecast-Based,11,30,30,0,523,0,0
+18,Forecast-Based,12,30,30,0,493,0,0
+18,Forecast-Based,13,36,36,0,457,0,0
+18,Forecast-Based,14,33,33,0,424,0,250
+18,Forecast-Based,15,38,38,0,386,0,0
+18,Forecast-Based,16,33,33,0,353,0,0
+18,Forecast-Based,17,26,26,0,327,0,0
+18,Forecast-Based,18,36,36,0,291,0,0
+18,Forecast-Based,19,34,34,0,257,0,0
+18,Forecast-Based,20,46,46,0,211,0,0
+18,Forecast-Based,21,28,28,0,183,0,0
+18,Forecast-Based,22,56,56,0,127,0,0
+18,Forecast-Based,23,27,27,0,350,250,324
+18,Forecast-Based,24,41,41,0,309,0,0
+18,Forecast-Based,25,31,31,0,278,0,0
+18,Forecast-Based,26,34,34,0,244,0,0
+18,Forecast-Based,27,27,27,0,217,0,0
+18,Forecast-Based,28,31,31,0,186,0,0
+18,Forecast-Based,29,32,32,0,154,0,0
+18,Forecast-Based,30,38,38,0,116,0,0
+19,Fixed Replenishment,1,35,35,0,87,0,497
+19,Fixed Replenishment,2,27,27,0,60,0,0
+19,Fixed Replenishment,3,48,48,0,12,0,0
+19,Fixed Replenishment,4,25,12,13,0,0,0
+19,Fixed Replenishment,5,32,0,32,0,0,0
+19,Fixed Replenishment,6,41,0,41,0,0,0
+19,Fixed Replenishment,7,37,0,37,0,0,0
+19,Fixed Replenishment,8,47,0,47,0,0,0
+19,Fixed Replenishment,9,39,0,39,0,0,0
+19,Fixed Replenishment,10,36,36,0,461,497,0
+19,Fixed Replenishment,11,29,29,0,432,0,0
+19,Fixed Replenishment,12,29,29,0,403,0,0
+19,Fixed Replenishment,13,44,44,0,359,0,0
+19,Fixed Replenishment,14,37,37,0,322,0,0
+19,Fixed Replenishment,15,36,36,0,286,0,497
+19,Fixed Replenishment,16,36,36,0,250,0,0
+19,Fixed Replenishment,17,30,30,0,220,0,0
+19,Fixed Replenishment,18,34,34,0,186,0,0
+19,Fixed Replenishment,19,36,36,0,150,0,0
+19,Fixed Replenishment,20,46,46,0,104,0,0
+19,Fixed Replenishment,21,31,31,0,73,0,0
+19,Fixed Replenishment,22,40,40,0,33,0,0
+19,Fixed Replenishment,23,32,32,0,1,0,0
+19,Fixed Replenishment,24,40,40,0,458,497,0
+19,Fixed Replenishment,25,29,29,0,429,0,0
+19,Fixed Replenishment,26,40,40,0,389,0,0
+19,Fixed Replenishment,27,29,29,0,360,0,0
+19,Fixed Replenishment,28,27,27,0,333,0,0
+19,Fixed Replenishment,29,27,27,0,306,0,497
+19,Fixed Replenishment,30,44,44,0,262,0,0
+19,Reorder Point,1,35,35,0,87,0,588
+19,Reorder Point,2,27,27,0,60,0,0
+19,Reorder Point,3,48,48,0,12,0,0
+19,Reorder Point,4,25,12,13,0,0,0
+19,Reorder Point,5,32,0,32,0,0,0
+19,Reorder Point,6,41,0,41,0,0,0
+19,Reorder Point,7,37,0,37,0,0,0
+19,Reorder Point,8,47,0,47,0,0,0
+19,Reorder Point,9,39,0,39,0,0,0
+19,Reorder Point,10,36,36,0,552,588,0
+19,Reorder Point,11,29,29,0,523,0,0
+19,Reorder Point,12,29,29,0,494,0,0
+19,Reorder Point,13,44,44,0,450,0,0
+19,Reorder Point,14,37,37,0,413,0,262
+19,Reorder Point,15,36,36,0,377,0,0
+19,Reorder Point,16,36,36,0,341,0,0
+19,Reorder Point,17,30,30,0,311,0,0
+19,Reorder Point,18,34,34,0,277,0,0
+19,Reorder Point,19,36,36,0,241,0,0
+19,Reorder Point,20,46,46,0,195,0,0
+19,Reorder Point,21,31,31,0,164,0,0
+19,Reorder Point,22,40,40,0,124,0,0
+19,Reorder Point,23,32,32,0,354,262,320
+19,Reorder Point,24,40,40,0,314,0,0
+19,Reorder Point,25,29,29,0,285,0,0
+19,Reorder Point,26,40,40,0,245,0,0
+19,Reorder Point,27,29,29,0,216,0,0
+19,Reorder Point,28,27,27,0,189,0,0
+19,Reorder Point,29,27,27,0,162,0,0
+19,Reorder Point,30,44,44,0,118,0,0
+19,Forecast-Based,1,35,35,0,87,0,588
+19,Forecast-Based,2,27,27,0,60,0,0
+19,Forecast-Based,3,48,48,0,12,0,0
+19,Forecast-Based,4,25,12,13,0,0,0
+19,Forecast-Based,5,32,0,32,0,0,0
+19,Forecast-Based,6,41,0,41,0,0,0
+19,Forecast-Based,7,37,0,37,0,0,0
+19,Forecast-Based,8,47,0,47,0,0,0
+19,Forecast-Based,9,39,0,39,0,0,0
+19,Forecast-Based,10,36,36,0,552,588,0
+19,Forecast-Based,11,29,29,0,523,0,0
+19,Forecast-Based,12,29,29,0,494,0,0
+19,Forecast-Based,13,44,44,0,450,0,0
+19,Forecast-Based,14,37,37,0,413,0,262
+19,Forecast-Based,15,36,36,0,377,0,0
+19,Forecast-Based,16,36,36,0,341,0,0
+19,Forecast-Based,17,30,30,0,311,0,0
+19,Forecast-Based,18,34,34,0,277,0,0
+19,Forecast-Based,19,36,36,0,241,0,0
+19,Forecast-Based,20,46,46,0,195,0,0
+19,Forecast-Based,21,31,31,0,164,0,0
+19,Forecast-Based,22,40,40,0,124,0,0
+19,Forecast-Based,23,32,32,0,354,262,320
+19,Forecast-Based,24,40,40,0,314,0,0
+19,Forecast-Based,25,29,29,0,285,0,0
+19,Forecast-Based,26,40,40,0,245,0,0
+19,Forecast-Based,27,29,29,0,216,0,0
+19,Forecast-Based,28,27,27,0,189,0,0
+19,Forecast-Based,29,27,27,0,162,0,0
+19,Forecast-Based,30,44,44,0,118,0,0
+20,Fixed Replenishment,1,37,37,0,85,0,497
+20,Fixed Replenishment,2,30,30,0,55,0,0
+20,Fixed Replenishment,3,43,43,0,12,0,0
+20,Fixed Replenishment,4,31,12,19,0,0,0
+20,Fixed Replenishment,5,41,0,41,0,0,0
+20,Fixed Replenishment,6,38,0,38,0,0,0
+20,Fixed Replenishment,7,30,0,30,0,0,0
+20,Fixed Replenishment,8,39,0,39,0,0,0
+20,Fixed Replenishment,9,39,0,39,0,0,0
+20,Fixed Replenishment,10,35,35,0,462,497,0
+20,Fixed Replenishment,11,32,32,0,430,0,0
+20,Fixed Replenishment,12,34,34,0,396,0,0
+20,Fixed Replenishment,13,40,40,0,356,0,0
+20,Fixed Replenishment,14,37,37,0,319,0,497
+20,Fixed Replenishment,15,37,37,0,282,0,0
+20,Fixed Replenishment,16,36,36,0,246,0,0
+20,Fixed Replenishment,17,21,21,0,225,0,0
+20,Fixed Replenishment,18,31,31,0,194,0,0
+20,Fixed Replenishment,19,39,39,0,155,0,0
+20,Fixed Replenishment,20,49,49,0,106,0,0
+20,Fixed Replenishment,21,30,30,0,76,0,0
+20,Fixed Replenishment,22,44,44,0,32,0,0
+20,Fixed Replenishment,23,30,30,0,499,497,0
+20,Fixed Replenishment,24,39,39,0,460,0,0
+20,Fixed Replenishment,25,26,26,0,434,0,0
+20,Fixed Replenishment,26,39,39,0,395,0,0
+20,Fixed Replenishment,27,27,27,0,368,0,0
+20,Fixed Replenishment,28,32,32,0,336,0,0
+20,Fixed Replenishment,29,25,25,0,311,0,497
+20,Fixed Replenishment,30,34,34,0,277,0,0
+20,Reorder Point,1,37,37,0,85,0,590
+20,Reorder Point,2,30,30,0,55,0,0
+20,Reorder Point,3,43,43,0,12,0,0
+20,Reorder Point,4,31,12,19,0,0,0
+20,Reorder Point,5,41,0,41,0,0,0
+20,Reorder Point,6,38,0,38,0,0,0
+20,Reorder Point,7,30,0,30,0,0,0
+20,Reorder Point,8,39,0,39,0,0,0
+20,Reorder Point,9,39,0,39,0,0,0
+20,Reorder Point,10,35,35,0,555,590,0
+20,Reorder Point,11,32,32,0,523,0,0
+20,Reorder Point,12,34,34,0,489,0,0
+20,Reorder Point,13,40,40,0,449,0,0
+20,Reorder Point,14,37,37,0,412,0,262
+20,Reorder Point,15,37,37,0,375,0,0
+20,Reorder Point,16,36,36,0,339,0,0
+20,Reorder Point,17,21,21,0,318,0,0
+20,Reorder Point,18,31,31,0,287,0,0
+20,Reorder Point,19,39,39,0,248,0,0
+20,Reorder Point,20,49,49,0,199,0,0
+20,Reorder Point,21,30,30,0,169,0,0
+20,Reorder Point,22,44,44,0,125,0,0
+20,Reorder Point,23,30,30,0,357,262,318
+20,Reorder Point,24,39,39,0,318,0,0
+20,Reorder Point,25,26,26,0,292,0,0
+20,Reorder Point,26,39,39,0,253,0,0
+20,Reorder Point,27,27,27,0,226,0,0
+20,Reorder Point,28,32,32,0,194,0,0
+20,Reorder Point,29,25,25,0,169,0,0
+20,Reorder Point,30,34,34,0,135,0,0
+20,Forecast-Based,1,37,37,0,85,0,590
+20,Forecast-Based,2,30,30,0,55,0,0
+20,Forecast-Based,3,43,43,0,12,0,0
+20,Forecast-Based,4,31,12,19,0,0,0
+20,Forecast-Based,5,41,0,41,0,0,0
+20,Forecast-Based,6,38,0,38,0,0,0
+20,Forecast-Based,7,30,0,30,0,0,0
+20,Forecast-Based,8,39,0,39,0,0,0
+20,Forecast-Based,9,39,0,39,0,0,0
+20,Forecast-Based,10,35,35,0,555,590,0
+20,Forecast-Based,11,32,32,0,523,0,0
+20,Forecast-Based,12,34,34,0,489,0,0
+20,Forecast-Based,13,40,40,0,449,0,0
+20,Forecast-Based,14,37,37,0,412,0,262
+20,Forecast-Based,15,37,37,0,375,0,0
+20,Forecast-Based,16,36,36,0,339,0,0
+20,Forecast-Based,17,21,21,0,318,0,0
+20,Forecast-Based,18,31,31,0,287,0,0
+20,Forecast-Based,19,39,39,0,248,0,0
+20,Forecast-Based,20,49,49,0,199,0,0
+20,Forecast-Based,21,30,30,0,169,0,0
+20,Forecast-Based,22,44,44,0,125,0,0
+20,Forecast-Based,23,30,30,0,357,262,318
+20,Forecast-Based,24,39,39,0,318,0,0
+20,Forecast-Based,25,26,26,0,292,0,0
+20,Forecast-Based,26,39,39,0,253,0,0
+20,Forecast-Based,27,27,27,0,226,0,0
+20,Forecast-Based,28,32,32,0,194,0,0
+20,Forecast-Based,29,25,25,0,169,0,0
+20,Forecast-Based,30,34,34,0,135,0,0
+21,Fixed Replenishment,1,39,39,0,83,0,497
+21,Fixed Replenishment,2,27,27,0,56,0,0
+21,Fixed Replenishment,3,42,42,0,14,0,0
+21,Fixed Replenishment,4,31,14,17,0,0,0
+21,Fixed Replenishment,5,34,0,34,0,0,0
+21,Fixed Replenishment,6,39,0,39,0,0,0
+21,Fixed Replenishment,7,29,0,29,0,0,0
+21,Fixed Replenishment,8,46,0,46,0,0,0
+21,Fixed Replenishment,9,36,0,36,0,0,0
+21,Fixed Replenishment,10,46,46,0,451,497,0
+21,Fixed Replenishment,11,32,32,0,419,0,0
+21,Fixed Replenishment,12,32,32,0,387,0,0
+21,Fixed Replenishment,13,36,36,0,351,0,0
+21,Fixed Replenishment,14,38,38,0,313,0,497
+21,Fixed Replenishment,15,40,40,0,273,0,0
+21,Fixed Replenishment,16,31,31,0,242,0,0
+21,Fixed Replenishment,17,23,23,0,219,0,0
+21,Fixed Replenishment,18,30,30,0,189,0,0
+21,Fixed Replenishment,19,34,34,0,155,0,0
+21,Fixed Replenishment,20,44,44,0,111,0,0
+21,Fixed Replenishment,21,27,27,0,84,0,0
+21,Fixed Replenishment,22,50,50,0,34,0,0
+21,Fixed Replenishment,23,27,27,0,504,497,0
+21,Fixed Replenishment,24,44,44,0,460,0,0
+21,Fixed Replenishment,25,24,24,0,436,0,0
+21,Fixed Replenishment,26,39,39,0,397,0,0
+21,Fixed Replenishment,27,24,24,0,373,0,0
+21,Fixed Replenishment,28,26,26,0,347,0,0
+21,Fixed Replenishment,29,21,21,0,326,0,0
+21,Fixed Replenishment,30,44,44,0,282,0,497
+21,Reorder Point,1,39,39,0,83,0,592
+21,Reorder Point,2,27,27,0,56,0,0
+21,Reorder Point,3,42,42,0,14,0,0
+21,Reorder Point,4,31,14,17,0,0,0
+21,Reorder Point,5,34,0,34,0,0,0
+21,Reorder Point,6,39,0,39,0,0,0
+21,Reorder Point,7,29,0,29,0,0,0
+21,Reorder Point,8,46,0,46,0,0,0
+21,Reorder Point,9,36,0,36,0,0,0
+21,Reorder Point,10,46,46,0,546,592,0
+21,Reorder Point,11,32,32,0,514,0,0
+21,Reorder Point,12,32,32,0,482,0,0
+21,Reorder Point,13,36,36,0,446,0,0
+21,Reorder Point,14,38,38,0,408,0,266
+21,Reorder Point,15,40,40,0,368,0,0
+21,Reorder Point,16,31,31,0,337,0,0
+21,Reorder Point,17,23,23,0,314,0,0
+21,Reorder Point,18,30,30,0,284,0,0
+21,Reorder Point,19,34,34,0,250,0,0
+21,Reorder Point,20,44,44,0,206,0,0
+21,Reorder Point,21,27,27,0,179,0,0
+21,Reorder Point,22,50,50,0,129,0,0
+21,Reorder Point,23,27,27,0,368,266,306
+21,Reorder Point,24,44,44,0,324,0,0
+21,Reorder Point,25,24,24,0,300,0,0
+21,Reorder Point,26,39,39,0,261,0,0
+21,Reorder Point,27,24,24,0,237,0,0
+21,Reorder Point,28,26,26,0,211,0,0
+21,Reorder Point,29,21,21,0,190,0,0
+21,Reorder Point,30,44,44,0,146,0,0
+21,Forecast-Based,1,39,39,0,83,0,592
+21,Forecast-Based,2,27,27,0,56,0,0
+21,Forecast-Based,3,42,42,0,14,0,0
+21,Forecast-Based,4,31,14,17,0,0,0
+21,Forecast-Based,5,34,0,34,0,0,0
+21,Forecast-Based,6,39,0,39,0,0,0
+21,Forecast-Based,7,29,0,29,0,0,0
+21,Forecast-Based,8,46,0,46,0,0,0
+21,Forecast-Based,9,36,0,36,0,0,0
+21,Forecast-Based,10,46,46,0,546,592,0
+21,Forecast-Based,11,32,32,0,514,0,0
+21,Forecast-Based,12,32,32,0,482,0,0
+21,Forecast-Based,13,36,36,0,446,0,0
+21,Forecast-Based,14,38,38,0,408,0,266
+21,Forecast-Based,15,40,40,0,368,0,0
+21,Forecast-Based,16,31,31,0,337,0,0
+21,Forecast-Based,17,23,23,0,314,0,0
+21,Forecast-Based,18,30,30,0,284,0,0
+21,Forecast-Based,19,34,34,0,250,0,0
+21,Forecast-Based,20,44,44,0,206,0,0
+21,Forecast-Based,21,27,27,0,179,0,0
+21,Forecast-Based,22,50,50,0,129,0,0
+21,Forecast-Based,23,27,27,0,368,266,306
+21,Forecast-Based,24,44,44,0,324,0,0
+21,Forecast-Based,25,24,24,0,300,0,0
+21,Forecast-Based,26,39,39,0,261,0,0
+21,Forecast-Based,27,24,24,0,237,0,0
+21,Forecast-Based,28,26,26,0,211,0,0
+21,Forecast-Based,29,21,21,0,190,0,0
+21,Forecast-Based,30,44,44,0,146,0,0
+22,Fixed Replenishment,1,31,31,0,91,0,497
+22,Fixed Replenishment,2,32,32,0,59,0,0
+22,Fixed Replenishment,3,43,43,0,16,0,0
+22,Fixed Replenishment,4,26,16,10,0,0,0
+22,Fixed Replenishment,5,40,0,40,0,0,0
+22,Fixed Replenishment,6,32,0,32,0,0,0
+22,Fixed Replenishment,7,35,0,35,0,0,0
+22,Fixed Replenishment,8,38,0,38,0,0,0
+22,Fixed Replenishment,9,33,0,33,0,0,0
+22,Fixed Replenishment,10,41,41,0,456,497,0
+22,Fixed Replenishment,11,32,32,0,424,0,0
+22,Fixed Replenishment,12,28,28,0,396,0,0
+22,Fixed Replenishment,13,39,39,0,357,0,0
+22,Fixed Replenishment,14,41,41,0,316,0,497
+22,Fixed Replenishment,15,38,38,0,278,0,0
+22,Fixed Replenishment,16,39,39,0,239,0,0
+22,Fixed Replenishment,17,27,27,0,212,0,0
+22,Fixed Replenishment,18,33,33,0,179,0,0
+22,Fixed Replenishment,19,35,35,0,144,0,0
+22,Fixed Replenishment,20,51,51,0,93,0,0
+22,Fixed Replenishment,21,32,32,0,61,0,0
+22,Fixed Replenishment,22,53,53,0,8,0,0
+22,Fixed Replenishment,23,34,34,0,471,497,0
+22,Fixed Replenishment,24,39,39,0,432,0,0
+22,Fixed Replenishment,25,29,29,0,403,0,0
+22,Fixed Replenishment,26,40,40,0,363,0,0
+22,Fixed Replenishment,27,27,27,0,336,0,0
+22,Fixed Replenishment,28,30,30,0,306,0,497
+22,Fixed Replenishment,29,27,27,0,279,0,0
+22,Fixed Replenishment,30,34,34,0,245,0,0
+22,Reorder Point,1,31,31,0,91,0,584
+22,Reorder Point,2,32,32,0,59,0,0
+22,Reorder Point,3,43,43,0,16,0,0
+22,Reorder Point,4,26,16,10,0,0,0
+22,Reorder Point,5,40,0,40,0,0,0
+22,Reorder Point,6,32,0,32,0,0,0
+22,Reorder Point,7,35,0,35,0,0,0
+22,Reorder Point,8,38,0,38,0,0,0
+22,Reorder Point,9,33,0,33,0,0,0
+22,Reorder Point,10,41,41,0,543,584,0
+22,Reorder Point,11,32,32,0,511,0,0
+22,Reorder Point,12,28,28,0,483,0,0
+22,Reorder Point,13,39,39,0,444,0,0
+22,Reorder Point,14,41,41,0,403,0,272
+22,Reorder Point,15,38,38,0,365,0,0
+22,Reorder Point,16,39,39,0,326,0,0
+22,Reorder Point,17,27,27,0,299,0,0
+22,Reorder Point,18,33,33,0,266,0,0
+22,Reorder Point,19,35,35,0,231,0,0
+22,Reorder Point,20,51,51,0,180,0,0
+22,Reorder Point,21,32,32,0,148,0,0
+22,Reorder Point,22,53,53,0,95,0,0
+22,Reorder Point,23,34,34,0,333,272,342
+22,Reorder Point,24,39,39,0,294,0,0
+22,Reorder Point,25,29,29,0,265,0,0
+22,Reorder Point,26,40,40,0,225,0,0
+22,Reorder Point,27,27,27,0,198,0,0
+22,Reorder Point,28,30,30,0,168,0,0
+22,Reorder Point,29,27,27,0,141,0,0
+22,Reorder Point,30,34,34,0,107,0,0
+22,Forecast-Based,1,31,31,0,91,0,584
+22,Forecast-Based,2,32,32,0,59,0,0
+22,Forecast-Based,3,43,43,0,16,0,0
+22,Forecast-Based,4,26,16,10,0,0,0
+22,Forecast-Based,5,40,0,40,0,0,0
+22,Forecast-Based,6,32,0,32,0,0,0
+22,Forecast-Based,7,35,0,35,0,0,0
+22,Forecast-Based,8,38,0,38,0,0,0
+22,Forecast-Based,9,33,0,33,0,0,0
+22,Forecast-Based,10,41,41,0,543,584,0
+22,Forecast-Based,11,32,32,0,511,0,0
+22,Forecast-Based,12,28,28,0,483,0,0
+22,Forecast-Based,13,39,39,0,444,0,0
+22,Forecast-Based,14,41,41,0,403,0,272
+22,Forecast-Based,15,38,38,0,365,0,0
+22,Forecast-Based,16,39,39,0,326,0,0
+22,Forecast-Based,17,27,27,0,299,0,0
+22,Forecast-Based,18,33,33,0,266,0,0
+22,Forecast-Based,19,35,35,0,231,0,0
+22,Forecast-Based,20,51,51,0,180,0,0
+22,Forecast-Based,21,32,32,0,148,0,0
+22,Forecast-Based,22,53,53,0,95,0,0
+22,Forecast-Based,23,34,34,0,333,272,342
+22,Forecast-Based,24,39,39,0,294,0,0
+22,Forecast-Based,25,29,29,0,265,0,0
+22,Forecast-Based,26,40,40,0,225,0,0
+22,Forecast-Based,27,27,27,0,198,0,0
+22,Forecast-Based,28,30,30,0,168,0,0
+22,Forecast-Based,29,27,27,0,141,0,0
+22,Forecast-Based,30,34,34,0,107,0,0
+23,Fixed Replenishment,1,43,43,0,79,0,497
+23,Fixed Replenishment,2,23,23,0,56,0,0
+23,Fixed Replenishment,3,38,38,0,18,0,0
+23,Fixed Replenishment,4,34,18,16,0,0,0
+23,Fixed Replenishment,5,32,0,32,0,0,0
+23,Fixed Replenishment,6,34,0,34,0,0,0
+23,Fixed Replenishment,7,30,0,30,0,0,0
+23,Fixed Replenishment,8,40,0,40,0,0,0
+23,Fixed Replenishment,9,30,0,30,0,0,0
+23,Fixed Replenishment,10,43,43,0,454,497,0
+23,Fixed Replenishment,11,33,33,0,421,0,0
+23,Fixed Replenishment,12,36,36,0,385,0,0
+23,Fixed Replenishment,13,32,32,0,353,0,0
+23,Fixed Replenishment,14,38,38,0,315,0,497
+23,Fixed Replenishment,15,39,39,0,276,0,0
+23,Fixed Replenishment,16,34,34,0,242,0,0
+23,Fixed Replenishment,17,26,26,0,216,0,0
+23,Fixed Replenishment,18,28,28,0,188,0,0
+23,Fixed Replenishment,19,34,34,0,154,0,0
+23,Fixed Replenishment,20,44,44,0,110,0,0
+23,Fixed Replenishment,21,29,29,0,81,0,0
+23,Fixed Replenishment,22,44,44,0,37,0,0
+23,Fixed Replenishment,23,31,31,0,503,497,0
+23,Fixed Replenishment,24,43,43,0,460,0,0
+23,Fixed Replenishment,25,22,22,0,438,0,0
+23,Fixed Replenishment,26,39,39,0,399,0,0
+23,Fixed Replenishment,27,26,26,0,373,0,0
+23,Fixed Replenishment,28,28,28,0,345,0,0
+23,Fixed Replenishment,29,28,28,0,317,0,497
+23,Fixed Replenishment,30,45,45,0,272,0,0
+23,Reorder Point,1,43,43,0,79,0,596
+23,Reorder Point,2,23,23,0,56,0,0
+23,Reorder Point,3,38,38,0,18,0,0
+23,Reorder Point,4,34,18,16,0,0,0
+23,Reorder Point,5,32,0,32,0,0,0
+23,Reorder Point,6,34,0,34,0,0,0
+23,Reorder Point,7,30,0,30,0,0,0
+23,Reorder Point,8,40,0,40,0,0,0
+23,Reorder Point,9,30,0,30,0,0,0
+23,Reorder Point,10,43,43,0,553,596,0
+23,Reorder Point,11,33,33,0,520,0,0
+23,Reorder Point,12,36,36,0,484,0,0
+23,Reorder Point,13,32,32,0,452,0,0
+23,Reorder Point,14,38,38,0,414,0,260
+23,Reorder Point,15,39,39,0,375,0,0
+23,Reorder Point,16,34,34,0,341,0,0
+23,Reorder Point,17,26,26,0,315,0,0
+23,Reorder Point,18,28,28,0,287,0,0
+23,Reorder Point,19,34,34,0,253,0,0
+23,Reorder Point,20,44,44,0,209,0,0
+23,Reorder Point,21,29,29,0,180,0,0
+23,Reorder Point,22,44,44,0,136,0,0
+23,Reorder Point,23,31,31,0,365,260,310
+23,Reorder Point,24,43,43,0,322,0,0
+23,Reorder Point,25,22,22,0,300,0,0
+23,Reorder Point,26,39,39,0,261,0,0
+23,Reorder Point,27,26,26,0,235,0,0
+23,Reorder Point,28,28,28,0,207,0,0
+23,Reorder Point,29,28,28,0,179,0,0
+23,Reorder Point,30,45,45,0,134,0,0
+23,Forecast-Based,1,43,43,0,79,0,596
+23,Forecast-Based,2,23,23,0,56,0,0
+23,Forecast-Based,3,38,38,0,18,0,0
+23,Forecast-Based,4,34,18,16,0,0,0
+23,Forecast-Based,5,32,0,32,0,0,0
+23,Forecast-Based,6,34,0,34,0,0,0
+23,Forecast-Based,7,30,0,30,0,0,0
+23,Forecast-Based,8,40,0,40,0,0,0
+23,Forecast-Based,9,30,0,30,0,0,0
+23,Forecast-Based,10,43,43,0,553,596,0
+23,Forecast-Based,11,33,33,0,520,0,0
+23,Forecast-Based,12,36,36,0,484,0,0
+23,Forecast-Based,13,32,32,0,452,0,0
+23,Forecast-Based,14,38,38,0,414,0,260
+23,Forecast-Based,15,39,39,0,375,0,0
+23,Forecast-Based,16,34,34,0,341,0,0
+23,Forecast-Based,17,26,26,0,315,0,0
+23,Forecast-Based,18,28,28,0,287,0,0
+23,Forecast-Based,19,34,34,0,253,0,0
+23,Forecast-Based,20,44,44,0,209,0,0
+23,Forecast-Based,21,29,29,0,180,0,0
+23,Forecast-Based,22,44,44,0,136,0,0
+23,Forecast-Based,23,31,31,0,365,260,310
+23,Forecast-Based,24,43,43,0,322,0,0
+23,Forecast-Based,25,22,22,0,300,0,0
+23,Forecast-Based,26,39,39,0,261,0,0
+23,Forecast-Based,27,26,26,0,235,0,0
+23,Forecast-Based,28,28,28,0,207,0,0
+23,Forecast-Based,29,28,28,0,179,0,0
+23,Forecast-Based,30,45,45,0,134,0,0
+24,Fixed Replenishment,1,36,36,0,86,0,497
+24,Fixed Replenishment,2,27,27,0,59,0,0
+24,Fixed Replenishment,3,39,39,0,20,0,0
+24,Fixed Replenishment,4,27,20,7,0,0,0
+24,Fixed Replenishment,5,44,0,44,0,0,0
+24,Fixed Replenishment,6,39,0,39,0,0,0
+24,Fixed Replenishment,7,29,0,29,0,0,0
+24,Fixed Replenishment,8,45,0,45,0,0,0
+24,Fixed Replenishment,9,39,0,39,0,0,0
+24,Fixed Replenishment,10,34,34,0,463,497,0
+24,Fixed Replenishment,11,33,33,0,430,0,0
+24,Fixed Replenishment,12,28,28,0,402,0,0
+24,Fixed Replenishment,13,43,43,0,359,0,0
+24,Fixed Replenishment,14,36,36,0,323,0,0
+24,Fixed Replenishment,15,36,36,0,287,0,497
+24,Fixed Replenishment,16,37,37,0,250,0,0
+24,Fixed Replenishment,17,26,26,0,224,0,0
+24,Fixed Replenishment,18,32,32,0,192,0,0
+24,Fixed Replenishment,19,33,33,0,159,0,0
+24,Fixed Replenishment,20,47,47,0,112,0,0
+24,Fixed Replenishment,21,27,27,0,85,0,0
+24,Fixed Replenishment,22,50,50,0,35,0,0
+24,Fixed Replenishment,23,24,24,0,11,0,0
+24,Fixed Replenishment,24,47,47,0,461,497,0
+24,Fixed Replenishment,25,29,29,0,432,0,0
+24,Fixed Replenishment,26,42,42,0,390,0,0
+24,Fixed Replenishment,27,26,26,0,364,0,0
+24,Fixed Replenishment,28,29,29,0,335,0,0
+24,Fixed Replenishment,29,26,26,0,309,0,497
+24,Fixed Replenishment,30,39,39,0,270,0,0
+24,Reorder Point,1,36,36,0,86,0,588
+24,Reorder Point,2,27,27,0,59,0,0
+24,Reorder Point,3,39,39,0,20,0,0
+24,Reorder Point,4,27,20,7,0,0,0
+24,Reorder Point,5,44,0,44,0,0,0
+24,Reorder Point,6,39,0,39,0,0,0
+24,Reorder Point,7,29,0,29,0,0,0
+24,Reorder Point,8,45,0,45,0,0,0
+24,Reorder Point,9,39,0,39,0,0,0
+24,Reorder Point,10,34,34,0,554,588,0
+24,Reorder Point,11,33,33,0,521,0,0
+24,Reorder Point,12,28,28,0,493,0,0
+24,Reorder Point,13,43,43,0,450,0,0
+24,Reorder Point,14,36,36,0,414,0,260
+24,Reorder Point,15,36,36,0,378,0,0
+24,Reorder Point,16,37,37,0,341,0,0
+24,Reorder Point,17,26,26,0,315,0,0
+24,Reorder Point,18,32,32,0,283,0,0
+24,Reorder Point,19,33,33,0,250,0,0
+24,Reorder Point,20,47,47,0,203,0,0
+24,Reorder Point,21,27,27,0,176,0,0
+24,Reorder Point,22,50,50,0,126,0,0
+24,Reorder Point,23,24,24,0,362,260,312
+24,Reorder Point,24,47,47,0,315,0,0
+24,Reorder Point,25,29,29,0,286,0,0
+24,Reorder Point,26,42,42,0,244,0,0
+24,Reorder Point,27,26,26,0,218,0,0
+24,Reorder Point,28,29,29,0,189,0,0
+24,Reorder Point,29,26,26,0,163,0,0
+24,Reorder Point,30,39,39,0,124,0,0
+24,Forecast-Based,1,36,36,0,86,0,588
+24,Forecast-Based,2,27,27,0,59,0,0
+24,Forecast-Based,3,39,39,0,20,0,0
+24,Forecast-Based,4,27,20,7,0,0,0
+24,Forecast-Based,5,44,0,44,0,0,0
+24,Forecast-Based,6,39,0,39,0,0,0
+24,Forecast-Based,7,29,0,29,0,0,0
+24,Forecast-Based,8,45,0,45,0,0,0
+24,Forecast-Based,9,39,0,39,0,0,0
+24,Forecast-Based,10,34,34,0,554,588,0
+24,Forecast-Based,11,33,33,0,521,0,0
+24,Forecast-Based,12,28,28,0,493,0,0
+24,Forecast-Based,13,43,43,0,450,0,0
+24,Forecast-Based,14,36,36,0,414,0,260
+24,Forecast-Based,15,36,36,0,378,0,0
+24,Forecast-Based,16,37,37,0,341,0,0
+24,Forecast-Based,17,26,26,0,315,0,0
+24,Forecast-Based,18,32,32,0,283,0,0
+24,Forecast-Based,19,33,33,0,250,0,0
+24,Forecast-Based,20,47,47,0,203,0,0
+24,Forecast-Based,21,27,27,0,176,0,0
+24,Forecast-Based,22,50,50,0,126,0,0
+24,Forecast-Based,23,24,24,0,362,260,312
+24,Forecast-Based,24,47,47,0,315,0,0
+24,Forecast-Based,25,29,29,0,286,0,0
+24,Forecast-Based,26,42,42,0,244,0,0
+24,Forecast-Based,27,26,26,0,218,0,0
+24,Forecast-Based,28,29,29,0,189,0,0
+24,Forecast-Based,29,26,26,0,163,0,0
+24,Forecast-Based,30,39,39,0,124,0,0
+25,Fixed Replenishment,1,45,45,0,77,0,497
+25,Fixed Replenishment,2,26,26,0,51,0,0
+25,Fixed Replenishment,3,40,40,0,11,0,0
+25,Fixed Replenishment,4,26,11,15,0,0,0
+25,Fixed Replenishment,5,41,0,41,0,0,0
+25,Fixed Replenishment,6,42,0,42,0,0,0
+25,Fixed Replenishment,7,24,0,24,0,0,0
+25,Fixed Replenishment,8,51,0,51,0,0,0
+25,Fixed Replenishment,9,42,0,42,0,0,0
+25,Fixed Replenishment,10,41,41,0,456,497,0
+25,Fixed Replenishment,11,41,41,0,415,0,0
+25,Fixed Replenishment,12,34,34,0,381,0,0
+25,Fixed Replenishment,13,40,40,0,341,0,0
+25,Fixed Replenishment,14,42,42,0,299,0,497
+25,Fixed Replenishment,15,38,38,0,261,0,0
+25,Fixed Replenishment,16,35,35,0,226,0,0
+25,Fixed Replenishment,17,27,27,0,199,0,0
+25,Fixed Replenishment,18,31,31,0,168,0,0
+25,Fixed Replenishment,19,34,34,0,134,0,0
+25,Fixed Replenishment,20,43,43,0,91,0,0
+25,Fixed Replenishment,21,29,29,0,62,0,0
+25,Fixed Replenishment,22,51,51,0,11,0,0
+25,Fixed Replenishment,23,29,29,0,479,497,0
+25,Fixed Replenishment,24,39,39,0,440,0,0
+25,Fixed Replenishment,25,25,25,0,415,0,0
+25,Fixed Replenishment,26,33,33,0,382,0,0
+25,Fixed Replenishment,27,31,31,0,351,0,0
+25,Fixed Replenishment,28,30,30,0,321,0,0
+25,Fixed Replenishment,29,28,28,0,293,0,497
+25,Fixed Replenishment,30,41,41,0,252,0,0
+25,Reorder Point,1,45,45,0,77,0,598
+25,Reorder Point,2,26,26,0,51,0,0
+25,Reorder Point,3,40,40,0,11,0,0
+25,Reorder Point,4,26,11,15,0,0,0
+25,Reorder Point,5,41,0,41,0,0,0
+25,Reorder Point,6,42,0,42,0,0,0
+25,Reorder Point,7,24,0,24,0,0,0
+25,Reorder Point,8,51,0,51,0,0,0
+25,Reorder Point,9,42,0,42,0,0,0
+25,Reorder Point,10,41,41,0,557,598,0
+25,Reorder Point,11,41,41,0,516,0,0
+25,Reorder Point,12,34,34,0,482,0,0
+25,Reorder Point,13,40,40,0,442,0,0
+25,Reorder Point,14,42,42,0,400,0,274
+25,Reorder Point,15,38,38,0,362,0,0
+25,Reorder Point,16,35,35,0,327,0,0
+25,Reorder Point,17,27,27,0,300,0,0
+25,Reorder Point,18,31,31,0,269,0,0
+25,Reorder Point,19,34,34,0,235,0,0
+25,Reorder Point,20,43,43,0,192,0,0
+25,Reorder Point,21,29,29,0,163,0,0
+25,Reorder Point,22,51,51,0,112,0,0
+25,Reorder Point,23,29,29,0,357,274,318
+25,Reorder Point,24,39,39,0,318,0,0
+25,Reorder Point,25,25,25,0,293,0,0
+25,Reorder Point,26,33,33,0,260,0,0
+25,Reorder Point,27,31,31,0,229,0,0
+25,Reorder Point,28,30,30,0,199,0,0
+25,Reorder Point,29,28,28,0,171,0,0
+25,Reorder Point,30,41,41,0,130,0,0
+25,Forecast-Based,1,45,45,0,77,0,598
+25,Forecast-Based,2,26,26,0,51,0,0
+25,Forecast-Based,3,40,40,0,11,0,0
+25,Forecast-Based,4,26,11,15,0,0,0
+25,Forecast-Based,5,41,0,41,0,0,0
+25,Forecast-Based,6,42,0,42,0,0,0
+25,Forecast-Based,7,24,0,24,0,0,0
+25,Forecast-Based,8,51,0,51,0,0,0
+25,Forecast-Based,9,42,0,42,0,0,0
+25,Forecast-Based,10,41,41,0,557,598,0
+25,Forecast-Based,11,41,41,0,516,0,0
+25,Forecast-Based,12,34,34,0,482,0,0
+25,Forecast-Based,13,40,40,0,442,0,0
+25,Forecast-Based,14,42,42,0,400,0,274
+25,Forecast-Based,15,38,38,0,362,0,0
+25,Forecast-Based,16,35,35,0,327,0,0
+25,Forecast-Based,17,27,27,0,300,0,0
+25,Forecast-Based,18,31,31,0,269,0,0
+25,Forecast-Based,19,34,34,0,235,0,0
+25,Forecast-Based,20,43,43,0,192,0,0
+25,Forecast-Based,21,29,29,0,163,0,0
+25,Forecast-Based,22,51,51,0,112,0,0
+25,Forecast-Based,23,29,29,0,357,274,318
+25,Forecast-Based,24,39,39,0,318,0,0
+25,Forecast-Based,25,25,25,0,293,0,0
+25,Forecast-Based,26,33,33,0,260,0,0
+25,Forecast-Based,27,31,31,0,229,0,0
+25,Forecast-Based,28,30,30,0,199,0,0
+25,Forecast-Based,29,28,28,0,171,0,0
+25,Forecast-Based,30,41,41,0,130,0,0
+26,Fixed Replenishment,1,43,43,0,79,0,497
+26,Fixed Replenishment,2,29,29,0,50,0,0
+26,Fixed Replenishment,3,38,38,0,12,0,0
+26,Fixed Replenishment,4,31,12,19,0,0,0
+26,Fixed Replenishment,5,39,0,39,0,0,0
+26,Fixed Replenishment,6,34,0,34,0,0,0
+26,Fixed Replenishment,7,35,0,35,0,0,0
+26,Fixed Replenishment,8,50,0,50,0,0,0
+26,Fixed Replenishment,9,36,0,36,0,0,0
+26,Fixed Replenishment,10,36,36,0,461,497,0
+26,Fixed Replenishment,11,30,30,0,431,0,0
+26,Fixed Replenishment,12,28,28,0,403,0,0
+26,Fixed Replenishment,13,30,30,0,373,0,0
+26,Fixed Replenishment,14,31,31,0,342,0,0
+26,Fixed Replenishment,15,42,42,0,300,0,497
+26,Fixed Replenishment,16,27,27,0,273,0,0
+26,Fixed Replenishment,17,25,25,0,248,0,0
+26,Fixed Replenishment,18,30,30,0,218,0,0
+26,Fixed Replenishment,19,40,40,0,178,0,0
+26,Fixed Replenishment,20,48,48,0,130,0,0
+26,Fixed Replenishment,21,30,30,0,100,0,0
+26,Fixed Replenishment,22,54,54,0,46,0,0
+26,Fixed Replenishment,23,27,27,0,19,0,0
+26,Fixed Replenishment,24,36,36,0,480,497,0
+26,Fixed Replenishment,25,24,24,0,456,0,0
+26,Fixed Replenishment,26,40,40,0,416,0,0
+26,Fixed Replenishment,27,28,28,0,388,0,0
+26,Fixed Replenishment,28,29,29,0,359,0,0
+26,Fixed Replenishment,29,29,29,0,330,0,0
+26,Fixed Replenishment,30,39,39,0,291,0,497
+26,Reorder Point,1,43,43,0,79,0,596
+26,Reorder Point,2,29,29,0,50,0,0
+26,Reorder Point,3,38,38,0,12,0,0
+26,Reorder Point,4,31,12,19,0,0,0
+26,Reorder Point,5,39,0,39,0,0,0
+26,Reorder Point,6,34,0,34,0,0,0
+26,Reorder Point,7,35,0,35,0,0,0
+26,Reorder Point,8,50,0,50,0,0,0
+26,Reorder Point,9,36,0,36,0,0,0
+26,Reorder Point,10,36,36,0,560,596,0
+26,Reorder Point,11,30,30,0,530,0,0
+26,Reorder Point,12,28,28,0,502,0,0
+26,Reorder Point,13,30,30,0,472,0,0
+26,Reorder Point,14,31,31,0,441,0,0
+26,Reorder Point,15,42,42,0,399,0,276
+26,Reorder Point,16,27,27,0,372,0,0
+26,Reorder Point,17,25,25,0,347,0,0
+26,Reorder Point,18,30,30,0,317,0,0
+26,Reorder Point,19,40,40,0,277,0,0
+26,Reorder Point,20,48,48,0,229,0,0
+26,Reorder Point,21,30,30,0,199,0,0
+26,Reorder Point,22,54,54,0,145,0,0
+26,Reorder Point,23,27,27,0,118,0,0
+26,Reorder Point,24,36,36,0,358,276,316
+26,Reorder Point,25,24,24,0,334,0,0
+26,Reorder Point,26,40,40,0,294,0,0
+26,Reorder Point,27,28,28,0,266,0,0
+26,Reorder Point,28,29,29,0,237,0,0
+26,Reorder Point,29,29,29,0,208,0,0
+26,Reorder Point,30,39,39,0,169,0,0
+26,Forecast-Based,1,43,43,0,79,0,596
+26,Forecast-Based,2,29,29,0,50,0,0
+26,Forecast-Based,3,38,38,0,12,0,0
+26,Forecast-Based,4,31,12,19,0,0,0
+26,Forecast-Based,5,39,0,39,0,0,0
+26,Forecast-Based,6,34,0,34,0,0,0
+26,Forecast-Based,7,35,0,35,0,0,0
+26,Forecast-Based,8,50,0,50,0,0,0
+26,Forecast-Based,9,36,0,36,0,0,0
+26,Forecast-Based,10,36,36,0,560,596,0
+26,Forecast-Based,11,30,30,0,530,0,0
+26,Forecast-Based,12,28,28,0,502,0,0
+26,Forecast-Based,13,30,30,0,472,0,0
+26,Forecast-Based,14,31,31,0,441,0,0
+26,Forecast-Based,15,42,42,0,399,0,276
+26,Forecast-Based,16,27,27,0,372,0,0
+26,Forecast-Based,17,25,25,0,347,0,0
+26,Forecast-Based,18,30,30,0,317,0,0
+26,Forecast-Based,19,40,40,0,277,0,0
+26,Forecast-Based,20,48,48,0,229,0,0
+26,Forecast-Based,21,30,30,0,199,0,0
+26,Forecast-Based,22,54,54,0,145,0,0
+26,Forecast-Based,23,27,27,0,118,0,0
+26,Forecast-Based,24,36,36,0,358,276,316
+26,Forecast-Based,25,24,24,0,334,0,0
+26,Forecast-Based,26,40,40,0,294,0,0
+26,Forecast-Based,27,28,28,0,266,0,0
+26,Forecast-Based,28,29,29,0,237,0,0
+26,Forecast-Based,29,29,29,0,208,0,0
+26,Forecast-Based,30,39,39,0,169,0,0
+27,Fixed Replenishment,1,35,35,0,87,0,497
+27,Fixed Replenishment,2,30,30,0,57,0,0
+27,Fixed Replenishment,3,36,36,0,21,0,0
+27,Fixed Replenishment,4,30,21,9,0,0,0
+27,Fixed Replenishment,5,42,0,42,0,0,0
+27,Fixed Replenishment,6,37,0,37,0,0,0
+27,Fixed Replenishment,7,35,0,35,0,0,0
+27,Fixed Replenishment,8,47,0,47,0,0,0
+27,Fixed Replenishment,9,39,0,39,0,0,0
+27,Fixed Replenishment,10,42,42,0,455,497,0
+27,Fixed Replenishment,11,34,34,0,421,0,0
+27,Fixed Replenishment,12,31,31,0,390,0,0
+27,Fixed Replenishment,13,38,38,0,352,0,0
+27,Fixed Replenishment,14,42,42,0,310,0,497
+27,Fixed Replenishment,15,37,37,0,273,0,0
+27,Fixed Replenishment,16,34,34,0,239,0,0
+27,Fixed Replenishment,17,32,32,0,207,0,0
+27,Fixed Replenishment,18,34,34,0,173,0,0
+27,Fixed Replenishment,19,32,32,0,141,0,0
+27,Fixed Replenishment,20,45,45,0,96,0,0
+27,Fixed Replenishment,21,26,26,0,70,0,0
+27,Fixed Replenishment,22,52,52,0,18,0,0
+27,Fixed Replenishment,23,33,33,0,482,497,0
+27,Fixed Replenishment,24,48,48,0,434,0,0
+27,Fixed Replenishment,25,28,28,0,406,0,0
+27,Fixed Replenishment,26,40,40,0,366,0,0
+27,Fixed Replenishment,27,27,27,0,339,0,0
+27,Fixed Replenishment,28,28,28,0,311,0,497
+27,Fixed Replenishment,29,30,30,0,281,0,0
+27,Fixed Replenishment,30,47,47,0,234,0,0
+27,Reorder Point,1,35,35,0,87,0,588
+27,Reorder Point,2,30,30,0,57,0,0
+27,Reorder Point,3,36,36,0,21,0,0
+27,Reorder Point,4,30,21,9,0,0,0
+27,Reorder Point,5,42,0,42,0,0,0
+27,Reorder Point,6,37,0,37,0,0,0
+27,Reorder Point,7,35,0,35,0,0,0
+27,Reorder Point,8,47,0,47,0,0,0
+27,Reorder Point,9,39,0,39,0,0,0
+27,Reorder Point,10,42,42,0,546,588,0
+27,Reorder Point,11,34,34,0,512,0,0
+27,Reorder Point,12,31,31,0,481,0,0
+27,Reorder Point,13,38,38,0,443,0,0
+27,Reorder Point,14,42,42,0,401,0,274
+27,Reorder Point,15,37,37,0,364,0,0
+27,Reorder Point,16,34,34,0,330,0,0
+27,Reorder Point,17,32,32,0,298,0,0
+27,Reorder Point,18,34,34,0,264,0,0
+27,Reorder Point,19,32,32,0,232,0,0
+27,Reorder Point,20,45,45,0,187,0,0
+27,Reorder Point,21,26,26,0,161,0,0
+27,Reorder Point,22,52,52,0,109,0,0
+27,Reorder Point,23,33,33,0,350,274,324
+27,Reorder Point,24,48,48,0,302,0,0
+27,Reorder Point,25,28,28,0,274,0,0
+27,Reorder Point,26,40,40,0,234,0,0
+27,Reorder Point,27,27,27,0,207,0,0
+27,Reorder Point,28,28,28,0,179,0,0
+27,Reorder Point,29,30,30,0,149,0,0
+27,Reorder Point,30,47,47,0,102,0,0
+27,Forecast-Based,1,35,35,0,87,0,588
+27,Forecast-Based,2,30,30,0,57,0,0
+27,Forecast-Based,3,36,36,0,21,0,0
+27,Forecast-Based,4,30,21,9,0,0,0
+27,Forecast-Based,5,42,0,42,0,0,0
+27,Forecast-Based,6,37,0,37,0,0,0
+27,Forecast-Based,7,35,0,35,0,0,0
+27,Forecast-Based,8,47,0,47,0,0,0
+27,Forecast-Based,9,39,0,39,0,0,0
+27,Forecast-Based,10,42,42,0,546,588,0
+27,Forecast-Based,11,34,34,0,512,0,0
+27,Forecast-Based,12,31,31,0,481,0,0
+27,Forecast-Based,13,38,38,0,443,0,0
+27,Forecast-Based,14,42,42,0,401,0,274
+27,Forecast-Based,15,37,37,0,364,0,0
+27,Forecast-Based,16,34,34,0,330,0,0
+27,Forecast-Based,17,32,32,0,298,0,0
+27,Forecast-Based,18,34,34,0,264,0,0
+27,Forecast-Based,19,32,32,0,232,0,0
+27,Forecast-Based,20,45,45,0,187,0,0
+27,Forecast-Based,21,26,26,0,161,0,0
+27,Forecast-Based,22,52,52,0,109,0,0
+27,Forecast-Based,23,33,33,0,350,274,324
+27,Forecast-Based,24,48,48,0,302,0,0
+27,Forecast-Based,25,28,28,0,274,0,0
+27,Forecast-Based,26,40,40,0,234,0,0
+27,Forecast-Based,27,27,27,0,207,0,0
+27,Forecast-Based,28,28,28,0,179,0,0
+27,Forecast-Based,29,30,30,0,149,0,0
+27,Forecast-Based,30,47,47,0,102,0,0
+28,Fixed Replenishment,1,43,43,0,79,0,497
+28,Fixed Replenishment,2,27,27,0,52,0,0
+28,Fixed Replenishment,3,48,48,0,4,0,0
+28,Fixed Replenishment,4,26,4,22,0,0,0
+28,Fixed Replenishment,5,34,0,34,0,0,0
+28,Fixed Replenishment,6,37,0,37,0,0,0
+28,Fixed Replenishment,7,38,0,38,0,0,0
+28,Fixed Replenishment,8,50,0,50,0,0,0
+28,Fixed Replenishment,9,42,0,42,0,0,0
+28,Fixed Replenishment,10,43,43,0,454,497,0
+28,Fixed Replenishment,11,31,31,0,423,0,0
+28,Fixed Replenishment,12,29,29,0,394,0,0
+28,Fixed Replenishment,13,33,33,0,361,0,0
+28,Fixed Replenishment,14,41,41,0,320,0,0
+28,Fixed Replenishment,15,34,34,0,286,0,497
+28,Fixed Replenishment,16,35,35,0,251,0,0
+28,Fixed Replenishment,17,26,26,0,225,0,0
+28,Fixed Replenishment,18,27,27,0,198,0,0
+28,Fixed Replenishment,19,28,28,0,170,0,0
+28,Fixed Replenishment,20,47,47,0,123,0,0
+28,Fixed Replenishment,21,33,33,0,90,0,0
+28,Fixed Replenishment,22,45,45,0,45,0,0
+28,Fixed Replenishment,23,34,34,0,11,0,0
+28,Fixed Replenishment,24,36,36,0,472,497,0
+28,Fixed Replenishment,25,21,21,0,451,0,0
+28,Fixed Replenishment,26,33,33,0,418,0,0
+28,Fixed Replenishment,27,27,27,0,391,0,0
+28,Fixed Replenishment,28,23,23,0,368,0,0
+28,Fixed Replenishment,29,27,27,0,341,0,0
+28,Fixed Replenishment,30,43,43,0,298,0,497
+28,Reorder Point,1,43,43,0,79,0,596
+28,Reorder Point,2,27,27,0,52,0,0
+28,Reorder Point,3,48,48,0,4,0,0
+28,Reorder Point,4,26,4,22,0,0,0
+28,Reorder Point,5,34,0,34,0,0,0
+28,Reorder Point,6,37,0,37,0,0,0
+28,Reorder Point,7,38,0,38,0,0,0
+28,Reorder Point,8,50,0,50,0,0,0
+28,Reorder Point,9,42,0,42,0,0,0
+28,Reorder Point,10,43,43,0,553,596,0
+28,Reorder Point,11,31,31,0,522,0,0
+28,Reorder Point,12,29,29,0,493,0,0
+28,Reorder Point,13,33,33,0,460,0,0
+28,Reorder Point,14,41,41,0,419,0,256
+28,Reorder Point,15,34,34,0,385,0,0
+28,Reorder Point,16,35,35,0,350,0,0
+28,Reorder Point,17,26,26,0,324,0,0
+28,Reorder Point,18,27,27,0,297,0,0
+28,Reorder Point,19,28,28,0,269,0,0
+28,Reorder Point,20,47,47,0,222,0,0
+28,Reorder Point,21,33,33,0,189,0,0
+28,Reorder Point,22,45,45,0,144,0,0
+28,Reorder Point,23,34,34,0,366,256,308
+28,Reorder Point,24,36,36,0,330,0,0
+28,Reorder Point,25,21,21,0,309,0,0
+28,Reorder Point,26,33,33,0,276,0,0
+28,Reorder Point,27,27,27,0,249,0,0
+28,Reorder Point,28,23,23,0,226,0,0
+28,Reorder Point,29,27,27,0,199,0,0
+28,Reorder Point,30,43,43,0,156,0,0
+28,Forecast-Based,1,43,43,0,79,0,596
+28,Forecast-Based,2,27,27,0,52,0,0
+28,Forecast-Based,3,48,48,0,4,0,0
+28,Forecast-Based,4,26,4,22,0,0,0
+28,Forecast-Based,5,34,0,34,0,0,0
+28,Forecast-Based,6,37,0,37,0,0,0
+28,Forecast-Based,7,38,0,38,0,0,0
+28,Forecast-Based,8,50,0,50,0,0,0
+28,Forecast-Based,9,42,0,42,0,0,0
+28,Forecast-Based,10,43,43,0,553,596,0
+28,Forecast-Based,11,31,31,0,522,0,0
+28,Forecast-Based,12,29,29,0,493,0,0
+28,Forecast-Based,13,33,33,0,460,0,0
+28,Forecast-Based,14,41,41,0,419,0,256
+28,Forecast-Based,15,34,34,0,385,0,0
+28,Forecast-Based,16,35,35,0,350,0,0
+28,Forecast-Based,17,26,26,0,324,0,0
+28,Forecast-Based,18,27,27,0,297,0,0
+28,Forecast-Based,19,28,28,0,269,0,0
+28,Forecast-Based,20,47,47,0,222,0,0
+28,Forecast-Based,21,33,33,0,189,0,0
+28,Forecast-Based,22,45,45,0,144,0,0
+28,Forecast-Based,23,34,34,0,366,256,308
+28,Forecast-Based,24,36,36,0,330,0,0
+28,Forecast-Based,25,21,21,0,309,0,0
+28,Forecast-Based,26,33,33,0,276,0,0
+28,Forecast-Based,27,27,27,0,249,0,0
+28,Forecast-Based,28,23,23,0,226,0,0
+28,Forecast-Based,29,27,27,0,199,0,0
+28,Forecast-Based,30,43,43,0,156,0,0
+29,Fixed Replenishment,1,42,42,0,80,0,497
+29,Fixed Replenishment,2,30,30,0,50,0,0
+29,Fixed Replenishment,3,39,39,0,11,0,0
+29,Fixed Replenishment,4,27,11,16,0,0,0
+29,Fixed Replenishment,5,39,0,39,0,0,0
+29,Fixed Replenishment,6,40,0,40,0,0,0
+29,Fixed Replenishment,7,24,0,24,0,0,0
+29,Fixed Replenishment,8,43,0,43,0,0,0
+29,Fixed Replenishment,9,34,0,34,0,0,0
+29,Fixed Replenishment,10,37,37,0,460,497,0
+29,Fixed Replenishment,11,27,27,0,433,0,0
+29,Fixed Replenishment,12,33,33,0,400,0,0
+29,Fixed Replenishment,13,34,34,0,366,0,0
+29,Fixed Replenishment,14,35,35,0,331,0,0
+29,Fixed Replenishment,15,37,37,0,294,0,497
+29,Fixed Replenishment,16,36,36,0,258,0,0
+29,Fixed Replenishment,17,28,28,0,230,0,0
+29,Fixed Replenishment,18,32,32,0,198,0,0
+29,Fixed Replenishment,19,36,36,0,162,0,0
+29,Fixed Replenishment,20,51,51,0,111,0,0
+29,Fixed Replenishment,21,26,26,0,85,0,0
+29,Fixed Replenishment,22,45,45,0,40,0,0
+29,Fixed Replenishment,23,42,40,2,0,0,0
+29,Fixed Replenishment,24,36,36,0,461,497,0
+29,Fixed Replenishment,25,25,25,0,436,0,0
+29,Fixed Replenishment,26,39,39,0,397,0,0
+29,Fixed Replenishment,27,25,25,0,372,0,0
+29,Fixed Replenishment,28,25,25,0,347,0,0
+29,Fixed Replenishment,29,27,27,0,320,0,0
+29,Fixed Replenishment,30,43,43,0,277,0,497
+29,Reorder Point,1,42,42,0,80,0,594
+29,Reorder Point,2,30,30,0,50,0,0
+29,Reorder Point,3,39,39,0,11,0,0
+29,Reorder Point,4,27,11,16,0,0,0
+29,Reorder Point,5,39,0,39,0,0,0
+29,Reorder Point,6,40,0,40,0,0,0
+29,Reorder Point,7,24,0,24,0,0,0
+29,Reorder Point,8,43,0,43,0,0,0
+29,Reorder Point,9,34,0,34,0,0,0
+29,Reorder Point,10,37,37,0,557,594,0
+29,Reorder Point,11,27,27,0,530,0,0
+29,Reorder Point,12,33,33,0,497,0,0
+29,Reorder Point,13,34,34,0,463,0,0
+29,Reorder Point,14,35,35,0,428,0,0
+29,Reorder Point,15,37,37,0,391,0,284
+29,Reorder Point,16,36,36,0,355,0,0
+29,Reorder Point,17,28,28,0,327,0,0
+29,Reorder Point,18,32,32,0,295,0,0
+29,Reorder Point,19,36,36,0,259,0,0
+29,Reorder Point,20,51,51,0,208,0,0
+29,Reorder Point,21,26,26,0,182,0,0
+29,Reorder Point,22,45,45,0,137,0,0
+29,Reorder Point,23,42,42,0,95,0,0
+29,Reorder Point,24,36,36,0,343,284,332
+29,Reorder Point,25,25,25,0,318,0,0
+29,Reorder Point,26,39,39,0,279,0,0
+29,Reorder Point,27,25,25,0,254,0,0
+29,Reorder Point,28,25,25,0,229,0,0
+29,Reorder Point,29,27,27,0,202,0,0
+29,Reorder Point,30,43,43,0,159,0,0
+29,Forecast-Based,1,42,42,0,80,0,594
+29,Forecast-Based,2,30,30,0,50,0,0
+29,Forecast-Based,3,39,39,0,11,0,0
+29,Forecast-Based,4,27,11,16,0,0,0
+29,Forecast-Based,5,39,0,39,0,0,0
+29,Forecast-Based,6,40,0,40,0,0,0
+29,Forecast-Based,7,24,0,24,0,0,0
+29,Forecast-Based,8,43,0,43,0,0,0
+29,Forecast-Based,9,34,0,34,0,0,0
+29,Forecast-Based,10,37,37,0,557,594,0
+29,Forecast-Based,11,27,27,0,530,0,0
+29,Forecast-Based,12,33,33,0,497,0,0
+29,Forecast-Based,13,34,34,0,463,0,0
+29,Forecast-Based,14,35,35,0,428,0,0
+29,Forecast-Based,15,37,37,0,391,0,284
+29,Forecast-Based,16,36,36,0,355,0,0
+29,Forecast-Based,17,28,28,0,327,0,0
+29,Forecast-Based,18,32,32,0,295,0,0
+29,Forecast-Based,19,36,36,0,259,0,0
+29,Forecast-Based,20,51,51,0,208,0,0
+29,Forecast-Based,21,26,26,0,182,0,0
+29,Forecast-Based,22,45,45,0,137,0,0
+29,Forecast-Based,23,42,42,0,95,0,0
+29,Forecast-Based,24,36,36,0,343,284,332
+29,Forecast-Based,25,25,25,0,318,0,0
+29,Forecast-Based,26,39,39,0,279,0,0
+29,Forecast-Based,27,25,25,0,254,0,0
+29,Forecast-Based,28,25,25,0,229,0,0
+29,Forecast-Based,29,27,27,0,202,0,0
+29,Forecast-Based,30,43,43,0,159,0,0
+30,Fixed Replenishment,1,37,37,0,85,0,497
+30,Fixed Replenishment,2,26,26,0,59,0,0
+30,Fixed Replenishment,3,41,41,0,18,0,0
+30,Fixed Replenishment,4,29,18,11,0,0,0
+30,Fixed Replenishment,5,38,0,38,0,0,0
+30,Fixed Replenishment,6,38,0,38,0,0,0
+30,Fixed Replenishment,7,38,0,38,0,0,0
+30,Fixed Replenishment,8,41,0,41,0,0,0
+30,Fixed Replenishment,9,40,0,40,0,0,0
+30,Fixed Replenishment,10,37,37,0,460,497,0
+30,Fixed Replenishment,11,31,31,0,429,0,0
+30,Fixed Replenishment,12,35,35,0,394,0,0
+30,Fixed Replenishment,13,33,33,0,361,0,0
+30,Fixed Replenishment,14,32,32,0,329,0,0
+30,Fixed Replenishment,15,32,32,0,297,0,497
+30,Fixed Replenishment,16,37,37,0,260,0,0
+30,Fixed Replenishment,17,27,27,0,233,0,0
+30,Fixed Replenishment,18,32,32,0,201,0,0
+30,Fixed Replenishment,19,38,38,0,163,0,0
+30,Fixed Replenishment,20,39,39,0,124,0,0
+30,Fixed Replenishment,21,30,30,0,94,0,0
+30,Fixed Replenishment,22,52,52,0,42,0,0
+30,Fixed Replenishment,23,31,31,0,11,0,0
+30,Fixed Replenishment,24,44,44,0,464,497,0
+30,Fixed Replenishment,25,24,24,0,440,0,0
+30,Fixed Replenishment,26,35,35,0,405,0,0
+30,Fixed Replenishment,27,27,27,0,378,0,0
+30,Fixed Replenishment,28,26,26,0,352,0,0
+30,Fixed Replenishment,29,29,29,0,323,0,0
+30,Fixed Replenishment,30,45,45,0,278,0,497
+30,Reorder Point,1,37,37,0,85,0,590
+30,Reorder Point,2,26,26,0,59,0,0
+30,Reorder Point,3,41,41,0,18,0,0
+30,Reorder Point,4,29,18,11,0,0,0
+30,Reorder Point,5,38,0,38,0,0,0
+30,Reorder Point,6,38,0,38,0,0,0
+30,Reorder Point,7,38,0,38,0,0,0
+30,Reorder Point,8,41,0,41,0,0,0
+30,Reorder Point,9,40,0,40,0,0,0
+30,Reorder Point,10,37,37,0,553,590,0
+30,Reorder Point,11,31,31,0,522,0,0
+30,Reorder Point,12,35,35,0,487,0,0
+30,Reorder Point,13,33,33,0,454,0,0
+30,Reorder Point,14,32,32,0,422,0,252
+30,Reorder Point,15,32,32,0,390,0,0
+30,Reorder Point,16,37,37,0,353,0,0
+30,Reorder Point,17,27,27,0,326,0,0
+30,Reorder Point,18,32,32,0,294,0,0
+30,Reorder Point,19,38,38,0,256,0,0
+30,Reorder Point,20,39,39,0,217,0,0
+30,Reorder Point,21,30,30,0,187,0,0
+30,Reorder Point,22,52,52,0,135,0,0
+30,Reorder Point,23,31,31,0,356,252,318
+30,Reorder Point,24,44,44,0,312,0,0
+30,Reorder Point,25,24,24,0,288,0,0
+30,Reorder Point,26,35,35,0,253,0,0
+30,Reorder Point,27,27,27,0,226,0,0
+30,Reorder Point,28,26,26,0,200,0,0
+30,Reorder Point,29,29,29,0,171,0,0
+30,Reorder Point,30,45,45,0,126,0,0
+30,Forecast-Based,1,37,37,0,85,0,590
+30,Forecast-Based,2,26,26,0,59,0,0
+30,Forecast-Based,3,41,41,0,18,0,0
+30,Forecast-Based,4,29,18,11,0,0,0
+30,Forecast-Based,5,38,0,38,0,0,0
+30,Forecast-Based,6,38,0,38,0,0,0
+30,Forecast-Based,7,38,0,38,0,0,0
+30,Forecast-Based,8,41,0,41,0,0,0
+30,Forecast-Based,9,40,0,40,0,0,0
+30,Forecast-Based,10,37,37,0,553,590,0
+30,Forecast-Based,11,31,31,0,522,0,0
+30,Forecast-Based,12,35,35,0,487,0,0
+30,Forecast-Based,13,33,33,0,454,0,0
+30,Forecast-Based,14,32,32,0,422,0,252
+30,Forecast-Based,15,32,32,0,390,0,0
+30,Forecast-Based,16,37,37,0,353,0,0
+30,Forecast-Based,17,27,27,0,326,0,0
+30,Forecast-Based,18,32,32,0,294,0,0
+30,Forecast-Based,19,38,38,0,256,0,0
+30,Forecast-Based,20,39,39,0,217,0,0
+30,Forecast-Based,21,30,30,0,187,0,0
+30,Forecast-Based,22,52,52,0,135,0,0
+30,Forecast-Based,23,31,31,0,356,252,318
+30,Forecast-Based,24,44,44,0,312,0,0
+30,Forecast-Based,25,24,24,0,288,0,0
+30,Forecast-Based,26,35,35,0,253,0,0
+30,Forecast-Based,27,27,27,0,226,0,0
+30,Forecast-Based,28,26,26,0,200,0,0
+30,Forecast-Based,29,29,29,0,171,0,0
+30,Forecast-Based,30,45,45,0,126,0,0
