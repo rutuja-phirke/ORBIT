@@ -149,7 +149,14 @@ for _, item in inventory.iterrows():
         )
     )
 
-    env.run()
+    env.run(until=SIMULATION_DAYS)
+
+    pending_order_count = len(state["pending_orders"])
+
+    pending_order_units = sum(
+        order["quantity"]
+        for order in state["pending_orders"]
+    )
 
     total_demand = sum(daily_demands)
 
@@ -169,6 +176,8 @@ for _, item in inventory.iterrows():
         "Lost_Sales": state["lost"],
         "Stockout_Days": state["stockout_days"],
         "Total_Orders": state["orders"],
+        "Pending_Order_Count": pending_order_count,
+        "Pending_Order_Units": pending_order_units,
         "Average_Inventory": state["inventory_sum"] / len(daily_demands),
         "Service_Level": service_level
     })
@@ -187,19 +196,29 @@ overall_service_level = (
 )
 
 print("Event-driven multi-product simulation completed!")
+print("Simulation duration:", SIMULATION_DAYS, "days")
 print("Products simulated:", len(results))
 print("Warehouses:", results["Warehouse_ID"].nunique())
 print("Total demand:", results["Total_Demand"].sum())
 print("Total fulfilled:", results["Sales_Fulfilled"].sum())
 print("Total lost sales:", results["Lost_Sales"].sum())
 print("Total orders:", results["Total_Orders"].sum())
+print("Pending orders:", results["Pending_Order_Count"].sum())
+print("Pending order units:", results["Pending_Order_Units"].sum())
 print("Overall service level:", round(overall_service_level, 2))
 print("Average product service level:", round(results["Service_Level"].mean(), 2))
 
 print("\nWarehouse performance:")
 
 warehouse_summary = results.groupby("Warehouse_ID")[
-    ["Total_Demand", "Sales_Fulfilled", "Lost_Sales", "Total_Orders"]
+    [
+        "Total_Demand",
+        "Sales_Fulfilled",
+        "Lost_Sales",
+        "Total_Orders",
+        "Pending_Order_Count",
+        "Pending_Order_Units"
+    ]
 ].sum()
 
 warehouse_summary["Service_Level"] = (
@@ -219,6 +238,7 @@ print(
             "Warehouse_ID",
             "Total_Demand",
             "Lost_Sales",
+            "Pending_Order_Units",
             "Service_Level"
         ]
     ].head(10)
