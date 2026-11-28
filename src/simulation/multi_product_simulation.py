@@ -127,7 +127,8 @@ for _, item in inventory.iterrows():
 
                     order = {
                         "quantity": order_quantity,
-                        "lead_time": lead_time
+                        "lead_time": lead_time,
+                        "arrival_day": env.now + lead_time
                     }
 
                     state["pending_orders"].append(order)
@@ -158,6 +159,25 @@ for _, item in inventory.iterrows():
         for order in state["pending_orders"]
     )
 
+    pending_remaining_days = [
+        max(0, order["arrival_day"] - SIMULATION_DAYS)
+        for order in state["pending_orders"]
+    ]
+
+    total_pending_remaining_days = sum(pending_remaining_days)
+
+    average_pending_lead_time = (
+        np.mean(pending_remaining_days)
+        if pending_remaining_days
+        else 0
+    )
+
+    earliest_pending_arrival_day = (
+        min(order["arrival_day"] for order in state["pending_orders"])
+        if state["pending_orders"]
+        else 0
+    )
+
     total_demand = sum(daily_demands)
 
     service_level = (
@@ -178,6 +198,9 @@ for _, item in inventory.iterrows():
         "Total_Orders": state["orders"],
         "Pending_Order_Count": pending_order_count,
         "Pending_Order_Units": pending_order_units,
+        "Earliest_Pending_Arrival_Day": earliest_pending_arrival_day,
+        "Total_Pending_Remaining_Days": total_pending_remaining_days,
+        "Average_Pending_Lead_Time": average_pending_lead_time,
         "Average_Inventory": state["inventory_sum"] / len(daily_demands),
         "Service_Level": service_level
     })
@@ -205,6 +228,8 @@ print("Total lost sales:", results["Lost_Sales"].sum())
 print("Total orders:", results["Total_Orders"].sum())
 print("Pending orders:", results["Pending_Order_Count"].sum())
 print("Pending order units:", results["Pending_Order_Units"].sum())
+print("Total pending remaining days:", results["Total_Pending_Remaining_Days"].sum())
+print("Average pending lead time:", round(results["Average_Pending_Lead_Time"].mean(), 2))
 print("Overall service level:", round(overall_service_level, 2))
 print("Average product service level:", round(results["Service_Level"].mean(), 2))
 
@@ -217,7 +242,8 @@ warehouse_summary = results.groupby("Warehouse_ID")[
         "Lost_Sales",
         "Total_Orders",
         "Pending_Order_Count",
-        "Pending_Order_Units"
+        "Pending_Order_Units",
+        "Total_Pending_Remaining_Days"
     ]
 ].sum()
 
@@ -239,6 +265,7 @@ print(
             "Total_Demand",
             "Lost_Sales",
             "Pending_Order_Units",
+            "Average_Pending_Lead_Time",
             "Service_Level"
         ]
     ].head(10)
