@@ -1,110 +1,149 @@
-import pandas as pd
+
 import simpy
+import pandas as pd
 import numpy as np
 
 sales = pd.read_csv("data/processed/processed_sales.csv")
 inventory = pd.read_csv("data/processed/inventory.csv")
+forecasts = pd.read_csv("data/processed/demand_forecasts.csv")
 
 sales["Date"] = pd.to_datetime(sales["Date"])
+forecasts["Date"] = pd.to_datetime(forecasts["Date"])
 
 simulation_dates = sorted(sales["Date"].unique())[-30:]
 sales = sales[sales["Date"].isin(simulation_dates)]
 
-demand_data = sales.groupby(["Date", "Product_ID"])["Quantity_Sold"].sum().reset_index()
+forecast_daily = (
+    forecasts.groupby("Product_ID")["Predicted_Demand"]
+    .mean()
+    .reset_index()
+)
+
+inventory = inventory.merge(forecast_daily, on="Product_ID", how="left")
+inventory["Predicted_Demand"] = inventory["Predicted_Demand"].fillna(0)
+
+sales_by_product = sales.groupby("Product_ID")
 
 results = []
 
-for _, product in inventory.iterrows():
+for _, item in inventory.iterrows():
 
-    product_id = product["Product_ID"]
-    initial_stock = int(product["Current_Stock"])
-    lead_time = int(product["Supplier_Lead_Time"])
-    warehouse_id = product["Warehouse_ID"]
+    product_id = item["Product_ID"]
+    warehouse_id = item["Warehouse_ID"]
+    stock = int(item["Current_Stock"])
+    lead_time = int(item["Supplier_Lead_Time"])
+    forecast_demand = float(item["Predicted_Demand"])
 
-    product_demand = demand_data[
-        demand_data["Product_ID"] == product_id
-    ].sort_values("Date")
+    product_sales = sales_by_product.get_group(product_id)
+    product_sales = product_sales.sort_values("Date")
+
+    daily_demands = product_sales["Quantity_Sold"].tolist()
 
     env = simpy.Environment()
 
     state = {
-        "stock": initial_stock,
-        "lost_sales": 0,
+        "stock": stock,
         "fulfilled": 0,
-        "total_demand": 0,
+        "lost": 0,
         "stockout_days": 0,
         "orders": 0,
-        "inventory_sum": 0
+        "inventory_sum": 0,
+        "pending_orders": []
     }
 
-    demand_values = product_demand["Quantity_Sold"].tolist()
+    def inventory_process(env, state, daily_demands, lead_time, forecast_demand):
 
-    def delivery_process(env, state, quantity, lead_time):
-        yield env.timeout(lead_time)
-        state["stock"] += quantity
+        for demand in daily_demands:
 
-    def product_process(env, state, demand_values, lead_time):
+            delivered = 0
+            remaining_orders = []
 
-        for demand in demand_values:
+            for order in state["pending_orders"]:
+                if order["arrival"] <= env.now:
+                    delivered += order["quantity"]
+                else:
+                    remaining_orders.append(order)
 
-            state["total_demand"] += int(demand)
+            state["pending_orders"] = remaining_orders
+            state["stock"] += delivered
 
             fulfilled = min(state["stock"], int(demand))
             lost = int(demand) - fulfilled
 
             state["stock"] -= fulfilled
-
             state["fulfilled"] += fulfilled
-            state["lost_sales"] += lost
+            state["lost"] += lost
 
             if lost > 0:
                 state["stockout_days"] += 1
 
             state["inventory_sum"] += state["stock"]
 
-            if state["stock"] <= max(1, demand * 2):
-                order_quantity = max(100, int(demand * 7))
+            inventory_position = state["stock"] + sum(
+                order["quantity"] for order in state["pending_orders"]
+            )
 
-                state["orders"] += 1
+            reorder_target = (
+                forecast_demand * lead_time
+                + forecast_demand * 3
+                + forecast_demand * 7
+            )
 
-                env.process(
-                    delivery_process(
-                        env,
-                        state,
-                        order_quantity,
-                        lead_time
-                    )
+            reorder_threshold = (
+                forecast_demand * lead_time
+                + forecast_demand * 3
+            )
+
+            if inventory_position <= reorder_threshold:
+
+                order_quantity = max(
+                    0,
+                    round(reorder_target - inventory_position)
                 )
+
+                if order_quantity > 0:
+
+                    state["pending_orders"].append({
+                        "quantity": order_quantity,
+                        "arrival": env.now + lead_time
+                    })
+
+                    state["orders"] += 1
 
             yield env.timeout(1)
 
-    env.process(product_process(env, state, demand_values, lead_time))
-    env.run()
-
-    service_level = (
-        state["fulfilled"] / state["total_demand"] * 100
-        if state["total_demand"] > 0
-        else 0
+    env.process(
+        inventory_process(
+            env,
+            state,
+            daily_demands,
+            lead_time,
+            forecast_demand
+        )
     )
 
-    average_inventory = (
-        state["inventory_sum"] / len(demand_values)
-        if demand_values
-        else 0
+    env.run()
+
+    total_demand = sum(daily_demands)
+
+    service_level = (
+        state["fulfilled"] / total_demand * 100
+        if total_demand > 0
+        else 100
     )
 
     results.append({
         "Product_ID": product_id,
         "Warehouse_ID": warehouse_id,
-        "Initial_Stock": initial_stock,
+        "Initial_Stock": stock,
         "Final_Stock": state["stock"],
-        "Total_Demand": state["total_demand"],
+        "Total_Demand": total_demand,
         "Sales_Fulfilled": state["fulfilled"],
-        "Lost_Sales": state["lost_sales"],
+        "Lost_Sales": state["lost"],
         "Stockout_Days": state["stockout_days"],
         "Total_Orders": state["orders"],
-        "Average_Inventory": round(average_inventory, 2),
-        "Service_Level": round(service_level, 2)
+        "Average_Inventory": state["inventory_sum"] / len(daily_demands),
+        "Service_Level": service_level
     })
 
 results = pd.DataFrame(results)
@@ -114,23 +153,40 @@ results.to_csv(
     index=False
 )
 
-print("Multi-product simulation completed!")
+overall_service_level = (
+    results["Sales_Fulfilled"].sum()
+    / results["Total_Demand"].sum()
+    * 100
+)
+
+print("Forecast-driven multi-product simulation completed!")
 print("Products simulated:", len(results))
 print("Warehouses:", results["Warehouse_ID"].nunique())
 print("Total demand:", results["Total_Demand"].sum())
 print("Total fulfilled:", results["Sales_Fulfilled"].sum())
 print("Total lost sales:", results["Lost_Sales"].sum())
 print("Total orders:", results["Total_Orders"].sum())
-print("Average service level:", round(results["Service_Level"].mean(), 2))
+print("Overall service level:", round(overall_service_level, 2))
+print("Average product service level:", round(results["Service_Level"].mean(), 2))
+
 print("\nWarehouse performance:")
-print(
-    results.groupby("Warehouse_ID")[
-        ["Total_Demand", "Sales_Fulfilled", "Lost_Sales", "Total_Orders"]
-    ].sum()
+
+warehouse_summary = results.groupby("Warehouse_ID")[
+    ["Total_Demand", "Sales_Fulfilled", "Lost_Sales", "Total_Orders"]
+].sum()
+
+warehouse_summary["Service_Level"] = (
+    warehouse_summary["Sales_Fulfilled"]
+    / warehouse_summary["Total_Demand"]
+    * 100
 )
+
+print(warehouse_summary.round(2))
+
 print("\nTop 10 products with highest lost sales:")
+
 print(
-    results.sort_values("Lost_Sales", ascending=False)
-    [["Product_ID", "Warehouse_ID", "Total_Demand", "Lost_Sales", "Service_Level"]]
-    .head(10)
+    results.sort_values("Lost_Sales", ascending=False)[
+        ["Product_ID", "Warehouse_ID", "Total_Demand", "Lost_Sales", "Service_Level"]
+    ].head(10)
 )
