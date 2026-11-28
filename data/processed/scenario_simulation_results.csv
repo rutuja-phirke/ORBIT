@@ -1,0 +1,271 @@
+Scenario,Strategy,Day,Demand,Sales_Fulfilled,Lost_Sales,Inventory,Deliveries,Order_Quantity,Orders_Pending
+Baseline,Fixed Replenishment,1,39,39,0,83,0,497,1
+Baseline,Fixed Replenishment,2,29,29,0,54,0,0,1
+Baseline,Fixed Replenishment,3,43,43,0,11,0,0,1
+Baseline,Fixed Replenishment,4,28,11,17,0,0,0,1
+Baseline,Fixed Replenishment,5,40,0,40,0,0,0,1
+Baseline,Fixed Replenishment,6,36,0,36,0,0,0,1
+Baseline,Fixed Replenishment,7,34,0,34,0,0,0,1
+Baseline,Fixed Replenishment,8,45,0,45,0,0,0,1
+Baseline,Fixed Replenishment,9,39,0,39,0,0,0,1
+Baseline,Fixed Replenishment,10,40,40,0,457,497,0,0
+Baseline,Fixed Replenishment,11,32,32,0,425,0,0,0
+Baseline,Fixed Replenishment,12,31,31,0,394,0,0,0
+Baseline,Fixed Replenishment,13,36,36,0,358,0,0,0
+Baseline,Fixed Replenishment,14,37,37,0,321,0,0,0
+Baseline,Fixed Replenishment,15,39,39,0,282,0,497,1
+Baseline,Fixed Replenishment,16,35,35,0,247,0,0,1
+Baseline,Fixed Replenishment,17,27,27,0,220,0,0,1
+Baseline,Fixed Replenishment,18,33,33,0,187,0,0,1
+Baseline,Fixed Replenishment,19,34,34,0,153,0,0,1
+Baseline,Fixed Replenishment,20,46,46,0,107,0,0,1
+Baseline,Fixed Replenishment,21,30,30,0,77,0,0,1
+Baseline,Fixed Replenishment,22,51,51,0,26,0,0,1
+Baseline,Fixed Replenishment,23,32,26,6,0,0,0,1
+Baseline,Fixed Replenishment,24,41,41,0,456,497,0,0
+Baseline,Fixed Replenishment,25,26,26,0,430,0,0,0
+Baseline,Fixed Replenishment,26,37,37,0,393,0,0,0
+Baseline,Fixed Replenishment,27,27,27,0,366,0,0,0
+Baseline,Fixed Replenishment,28,29,29,0,337,0,0,0
+Baseline,Fixed Replenishment,29,27,27,0,310,0,497,1
+Baseline,Fixed Replenishment,30,42,42,0,268,0,0,1
+Baseline,Reorder Point,1,39,39,0,83,0,592,1
+Baseline,Reorder Point,2,29,29,0,54,0,0,1
+Baseline,Reorder Point,3,43,43,0,11,0,0,1
+Baseline,Reorder Point,4,28,11,17,0,0,0,1
+Baseline,Reorder Point,5,40,0,40,0,0,0,1
+Baseline,Reorder Point,6,36,0,36,0,0,0,1
+Baseline,Reorder Point,7,34,0,34,0,0,0,1
+Baseline,Reorder Point,8,45,0,45,0,0,0,1
+Baseline,Reorder Point,9,39,0,39,0,0,0,1
+Baseline,Reorder Point,10,40,40,0,552,592,0,0
+Baseline,Reorder Point,11,32,32,0,520,0,0,0
+Baseline,Reorder Point,12,31,31,0,489,0,0,0
+Baseline,Reorder Point,13,36,36,0,453,0,0,0
+Baseline,Reorder Point,14,37,37,0,416,0,258,1
+Baseline,Reorder Point,15,39,39,0,377,0,0,1
+Baseline,Reorder Point,16,35,35,0,342,0,0,1
+Baseline,Reorder Point,17,27,27,0,315,0,0,1
+Baseline,Reorder Point,18,33,33,0,282,0,0,1
+Baseline,Reorder Point,19,34,34,0,248,0,0,1
+Baseline,Reorder Point,20,46,46,0,202,0,0,1
+Baseline,Reorder Point,21,30,30,0,172,0,0,1
+Baseline,Reorder Point,22,51,51,0,121,0,0,1
+Baseline,Reorder Point,23,32,32,0,347,258,328,1
+Baseline,Reorder Point,24,41,41,0,306,0,0,1
+Baseline,Reorder Point,25,26,26,0,280,0,0,1
+Baseline,Reorder Point,26,37,37,0,243,0,0,1
+Baseline,Reorder Point,27,27,27,0,216,0,0,1
+Baseline,Reorder Point,28,29,29,0,187,0,0,1
+Baseline,Reorder Point,29,27,27,0,160,0,0,1
+Baseline,Reorder Point,30,42,42,0,118,0,0,1
+Baseline,Forecast-Based,1,39,39,0,83,0,592,1
+Baseline,Forecast-Based,2,29,29,0,54,0,0,1
+Baseline,Forecast-Based,3,43,43,0,11,0,0,1
+Baseline,Forecast-Based,4,28,11,17,0,0,0,1
+Baseline,Forecast-Based,5,40,0,40,0,0,0,1
+Baseline,Forecast-Based,6,36,0,36,0,0,0,1
+Baseline,Forecast-Based,7,34,0,34,0,0,0,1
+Baseline,Forecast-Based,8,45,0,45,0,0,0,1
+Baseline,Forecast-Based,9,39,0,39,0,0,0,1
+Baseline,Forecast-Based,10,40,40,0,552,592,0,0
+Baseline,Forecast-Based,11,32,32,0,520,0,0,0
+Baseline,Forecast-Based,12,31,31,0,489,0,0,0
+Baseline,Forecast-Based,13,36,36,0,453,0,0,0
+Baseline,Forecast-Based,14,37,37,0,416,0,258,1
+Baseline,Forecast-Based,15,39,39,0,377,0,0,1
+Baseline,Forecast-Based,16,35,35,0,342,0,0,1
+Baseline,Forecast-Based,17,27,27,0,315,0,0,1
+Baseline,Forecast-Based,18,33,33,0,282,0,0,1
+Baseline,Forecast-Based,19,34,34,0,248,0,0,1
+Baseline,Forecast-Based,20,46,46,0,202,0,0,1
+Baseline,Forecast-Based,21,30,30,0,172,0,0,1
+Baseline,Forecast-Based,22,51,51,0,121,0,0,1
+Baseline,Forecast-Based,23,32,32,0,347,258,328,1
+Baseline,Forecast-Based,24,41,41,0,306,0,0,1
+Baseline,Forecast-Based,25,26,26,0,280,0,0,1
+Baseline,Forecast-Based,26,37,37,0,243,0,0,1
+Baseline,Forecast-Based,27,27,27,0,216,0,0,1
+Baseline,Forecast-Based,28,29,29,0,187,0,0,1
+Baseline,Forecast-Based,29,27,27,0,160,0,0,1
+Baseline,Forecast-Based,30,42,42,0,118,0,0,1
+Demand Spike,Fixed Replenishment,1,58,58,0,64,0,497,1
+Demand Spike,Fixed Replenishment,2,44,44,0,20,0,0,1
+Demand Spike,Fixed Replenishment,3,64,20,44,0,0,0,1
+Demand Spike,Fixed Replenishment,4,42,0,42,0,0,0,1
+Demand Spike,Fixed Replenishment,5,60,0,60,0,0,0,1
+Demand Spike,Fixed Replenishment,6,54,0,54,0,0,0,1
+Demand Spike,Fixed Replenishment,7,51,0,51,0,0,0,1
+Demand Spike,Fixed Replenishment,8,68,0,68,0,0,0,1
+Demand Spike,Fixed Replenishment,9,58,0,58,0,0,0,1
+Demand Spike,Fixed Replenishment,10,60,60,0,437,497,0,0
+Demand Spike,Fixed Replenishment,11,48,48,0,389,0,0,0
+Demand Spike,Fixed Replenishment,12,46,46,0,343,0,0,0
+Demand Spike,Fixed Replenishment,13,54,54,0,289,0,497,1
+Demand Spike,Fixed Replenishment,14,56,56,0,233,0,0,1
+Demand Spike,Fixed Replenishment,15,58,58,0,175,0,0,1
+Demand Spike,Fixed Replenishment,16,52,52,0,123,0,0,1
+Demand Spike,Fixed Replenishment,17,40,40,0,83,0,0,1
+Demand Spike,Fixed Replenishment,18,50,50,0,33,0,0,1
+Demand Spike,Fixed Replenishment,19,51,33,18,0,0,0,1
+Demand Spike,Fixed Replenishment,20,69,0,69,0,0,0,1
+Demand Spike,Fixed Replenishment,21,45,0,45,0,0,0,1
+Demand Spike,Fixed Replenishment,22,76,76,0,421,497,0,0
+Demand Spike,Fixed Replenishment,23,48,48,0,373,0,0,0
+Demand Spike,Fixed Replenishment,24,62,62,0,311,0,497,1
+Demand Spike,Fixed Replenishment,25,39,39,0,272,0,0,1
+Demand Spike,Fixed Replenishment,26,56,56,0,216,0,0,1
+Demand Spike,Fixed Replenishment,27,40,40,0,176,0,0,1
+Demand Spike,Fixed Replenishment,28,44,44,0,132,0,0,1
+Demand Spike,Fixed Replenishment,29,40,40,0,92,0,0,1
+Demand Spike,Fixed Replenishment,30,63,63,0,29,0,0,1
+Demand Spike,Reorder Point,1,58,58,0,64,0,610,1
+Demand Spike,Reorder Point,2,44,44,0,20,0,0,1
+Demand Spike,Reorder Point,3,64,20,44,0,0,0,1
+Demand Spike,Reorder Point,4,42,0,42,0,0,0,1
+Demand Spike,Reorder Point,5,60,0,60,0,0,0,1
+Demand Spike,Reorder Point,6,54,0,54,0,0,0,1
+Demand Spike,Reorder Point,7,51,0,51,0,0,0,1
+Demand Spike,Reorder Point,8,68,0,68,0,0,0,1
+Demand Spike,Reorder Point,9,58,0,58,0,0,0,1
+Demand Spike,Reorder Point,10,60,60,0,550,610,0,0
+Demand Spike,Reorder Point,11,48,48,0,502,0,0,0
+Demand Spike,Reorder Point,12,46,46,0,456,0,0,0
+Demand Spike,Reorder Point,13,54,54,0,402,0,272,1
+Demand Spike,Reorder Point,14,56,56,0,346,0,0,1
+Demand Spike,Reorder Point,15,58,58,0,288,0,0,1
+Demand Spike,Reorder Point,16,52,52,0,236,0,0,1
+Demand Spike,Reorder Point,17,40,40,0,196,0,0,1
+Demand Spike,Reorder Point,18,50,50,0,146,0,0,1
+Demand Spike,Reorder Point,19,51,51,0,95,0,0,1
+Demand Spike,Reorder Point,20,69,69,0,26,0,0,1
+Demand Spike,Reorder Point,21,45,26,19,0,0,0,1
+Demand Spike,Reorder Point,22,76,76,0,196,272,478,1
+Demand Spike,Reorder Point,23,48,48,0,148,0,0,1
+Demand Spike,Reorder Point,24,62,62,0,86,0,0,1
+Demand Spike,Reorder Point,25,39,39,0,47,0,0,1
+Demand Spike,Reorder Point,26,56,47,9,0,0,0,1
+Demand Spike,Reorder Point,27,40,0,40,0,0,0,1
+Demand Spike,Reorder Point,28,44,0,44,0,0,0,1
+Demand Spike,Reorder Point,29,40,0,40,0,0,0,1
+Demand Spike,Reorder Point,30,63,0,63,0,0,0,1
+Demand Spike,Forecast-Based,1,58,58,0,64,0,894,1
+Demand Spike,Forecast-Based,2,44,44,0,20,0,0,1
+Demand Spike,Forecast-Based,3,64,20,44,0,0,0,1
+Demand Spike,Forecast-Based,4,42,0,42,0,0,0,1
+Demand Spike,Forecast-Based,5,60,0,60,0,0,0,1
+Demand Spike,Forecast-Based,6,54,0,54,0,0,0,1
+Demand Spike,Forecast-Based,7,51,0,51,0,0,0,1
+Demand Spike,Forecast-Based,8,68,0,68,0,0,0,1
+Demand Spike,Forecast-Based,9,58,0,58,0,0,0,1
+Demand Spike,Forecast-Based,10,60,60,0,834,894,0,0
+Demand Spike,Forecast-Based,11,48,48,0,786,0,0,0
+Demand Spike,Forecast-Based,12,46,46,0,740,0,0,0
+Demand Spike,Forecast-Based,13,54,54,0,686,0,0,0
+Demand Spike,Forecast-Based,14,56,56,0,630,0,0,0
+Demand Spike,Forecast-Based,15,58,58,0,572,0,386,1
+Demand Spike,Forecast-Based,16,52,52,0,520,0,0,1
+Demand Spike,Forecast-Based,17,40,40,0,480,0,0,1
+Demand Spike,Forecast-Based,18,50,50,0,430,0,0,1
+Demand Spike,Forecast-Based,19,51,51,0,379,0,0,1
+Demand Spike,Forecast-Based,20,69,69,0,310,0,0,1
+Demand Spike,Forecast-Based,21,45,45,0,265,0,0,1
+Demand Spike,Forecast-Based,22,76,76,0,189,0,0,1
+Demand Spike,Forecast-Based,23,48,48,0,141,0,0,1
+Demand Spike,Forecast-Based,24,62,62,0,465,386,494,1
+Demand Spike,Forecast-Based,25,39,39,0,426,0,0,1
+Demand Spike,Forecast-Based,26,56,56,0,370,0,0,1
+Demand Spike,Forecast-Based,27,40,40,0,330,0,0,1
+Demand Spike,Forecast-Based,28,44,44,0,286,0,0,1
+Demand Spike,Forecast-Based,29,40,40,0,246,0,0,1
+Demand Spike,Forecast-Based,30,63,63,0,183,0,0,1
+Supplier Delay,Fixed Replenishment,1,39,39,0,83,0,497,1
+Supplier Delay,Fixed Replenishment,2,29,29,0,54,0,0,1
+Supplier Delay,Fixed Replenishment,3,43,43,0,11,0,0,1
+Supplier Delay,Fixed Replenishment,4,28,11,17,0,0,0,1
+Supplier Delay,Fixed Replenishment,5,40,0,40,0,0,0,1
+Supplier Delay,Fixed Replenishment,6,36,0,36,0,0,0,1
+Supplier Delay,Fixed Replenishment,7,34,0,34,0,0,0,1
+Supplier Delay,Fixed Replenishment,8,45,0,45,0,0,0,1
+Supplier Delay,Fixed Replenishment,9,39,0,39,0,0,0,1
+Supplier Delay,Fixed Replenishment,10,40,0,40,0,0,0,1
+Supplier Delay,Fixed Replenishment,11,32,0,32,0,0,0,1
+Supplier Delay,Fixed Replenishment,12,31,0,31,0,0,0,1
+Supplier Delay,Fixed Replenishment,13,36,0,36,0,0,0,1
+Supplier Delay,Fixed Replenishment,14,37,0,37,0,0,0,1
+Supplier Delay,Fixed Replenishment,15,39,39,0,458,497,497,1
+Supplier Delay,Fixed Replenishment,16,35,35,0,423,0,0,1
+Supplier Delay,Fixed Replenishment,17,27,27,0,396,0,0,1
+Supplier Delay,Fixed Replenishment,18,33,33,0,363,0,0,1
+Supplier Delay,Fixed Replenishment,19,34,34,0,329,0,0,1
+Supplier Delay,Fixed Replenishment,20,46,46,0,283,0,0,1
+Supplier Delay,Fixed Replenishment,21,30,30,0,253,0,0,1
+Supplier Delay,Fixed Replenishment,22,51,51,0,202,0,0,1
+Supplier Delay,Fixed Replenishment,23,32,32,0,170,0,0,1
+Supplier Delay,Fixed Replenishment,24,41,41,0,129,0,0,1
+Supplier Delay,Fixed Replenishment,25,26,26,0,103,0,0,1
+Supplier Delay,Fixed Replenishment,26,37,37,0,66,0,0,1
+Supplier Delay,Fixed Replenishment,27,27,27,0,39,0,0,1
+Supplier Delay,Fixed Replenishment,28,29,29,0,10,0,0,1
+Supplier Delay,Fixed Replenishment,29,27,27,0,480,497,497,1
+Supplier Delay,Fixed Replenishment,30,42,42,0,438,0,0,1
+Supplier Delay,Reorder Point,1,39,39,0,83,0,592,1
+Supplier Delay,Reorder Point,2,29,29,0,54,0,0,1
+Supplier Delay,Reorder Point,3,43,43,0,11,0,0,1
+Supplier Delay,Reorder Point,4,28,11,17,0,0,0,1
+Supplier Delay,Reorder Point,5,40,0,40,0,0,0,1
+Supplier Delay,Reorder Point,6,36,0,36,0,0,0,1
+Supplier Delay,Reorder Point,7,34,0,34,0,0,0,1
+Supplier Delay,Reorder Point,8,45,0,45,0,0,0,1
+Supplier Delay,Reorder Point,9,39,0,39,0,0,0,1
+Supplier Delay,Reorder Point,10,40,0,40,0,0,0,1
+Supplier Delay,Reorder Point,11,32,0,32,0,0,0,1
+Supplier Delay,Reorder Point,12,31,0,31,0,0,0,1
+Supplier Delay,Reorder Point,13,36,0,36,0,0,0,1
+Supplier Delay,Reorder Point,14,37,0,37,0,0,0,1
+Supplier Delay,Reorder Point,15,39,39,0,553,592,122,1
+Supplier Delay,Reorder Point,16,35,35,0,518,0,0,1
+Supplier Delay,Reorder Point,17,27,27,0,491,0,0,1
+Supplier Delay,Reorder Point,18,33,33,0,458,0,0,1
+Supplier Delay,Reorder Point,19,34,34,0,424,0,0,1
+Supplier Delay,Reorder Point,20,46,46,0,378,0,0,1
+Supplier Delay,Reorder Point,21,30,30,0,348,0,0,1
+Supplier Delay,Reorder Point,22,51,51,0,297,0,0,1
+Supplier Delay,Reorder Point,23,32,32,0,265,0,0,1
+Supplier Delay,Reorder Point,24,41,41,0,224,0,0,1
+Supplier Delay,Reorder Point,25,26,26,0,198,0,0,1
+Supplier Delay,Reorder Point,26,37,37,0,161,0,0,1
+Supplier Delay,Reorder Point,27,27,27,0,134,0,0,1
+Supplier Delay,Reorder Point,28,29,29,0,105,0,0,1
+Supplier Delay,Reorder Point,29,27,27,0,200,122,474,1
+Supplier Delay,Reorder Point,30,42,42,0,158,0,0,1
+Supplier Delay,Forecast-Based,1,39,39,0,83,0,769,1
+Supplier Delay,Forecast-Based,2,29,29,0,54,0,0,1
+Supplier Delay,Forecast-Based,3,43,43,0,11,0,0,1
+Supplier Delay,Forecast-Based,4,28,11,17,0,0,0,1
+Supplier Delay,Forecast-Based,5,40,0,40,0,0,0,1
+Supplier Delay,Forecast-Based,6,36,0,36,0,0,0,1
+Supplier Delay,Forecast-Based,7,34,0,34,0,0,0,1
+Supplier Delay,Forecast-Based,8,45,0,45,0,0,0,1
+Supplier Delay,Forecast-Based,9,39,0,39,0,0,0,1
+Supplier Delay,Forecast-Based,10,40,0,40,0,0,0,1
+Supplier Delay,Forecast-Based,11,32,0,32,0,0,0,1
+Supplier Delay,Forecast-Based,12,31,0,31,0,0,0,1
+Supplier Delay,Forecast-Based,13,36,0,36,0,0,0,1
+Supplier Delay,Forecast-Based,14,37,0,37,0,0,0,1
+Supplier Delay,Forecast-Based,15,39,39,0,730,769,0,0
+Supplier Delay,Forecast-Based,16,35,35,0,695,0,0,0
+Supplier Delay,Forecast-Based,17,27,27,0,668,0,0,0
+Supplier Delay,Forecast-Based,18,33,33,0,635,0,0,0
+Supplier Delay,Forecast-Based,19,34,34,0,601,0,251,1
+Supplier Delay,Forecast-Based,20,46,46,0,555,0,0,1
+Supplier Delay,Forecast-Based,21,30,30,0,525,0,0,1
+Supplier Delay,Forecast-Based,22,51,51,0,474,0,0,1
+Supplier Delay,Forecast-Based,23,32,32,0,442,0,0,1
+Supplier Delay,Forecast-Based,24,41,41,0,401,0,0,1
+Supplier Delay,Forecast-Based,25,26,26,0,375,0,0,1
+Supplier Delay,Forecast-Based,26,37,37,0,338,0,0,1
+Supplier Delay,Forecast-Based,27,27,27,0,311,0,0,1
+Supplier Delay,Forecast-Based,28,29,29,0,282,0,0,1
+Supplier Delay,Forecast-Based,29,27,27,0,255,0,0,1
+Supplier Delay,Forecast-Based,30,42,42,0,213,0,0,1

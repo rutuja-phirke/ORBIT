@@ -1,0 +1,10 @@
+Scenario,Strategy,Total_Demand,Sales_Fulfilled,Lost_Sales,Stockout_Days,Average_Inventory,Total_Orders,Service_Level
+Baseline,Fixed Replenishment,1065,848,217,7,198.73,3,79.62
+Baseline,Forecast-Based,1065,854,211,6,216.47,3,80.19
+Baseline,Reorder Point,1065,854,211,6,216.47,3,80.19
+Demand Spike,Fixed Replenishment,1596,1087,509,10,140.37,3,68.11
+Demand Spike,Forecast-Based,1596,1219,377,7,311.73,3,76.38
+Demand Spike,Reorder Point,1596,1004,592,13,126.8,3,62.91
+Supplier Delay,Fixed Replenishment,1065,678,387,11,143.0,3,63.66
+Supplier Delay,Forecast-Based,1065,678,387,11,254.93,2,63.66
+Supplier Delay,Reorder Point,1065,678,387,11,168.67,3,63.66
