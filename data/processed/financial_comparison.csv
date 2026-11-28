@@ -1,0 +1,4 @@
+Strategy,Average_Inventory,Total_Orders,Total_Lost_Sales,Total_Demand,Sales_Fulfilled,Holding_Cost,Ordering_Cost,Stockout_Cost,Total_Cost,Service_Level
+Fixed Replenishment,198.73,3,217,1065,848,11924.0,1500,4340,17764.0,79.62
+Forecast-Based,216.47,3,211,1065,854,12988.0,1500,4220,18708.0,80.19
+Reorder Point,216.38,3,211,1065,854,12983.0,1500,4220,18703.0,80.19
